@@ -23,7 +23,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="College Hub" />
+<meta name="theme-color" content="#0f2544" />
 <title>Jazz Trumpet &amp; Music Composition — College Research Dashboard (Class of 2028)</title>
 <style>
   :root {
@@ -45,7 +48,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --purple: #6d28d9;
     --purple-bg: #ede9fe;
   }
-  * { box-sizing: border-box; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body {
     margin: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
@@ -56,22 +59,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   header {
     background: linear-gradient(135deg, var(--navy) 0%, #17345e 65%, #234674 100%);
     color: #fff;
-    padding: 22px 28px;
+    padding: 20px 26px;
     border-bottom: 4px solid #d97706;
   }
-  header h1 { margin: 0 0 6px; font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
-  header p { margin: 0; font-size: 13.5px; color: #cbd5e1; max-width: 960px; }
-  .wrap { max-width: 1480px; margin: 0 auto; padding: 20px 22px 48px; }
+  header h1 { margin: 0 0 6px; font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 0; font-size: 13px; color: #cbd5e1; max-width: 960px; }
+  .wrap { max-width: 1480px; margin: 0 auto; padding: 18px 20px 48px; }
   .panel {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 16px 18px;
+    padding: 15px 18px;
     box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-    margin-bottom: 16px;
+    margin-bottom: 14px;
   }
   .panel-title {
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
@@ -83,12 +86,23 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     gap: 8px;
     flex-wrap: wrap;
   }
+  .toggle-btn {
+    display: none;
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--navy);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
   .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
   .preset-btn {
     border: 1px solid var(--border);
     background: #f8fafc;
     color: var(--text);
-    padding: 7px 12px;
+    padding: 8px 12px;
     border-radius: 999px;
     font-size: 12.5px;
     font-weight: 600;
@@ -111,7 +125,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     margin-bottom: 4px;
   }
   .slider-box span.pct { color: var(--brass); font-variant-numeric: tabular-nums; }
-  .slider-box input[type=range] { width: 100%; accent-color: var(--navy); cursor: pointer; }
+  .slider-box input[type=range] { width: 100%; accent-color: var(--navy); cursor: pointer; height: 24px; }
   .filters {
     display: grid;
     grid-template-columns: 1.5fr repeat(4, 1fr) auto;
@@ -122,14 +136,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .filter-field label { display: block; font-size: 11.5px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
   .filter-field input, .filter-field select {
     width: 100%;
-    padding: 7px 10px;
+    padding: 9px 10px;
     border: 1px solid var(--border);
     border-radius: 8px;
-    font-size: 13px;
+    font-size: 14px;
     background: #fff;
   }
   .reset-btn {
-    padding: 8px 13px;
+    padding: 9px 13px;
     border-radius: 8px;
     border: 1px solid var(--border);
     background: #f8fafc;
@@ -141,19 +155,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   .kpis {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 12px;
-    margin-bottom: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
   }
   .kpi {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 10px;
-    padding: 13px 16px;
+    padding: 12px 14px;
   }
-  .kpi .k-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
-  .kpi .k-val { font-size: 20px; font-weight: 800; color: var(--navy); margin-top: 3px; }
-  .kpi .k-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .kpi .k-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+  .kpi .k-val { font-size: 19px; font-weight: 800; color: var(--navy); margin-top: 3px; }
+  .kpi .k-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
 
   .main-grid {
     display: grid;
@@ -163,13 +177,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   @media (max-width: 1160px) { .main-grid { grid-template-columns: 1fr; } }
 
-  .table-wrap { overflow-x: auto; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th {
     text-align: left;
-    padding: 9px 8px;
+    padding: 9px 7px;
     border-bottom: 2px solid var(--navy);
-    font-size: 11.5px;
+    font-size: 11px;
     text-transform: uppercase;
     letter-spacing: 0.03em;
     color: var(--navy);
@@ -177,7 +191,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     cursor: pointer;
     user-select: none;
   }
-  td { padding: 9px 8px; border-bottom: 1px solid #e9eef5; vertical-align: middle; }
+  td { padding: 9px 7px; border-bottom: 1px solid #e9eef5; vertical-align: middle; }
   tbody tr:hover { background: #f1f6fd; }
   .rank-pill {
     display: inline-flex; align-items: center; justify-content: center;
@@ -191,6 +205,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .school-btn:hover { color: var(--blue); text-decoration: underline; }
   .sub-loc { font-size: 11.5px; color: var(--muted); }
+  .mob-meta { display: none; margin-top: 4px; gap: 4px; flex-wrap: wrap; }
   .badge {
     display: inline-block; padding: 2px 7px; border-radius: 999px;
     font-size: 11px; font-weight: 600; white-space: nowrap;
@@ -200,7 +215,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .b-amber { background: var(--brass-bg); color: #92400e; }
   .b-rose { background: var(--rose-bg); color: var(--rose); }
   .b-purple { background: var(--purple-bg); color: var(--purple); }
-  .score-bar-wrap { display: flex; align-items: center; gap: 7px; min-width: 96px; }
+  .score-bar-wrap { display: flex; align-items: center; gap: 7px; min-width: 92px; }
   .score-num { font-weight: 800; color: var(--navy); font-variant-numeric: tabular-nums; width: 34px; }
   .bar-bg { flex: 1; height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
   .bar-fill { height: 100%; background: linear-gradient(90deg, #1e3a5f, #d97706); border-radius: 999px; }
@@ -216,7 +231,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   /* Compare panel */
-  .cmp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  .cmp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 12px; }
   .cmp-card {
     border: 1px solid var(--border); border-radius: 9px; padding: 10px; background: #fafcff;
     font-size: 12px;
@@ -235,73 +250,104 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .drawer-backdrop.open { display: flex; }
   .drawer {
-    width: min(720px, 96vw); height: 100%; background: #fff; overflow-y: auto;
-    padding: 24px 26px 40px; box-shadow: -8px 0 30px rgba(0,0,0,0.2);
+    width: min(720px, 100vw); height: 100%; background: #fff; overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 0 24px 44px; box-shadow: -8px 0 30px rgba(0,0,0,0.2);
   }
   .drawer-head {
+    position: sticky; top: 0; background: #fff; z-index: 5;
     display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
-    border-bottom: 2px solid var(--navy); padding-bottom: 12px; margin-bottom: 16px;
+    border-bottom: 2px solid var(--navy); padding: 18px 0 12px; margin-bottom: 16px;
   }
-  .drawer-head h2 { margin: 0 0 4px; font-size: 20px; color: var(--navy); }
+  .drawer-head h2 { margin: 0 0 4px; font-size: 19px; color: var(--navy); }
   .close-btn {
     border: 1px solid var(--border); background: #f8fafc; border-radius: 8px;
-    padding: 6px 12px; font-weight: 700; cursor: pointer; font-size: 13px;
+    padding: 8px 13px; font-weight: 700; cursor: pointer; font-size: 13px; flex-shrink: 0;
   }
   .d-section { margin-bottom: 18px; }
   .d-section h3 {
-    margin: 0 0 8px; font-size: 13.5px; text-transform: uppercase;
+    margin: 0 0 8px; font-size: 13px; text-transform: uppercase;
     letter-spacing: 0.04em; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 4px;
   }
   .kv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; font-size: 12.5px; }
-  @media (max-width: 600px) { .kv-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .kv-grid { grid-template-columns: 1fr; } }
   .kv-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; }
   .kv-box .kl { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
   .d-list { margin: 4px 0 0 18px; padding: 0; font-size: 13px; }
   .d-list li { margin-bottom: 5px; }
   a { color: var(--blue); }
+
+  /* Mobile Phone Optimization */
+  @media (max-width: 720px) {
+    header { padding: 15px 14px; }
+    header h1 { font-size: 17.5px; }
+    header p { font-size: 12px; }
+    .wrap { padding: 10px 10px 36px; }
+    .panel { padding: 12px 12px; border-radius: 10px; }
+    .toggle-btn { display: inline-block; }
+    .mob-collapsed { display: none !important; }
+    .filters { grid-template-columns: 1fr; }
+    .kpis { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .kpi { padding: 10px 11px; }
+    .kpi .k-val { font-size: 16px; }
+    .col-hide-mob { display: none; }
+    .mob-meta { display: flex; }
+    .score-bar-wrap { min-width: 58px; }
+    .bar-bg { display: none; }
+    .drawer { padding: 0 14px 40px; }
+    .drawer-head h2 { font-size: 17px; }
+    input.cmp-chk { width: 18px; height: 18px; }
+  }
 </style>
 </head>
 <body>
 <header>
   <h1>Jazz Trumpet &amp; Music Composition — College Research Dashboard</h1>
-  <p>California Class of 2028 Explorer · 30 Verified Programs · Live Custom Weight Ranking, Side-by-Side Comparison &amp; Traceable Source Dossiers · Generated __GENERATED_DATE__</p>
+  <p>California Class of 2028 Explorer · 30 Verified Programs · Tap any school for full faculty, outcomes &amp; net-price dossier · Updated __GENERATED_DATE__</p>
 </header>
 
 <div class="wrap">
   <!-- Weights & Presets -->
   <div class="panel">
     <div class="panel-title">
-      <span>1. Priority Presets &amp; Custom Ranking Weights</span>
-      <span id="weightSumBadge" class="badge b-green">Total: 100%</span>
+      <span>1. Priority Presets &amp; Weights</span>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <span id="weightSumBadge" class="badge b-green">Total: 100%</span>
+        <button class="toggle-btn" id="toggleWeightsBtn" type="button">Sliders ▾</button>
+      </div>
     </div>
     <div class="presets" id="presetButtons"></div>
-    <div class="sliders" id="weightSliders"></div>
+    <div class="sliders mob-collapsed" id="weightSliders"></div>
   </div>
 
   <!-- Filters -->
   <div class="panel">
+    <div class="panel-title" style="margin-bottom:8px;">
+      <span>Filters &amp; Search</span>
+      <button class="toggle-btn" id="toggleFiltersBtn" type="button">More Filters ▾</button>
+    </div>
     <div class="filters">
       <div class="filter-field">
         <label for="qSearch">Search school, city, faculty, or degree</label>
-        <input id="qSearch" type="text" placeholder="e.g., SFCM, UCLA, trumpet, WUE, double degree..." />
+        <input id="qSearch" type="text" placeholder="e.g., SFCM, UCLA, trumpet, WUE..." />
       </div>
-      <div class="filter-field">
+      <div class="filter-field mob-filter-extra mob-collapsed">
         <label for="fTrack">Program Track</label>
         <select id="fTrack"><option value="">All Tracks</option></select>
       </div>
-      <div class="filter-field">
+      <div class="filter-field mob-filter-extra mob-collapsed">
         <label for="fTier">Admissions Tier</label>
         <select id="fTier"><option value="">All Tiers</option></select>
       </div>
-      <div class="filter-field">
+      <div class="filter-field mob-filter-extra mob-collapsed">
         <label for="fRegion">Region</label>
         <select id="fRegion"><option value="">All Regions</option></select>
       </div>
-      <div class="filter-field">
+      <div class="filter-field mob-filter-extra mob-collapsed">
         <label for="fScience">Science Minor</label>
         <select id="fScience"><option value="">Any Feasibility</option></select>
       </div>
-      <button class="reset-btn" id="resetFiltersBtn">Reset Filters</button>
+      <button class="reset-btn mob-filter-extra mob-collapsed" id="resetFiltersBtn">Reset Filters</button>
     </div>
   </div>
 
@@ -312,8 +358,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <div class="main-grid">
     <div class="panel">
       <div class="panel-title">
-        <span>2. Ranked School Directory (Click any school for full dossier)</span>
-        <span style="font-size:11.5px;font-weight:500;color:var(--muted);">Check up to 3 schools to compare →</span>
+        <span>2. Ranked Schools (Tap for Dossier)</span>
+        <span style="font-size:11.5px;font-weight:500;color:var(--muted);">Check up to 3 to compare</span>
       </div>
       <div class="table-wrap">
         <table>
@@ -323,10 +369,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               <th data-sort="rank">#</th>
               <th data-sort="name">School</th>
               <th data-sort="score">Score</th>
-              <th data-sort="tier">Tier</th>
-              <th data-sort="science">Science</th>
-              <th data-sort="coa">Est. COA</th>
-              <th data-sort="tuition_type">CA Cost</th>
+              <th data-sort="tier" class="col-hide-mob">Tier</th>
+              <th data-sort="science" class="col-hide-mob">Science</th>
+              <th data-sort="coa">COA</th>
+              <th data-sort="tuition_type" class="col-hide-mob">CA Cost</th>
             </tr>
           </thead>
           <tbody id="schoolTbody"></tbody>
@@ -480,6 +526,21 @@ function initControls() {
   bd.addEventListener("click", e => { if (e.target === bd) bd.classList.remove("open"); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") bd.classList.remove("open"); });
 
+  // Mobile collapsible toggles
+  const tw = document.getElementById("toggleWeightsBtn");
+  const ws = document.getElementById("weightSliders");
+  tw.addEventListener("click", () => {
+    const collapsed = ws.classList.toggle("mob-collapsed");
+    tw.textContent = collapsed ? "Sliders ▾" : "Sliders ▴";
+  });
+  const tf = document.getElementById("toggleFiltersBtn");
+  tf.addEventListener("click", () => {
+    const extras = document.querySelectorAll(".mob-filter-extra");
+    let collapsed = true;
+    extras.forEach(el => { collapsed = el.classList.toggle("mob-collapsed"); });
+    tf.textContent = collapsed ? "More Filters ▾" : "Hide Filters ▴";
+  });
+
   renderSliders();
 }
 
@@ -580,6 +641,7 @@ function renderTable(filtered) {
         <td>
           <button class="school-btn" data-open="${s.slug}">${esc(s.short_name)}</button>
           <div class="sub-loc">${esc(s.city)}, ${esc(s.state)} · ${esc(s.track_category)}</div>
+          <div class="mob-meta">${tierBadge(s.admissions_tier)} ${sciBadge("Sci: " + s.programs.science_minor_feasibility)} <span class="badge ${caBadge}">${esc(s.financials.tuition_type)}</span></div>
         </td>
         <td>
           <div class="score-bar-wrap">
@@ -587,10 +649,10 @@ function renderTable(filtered) {
             <div class="bar-bg"><div class="bar-fill" style="width:${pct}%"></div></div>
           </div>
         </td>
-        <td>${tierBadge(s.admissions_tier)}</td>
-        <td>${sciBadge(s.programs.science_minor_feasibility)}</td>
+        <td class="col-hide-mob">${tierBadge(s.admissions_tier)}</td>
+        <td class="col-hide-mob">${sciBadge(s.programs.science_minor_feasibility)}</td>
         <td style="font-variant-numeric:tabular-nums;font-weight:600;">${fmtMoney(s.financials.est_coa_sticker)}</td>
-        <td><span class="badge ${caBadge}">${esc(s.financials.tuition_type)}</span></td>
+        <td class="col-hide-mob"><span class="badge ${caBadge}">${esc(s.financials.tuition_type)}</span></td>
       </tr>`;
   }).join("");
 
@@ -841,6 +903,26 @@ def build_dashboard() -> Path:
     DASHBOARD_DIR.mkdir(parents=True, exist_ok=True)
     out_path = DASHBOARD_DIR / "index.html"
     out_path.write_text(html, encoding="utf-8")
+
+    # Root redirect + .nojekyll so GitHub Pages opens directly into the dashboard
+    repo_root = DASHBOARD_DIR.parent
+    redirect_html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="refresh" content="0; url=./dashboard/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jazz Trumpet &amp; Music Composition — College Research Hub</title>
+<script>window.location.replace("./dashboard/");</script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:32px;text-align:center;">
+  <p>Opening the College Research Dashboard… <a href="./dashboard/">Tap here if not redirected</a>.</p>
+</body>
+</html>
+"""
+    (repo_root / "index.html").write_text(redirect_html, encoding="utf-8")
+    (repo_root / ".nojekyll").write_text("", encoding="utf-8")
+
     print(f"Wrote interactive HTML dashboard: {out_path} ({len(ranked)} schools embedded).")
     return out_path
 

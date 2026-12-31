@@ -1,0 +1,138 @@
+slug: "msm"
+name: "Manhattan School of Music"
+short_name: "MSM"
+city: "New York"
+state: "NY"
+region: "East Coast"
+institution_type: "Standalone Conservatory"
+track_category: "Conservatory"
+admissions_tier: "Reach / Target"
+ipeds_id: "192712"
+nasm_accredited: "N/A"
+website: "https://www.msmnyc.edu/programs/jazz-arts/"
+
+programs:
+  primary_jazz_degree: "Bachelor of Music (BM) in Jazz Arts — Trumpet"
+  primary_comp_degree: "Master of Music (MM) in Jazz Composition (Graduate Only; Classical Composition BM offered separately)"
+  recommended_path: "Apply for the BM in Jazz Arts (Jazz Trumpet) and use the built-in Year 3 Arranging & Composition sequence (JC0511-0512), Studio Techniques, and 10 credits of General Electives to study jazz writing with faculty like Darcy James Argue, Christopher Zuar, and Mike Holober—then consider MSM's renowned MM in Jazz Composition for graduate study."
+  classical_vs_jazz_note: "MSM separates Classical Composition (BM/MM/DMA) from Jazz Composition (MM only). Undergraduates in the 130-credit BM in Jazz Performance receive required jazz harmony/counterpoint and two semesters of Arranging & Composition, with access to NYC big band/composers' orchestra culture, but cannot declare Jazz Composition as a standalone undergraduate major."
+  science_minor_feasibility: "Limited / None"
+  science_minor_details: "Standalone conservatory (accredited regionally by MSCHE) with a required Humanities Core (12 credits) and Humanities Electives (12 credits), but no science departments, STEM minor, or undergraduate cross-registration agreement for STEM coursework at neighboring Columbia University."
+
+admissions_2028:
+  application_portal: "Direct (MSM Online Application Portal)"
+  ea_ed_deadline: "N/A (No Early Action or Early Decision)"
+  main_deadline: "December 1, 2027 (Priority application & prescreening video deadline for Fall 2028 entry)"
+  prescreening_required: "Yes (Trumpet)"
+  audition_window: "Late February – Early March 2028 (in-person NYC auditions; virtual/recorded option due ~Feb 1, 2028)"
+  trumpet_audition_notes: "Prescreen requires Charlie Parker's 'Billie's Bounce' (quarter note >= 175, min 4 improvised choruses) plus 3 contrasting selections (including 1 ballad, min 2 improvised choruses each) with a live rhythm section (or real-instrument backing track; avoid iReal Pro). Live NYC audition provides an MSM rhythm section for 3 memorized contrasting selections (1 ballad; bring 3 printed copies of charts), improvisation, and sight-reading; optional original compositions may be included as an extra submission."
+  composition_portfolio_notes: "Not applicable for BM Jazz Composition (MM only). If applying separately to Classical Composition BM, a score/recording portfolio is required; Jazz Trumpet BM applicants may optionally include original compositions as supplemental material, though they cannot replace required performance selections."
+
+faculty:
+  jazz_trumpet:
+    - name: "Ingrid Jensen"
+      role: "College Faculty: Jazz Trumpet (former Dean of Jazz Arts, 2022–2025)"
+      url: "https://www.msmnyc.edu/faculty/ingrid-jensen/"
+    - name: "Jon Faddis"
+      role: "College Faculty: Jazz Arts: Trumpet & Small Ensemble"
+      url: "https://www.msmnyc.edu/faculty/jon-faddis/"
+    - name: "Scott Wendholt"
+      role: "College Faculty: Jazz Arts: Trumpet & Small Ensemble"
+      url: "https://www.msmnyc.edu/faculty/scott-wendholt/"
+  composition_arranging:
+    - name: "Darcy James Argue"
+      role: "College Faculty: Jazz Composition (Grammy-nominated big band composer)"
+      url: "https://www.msmnyc.edu/faculty/darcy-james-argue/"
+    - name: "Christopher Zuar"
+      role: "College Faculty: Jazz Arts: Composition (5x ASCAP Herb Alpert winner)"
+      url: "https://www.msmnyc.edu/faculty/christopher-zuar/"
+    - name: "Mike Holober"
+      role: "College Faculty: Jazz Arts: Composition & Jazz Composers' Orchestra"
+      url: "https://www.msmnyc.edu/programs/jazz-arts/"
+
+outcomes:
+  recent_highlights:
+    - "Eight MSM alumni won 2026 Grammy Awards, and 135 MSM community members contributed to 2027 Grammy-nominated projects across jazz, classical, and contemporary categories."
+    - "MSM Jazz Arts alumnus Jahari Stampley (BM '21) won 1st Place at the 2023 Herbie Hancock Institute of Jazz International Piano Competition, and two MSM students reached the 2026 Herbie Hancock International Jazz Vocals Competition semifinals in Paris."
+    - "MSM Jazz Arts alumnus Brahm Sasner was named one of five finalists for the 2027 American Piano Competition; recent trumpet alumni include Kellin Hanas (BM '24) and Alex Ridout (MM '23), joining an elite trumpet alumni roster led by Ambrose Akinmusire (BM '05) and Adam O'Farrill (BM '16)."
+    - "MSM celebrated 40 Years of Jazz Arts in 2024–25 with large-ensemble commissions, the MSM Jazz Composers' Orchestra under Mike Holober, and guest residencies with Miho Hazama (MM '12), Christine Jensen, and Jason Moran (BM '97)."
+  career_ecosystem: "Located in Morningside Heights (Upper Manhattan), MSM plugs students directly into the New York City jazz club, studio, Broadway, and big band ecosystem. Alumni lead major NYC groups and academic departments nationwide (e.g., Ambrose Akinmusire, Jason Moran, Miguel Zenon, Anna Webber, Miho Hazama, Rich DeRosa, Bob Mintzer)."
+  scorecard_notes: "College Scorecard reports 77% 6-year graduation rate (93% first-year retention) and $27,000 median federal debt for Music bachelor's graduates (CIP 50.09). High average net price ($55,613/yr) reflects heavy tuition dependence and limited need-based grant coverage compared to endowed research universities; 1-year Music bachelor's earnings ($16,652) reflect freelance/gigging underreporting and high graduate-school continuation, rising to $50,584 institution-wide 10 years after entry."
+
+scorecard:
+  grad_rate_pct: 77
+  avg_net_price_usd: 55613
+  music_median_debt_usd: 27000
+  music_earnings_4yr_usd: null
+  scorecard_url: "https://collegescorecard.ed.gov/school/?192712"
+
+financials:
+  tuition_type: "Private"
+  est_tuition_sticker: 60800
+  est_coa_sticker: 86912
+  aid_model: "Audition-driven merit scholarships plus institutional need-based grants (FAFSA + CSS Profile + MSM Financial Aid Questionnaire); does not guarantee meeting 100% of demonstrated need."
+  ca_value_notes: "No California in-state or WUE tuition advantage, and California families face high NYC living expenses plus cross-country travel. With an average net price of $55,613/yr (and ~$45k/yr even for families under $30k income), attending MSM without a major merit scholarship (e.g., Louis Armstrong Educational Foundation or top audition award) creates significant cost pressure."
+  net_price_calculator_url: "https://www.msmnyc.edu/admission/scholarships-financial-aid/net-price-calculator/calculator-net-price/"
+  aid_forms: "FAFSA + CSS Profile"
+
+scores:
+  jazz_trumpet_studio: 5.0
+  composition_depth: 4.0
+  play_write_synergy: 4.0
+  academic_science_breadth: 1.5
+  outcomes_network: 5.0
+  net_cost_ca_value: 2.0
+
+score_rationales:
+  jazz_trumpet_studio: "One of the strongest jazz trumpet rosters anywhere—Ingrid Jensen, Jon Faddis, and Scott Wendholt—paired with MSM's Jazz Orchestra, Latin Jazz Orchestra, and direct NYC gigging immersion."
+  composition_depth: "World-class jazz composition mentors (Darcy James Argue, Christopher Zuar, Mike Holober) and a dedicated Jazz Composers' Orchestra, tempered slightly at the undergrad level because the formal Jazz Composition major is MM-only."
+  play_write_synergy: "The BM Jazz Performance curriculum integrates jazz harmony, counterpoint, arranging/composition, and studio techniques alongside active student-composer reading sessions, though undergrads cannot major formally in Jazz Composition."
+  academic_science_breadth: "Standalone conservatory with humanities requirements only and no STEM coursework, science minor, or undergraduate dual-degree partner."
+  outcomes_network: "Unrivaled 40-year NYC jazz alumni network across Grammy-winning artists, bandleaders, and trumpet stars (Ambrose Akinmusire, Adam O'Farrill, Benny Benack III), backed by 93% retention."
+  net_cost_ca_value: "High sticker (~$86.9k COA excluding health insurance) and the highest federal average net price among these six East Coast peers ($55.6k/yr) make MSM heavily dependent on winning a top audition scholarship."
+
+pros:
+  - "Dream jazz trumpet faculty (Ingrid Jensen, Jon Faddis, Scott Wendholt) in the heart of Manhattan's jazz scene."
+  - "Deep big-band and contemporary jazz writing culture led by Darcy James Argue, Christopher Zuar, and Mike Holober."
+  - "Waived prescreening option available for recent NYO Jazz, Next Generation Jazz Orchestra, and YoungArts honorees."
+  - "Virtual/recorded final audition option reduces travel costs for California applicants."
+
+watchouts:
+  - "Jazz Composition is offered at the Master of Music (MM) level only—undergraduates must enroll as BM Jazz Performance majors."
+  - "Zero realistic pathway to a science minor or STEM coursework."
+  - "Very high average net price ($55,613/yr) with limited low- and middle-income need-based discounting compared to university conservatories."
+  - "Former Jazz Composition legend Jim McNeely passed away in 2025 (replaced by a strong active roster, but verify exact undergraduate elective access with faculty)."
+
+sources:
+  - label: "MSM Jazz Arts Program Overview & Faculty"
+    url: "https://www.msmnyc.edu/programs/jazz-arts/"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "MSM Jazz Arts Plan of Study"
+    url: "https://www.msmnyc.edu/programs/jazz-arts/plan-of-study/"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "MSM Jazz Arts Prescreen & Audition Procedures"
+    url: "https://www.msmnyc.edu/programs/jazz-arts/prescreening-audition-procedures/"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "MSM College Dates & Deadlines"
+    url: "https://www.msmnyc.edu/admission/dates-deadlines/college-dates-deadlines/"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "MSM Tuition Overview (2026–2027)"
+    url: "https://www.msmnyc.edu/admission/tuition-overview/"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "MSM Net Price Calculator"
+    url: "https://www.msmnyc.edu/admission/scholarships-financial-aid/net-price-calculator/calculator-net-price/"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "MSM 2026 Grammy Winners"
+    url: "https://www.msmnyc.edu/news/congratulations-to-the-members-of-the-msm-community-who-are-part-of-2026-grammy-winning-projects/"
+    category: "Outcomes"
+    verified_date: "2026-12-30"
+  - label: "College Scorecard — Manhattan School of Music (192712)"
+    url: "https://collegescorecard.ed.gov/school/?192712"
+    category: "Scorecard"
+    verified_date: "2026-12-30"

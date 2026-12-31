@@ -1,0 +1,144 @@
+slug: "ut_austin"
+name: "University of Texas at Austin (Butler School of Music)"
+short_name: "UT Austin"
+city: "Austin"
+state: "TX"
+region: "South"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Reach"
+ipeds_id: "228778"
+nasm_accredited: true
+website: "https://music.utexas.edu/"
+
+programs:
+  primary_jazz_degree: "B.M. in Jazz (Performance Emphasis or Jazz Composition Emphasis)"
+  primary_comp_degree: "B.M. in Jazz (Jazz Composition Emphasis) or B.M. / B.A. in Composition"
+  recommended_path: "Apply directly to the B.M. in Jazz with the Jazz Composition emphasis (audition on jazz trumpet + submit the Jazz Composition portfolio)—students take private jazz composition lessons IN ADDITION to weekly lessons on their primary instrument (trumpet). If prioritizing a STEM minor or simultaneous major, compare with the B.A. in Music (Composition or Music Emphasis), which explicitly requires a secondary field of study."
+  classical_vs_jazz_note: "UT Austin offers a distinct B.M. in Jazz (with separate Jazz Performance and Jazz Composition emphases blending jazz and classically-based theory/history) alongside a separate classical/contemporary/electroacoustic Composition division (B.M. and B.A. in Composition, EEMS electronic studios, CLUTCH student concert series, and film scoring)."
+  science_minor_feasibility: "High"
+  science_minor_details: "UT Austin is an elite STEM public R1 (College of Natural Sciences, Cockrell School of Engineering) offering structured minors, interdisciplinary certificates, Bridging Disciplines Programs, and simultaneous majors. B.A. in Music majors are required to complete a secondary field of study, while B.M. Jazz majors can add a minor or certificate with advisor approval."
+
+admissions_2028:
+  application_portal: "Common App (UT Austin) + MyStatus Portal (Butler School of Music Application)"
+  ea_ed_deadline: "UT Early Action (Oct 15, 2027) does NOT accelerate Butler School of Music admission decisions or release dates"
+  main_deadline: "Dec 1, 2027 (both UT Austin university application and Butler School of Music application; submit Common App early as MyStatus takes 24–48 hrs to activate; Jazz Composition portfolio due ~Dec 11, 2027)"
+  prescreening_required: "No (Live Audition)"
+  audition_window: "Jan 2028 (in-person live audition weekends in Austin; recorded video audition accepted by application deadline if unable to travel)"
+  trumpet_audition_notes: "All live audition repertoire must be memorized (accompaniment provided by faculty/student rhythm section): (1) Technical: V. Brandt Etude & Last Etudes Exercise #1; (2) Transcription: Miles Davis's solo on 'So What' (Kind of Blue, 1959); (3) Five required tunes—melody + improvisation: 'Billie's Bounce' (F), 'Oleo' (Bb), 'Autumn Leaves' (Bb/Gm), 'Recorda-Me', 'There Will Never Be Another You' (Eb); (4) Live sight-reading; plus a 1–3 minute casual introductory video."
+  composition_portfolio_notes: "Jazz Composition emphasis (within B.M. Jazz) requires 3–5 original compositions (scores + live or synthesized audio recordings) uploaded through Butler's portal by ~Dec 11, 2027. Separate B.M./B.A. Composition applicants also submit an original score/recording portfolio and complete a faculty review."
+
+faculty:
+  jazz_trumpet:
+    - name: "Mike Sailors"
+      role: "Professor of Practice in Jazz Studies & Director, UT Jazz Ensemble; critically acclaimed jazz trumpeter and arranger"
+      url: "https://music.utexas.edu/about/people/mike-sailors"
+    - name: "Diego Rivera"
+      role: "Professor, Division Head & Director of Jazz Studies, Director of UT Jazz Orchestra; Posi-Tone recording artist & composer (former JLCO/MSU)"
+      url: "https://music.utexas.edu/about/people/diego-rivera"
+  composition_arranging:
+    - name: "Yevgeniy Sharlat"
+      role: "Associate Professor of Composition (orchestration, concert composition, Curtis/Yale)"
+      url: "https://music.utexas.edu/about/people/yevgeniy-sharlat"
+    - name: "Januibe Tejera De Miranda"
+      role: "Assistant Professor of Composition & Director, Experimental & Electronic Music Studios (EEMS; IRCAM/Paris Conservatoire)"
+      url: "https://music.utexas.edu/about/people/januibe-tejera-de-miranda"
+    - name: "Composition Faculty (Alyssa Weinberg, Tanner Jones, Sam Lipman)"
+      role: "Butler School Composition & Film Scoring Faculty"
+      url: "https://music.utexas.edu/academics/programs-study/composition"
+
+outcomes:
+  recent_highlights:
+    - "Director of Jazz Studies Diego Rivera earned a Chamber Music America New Jazz Works commission (Ofrenda, released on Posi-Tone in 2024, followed by West Circle in 2025); his students perform with JLCO, Christian McBride Big Band, Count Basie Orchestra, and Snarky Puppy."
+    - "Butler School hosts the annual Longhorn Jazz Festival (2025–2026) and regularly premieres major crossover and jazz-influenced works (e.g., Arturo O'Farrill's Liberty Texas premiere in Sept 2026)."
+    - "Butler School composition students regularly earn national honors (e.g., 2024 NBA/Alfred Young Band Composition Contest winner Minoo Dixon, MM '25) and present works through the student-run CLUTCH concert series."
+    - "Top-ranked federal Music outcomes: UT Austin Music (CIP 5009) bachelor's graduates earn a $47,164 4-year median salary—above the national Music median ($44,981) and clearing federal earnings benchmarks."
+  career_ecosystem: "Austin ('Live Music Capital of the World') offers year-round club gigging, recording studios, SXSW/festival culture, and a booming tech/media economy that gives versatile player-composers both performing work and cross-sector career options."
+  scorecard_notes: "College Scorecard (IPEDS 228778) shows an elite 88% 6-year graduation rate, $19,857 average net price (heavily in-state weighted), and strong federal Music (CIP 5009) bachelor's outcomes: $47,164 4-year median earnings and $24,625 median federal debt (0.52x debt-to-earnings ratio)."
+
+scorecard:
+  grad_rate_pct: 88
+  avg_net_price_usd: 19857
+  music_median_debt_usd: 24625
+  music_earnings_4yr_usd: 47164
+  scorecard_url: "https://collegescorecard.ed.gov/school/?228778"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 45000
+  est_coa_sticker: 66650
+  aid_model: "Automatic Butler School merit scholarship consideration (>60% of incoming Butler students receive merit aid) + competitive non-resident tuition waivers for top out-of-state music recruits (FAFSA only)."
+  ca_value_notes: "Published 2026–27 UT Austin non-resident tuition ranges $42,554–$51,106 depending on college (COA $64,204–$72,916; Fine Arts sits toward the lower/mid range). Critically, Butler School confirms that non-residents are automatically considered for merit scholarships AND out-of-state tuition waivers (no separate app), which can dramatically cut costs for a standout auditionee—though UT OOS admission itself is highly selective due to Texas's Top 6% auto-admit law."
+  net_price_calculator_url: "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/net-price-calculator/"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 4.5
+  play_write_synergy: 4.5
+  academic_science_breadth: 4.5
+  outcomes_network: 4.5
+  net_cost_ca_value: 3.0
+
+score_rationales:
+  jazz_trumpet_studio: "Strong mentorship from trumpeter-arranger Mike Sailors and Jazz Studies director Diego Rivera, backed by UT Jazz Orchestra, Jazz Ensemble, and Austin's live music scene."
+  composition_depth: "Rare combination of a formal undergraduate Jazz Composition emphasis plus a full classical/electroacoustic Composition division (EEMS, film scoring, CLUTCH student series)."
+  play_write_synergy: "B.M. Jazz Composition students explicitly take private jazz composition lessons alongside private trumpet lessons and ensemble performance—ideal for a play-and-write hybrid."
+  academic_science_breadth: "Premier public R1 STEM powerhouse with accessible minors, certificates, Bridging Disciplines Programs, and a B.A. in Music track built around a secondary academic field."
+  outcomes_network: "88% graduation rate, $47,164 4-year federal Music median earnings (clearing national benchmarks), and Austin's thriving music/tech ecosystem."
+  net_cost_ca_value: "High non-resident sticker price (~$64k–$73k COA) and very competitive OOS admissions, partially redeemed by Butler's >60% merit-aid rate and potential non-resident tuition waivers."
+
+pros:
+  - "Formal undergraduate B.M. in Jazz with Jazz Composition emphasis—take weekly jazz composition lessons AND jazz trumpet lessons simultaneously."
+  - "One of the strongest federal Music (CIP 5009) ROI profiles ($47,164 4-year median earnings; 88% 6-year graduation rate)."
+  - "Over 60% of incoming Butler School students receive merit scholarships, and non-residents are eligible for out-of-state tuition waivers automatically."
+  - "Elite R1 STEM university (Natural Sciences, CS, Engineering) with structured minors and Bridging Disciplines Programs."
+  - "Austin's vibrant live-music, recording, and festival scene right off campus."
+
+watchouts:
+  - "Out-of-state admission to UT Austin is highly selective (Texas statutory auto-admit reserves the majority of seats for in-state students); first-choice Fine Arts selection is strongly recommended."
+  - "Without a Butler out-of-state tuition waiver, non-resident COA ($64k–$73k) is significantly higher than UC in-state or UNT with waiver."
+  - "Specific, rigid memorized jazz trumpet audition list (Brandt #1, Miles Davis 'So What' solo, and 5 fixed standards) due early in January."
+  - "Single jazz trumpet faculty member (Mike Sailors), compared to 2–3 jazz trumpet specialists at Frost, UNT, or CU Boulder."
+
+sources:
+  - label: "Butler School of Music Home"
+    url: "https://music.utexas.edu/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Butler School Jazz Studies & Jazz Faculty"
+    url: "https://music.utexas.edu/academics/programs-study/jazz-studies/jazz-faculty"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Mike Sailors — Butler School Faculty Profile"
+    url: "https://music.utexas.edu/about/people/mike-sailors"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Diego Rivera — Butler School Faculty Profile"
+    url: "https://music.utexas.edu/about/people/diego-rivera"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Butler School Composition Program & Faculty"
+    url: "https://music.utexas.edu/academics/programs-study/composition"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Jazz Trumpet B.M. in Jazz — Admissions, Repertoire & Jazz Comp Portfolio"
+    url: "https://music.utexas.edu/apply/jazz-trumpet-bm-jazz"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "B.M. / B.A. in Composition — Application Requirements"
+    url: "https://music.utexas.edu/apply/composition-bm-or-ba-composition"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UT Austin 2026–2027 Cost of Attendance (Texas One Stop)"
+    url: "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UT Austin Net Price Calculator (Texas One Stop)"
+    url: "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/net-price-calculator/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — UT Austin (IPEDS 228778)"
+    url: "https://collegescorecard.ed.gov/school/?228778"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

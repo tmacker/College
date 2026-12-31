@@ -1,0 +1,140 @@
+slug: "peabody"
+name: "Peabody Conservatory (Johns Hopkins University)"
+short_name: "Peabody / JHU"
+city: "Baltimore"
+state: "MD"
+region: "East Coast"
+institution_type: "University Conservatory"
+track_category: "University-Conservatory"
+admissions_tier: "Reach"
+ipeds_id: "162928"
+nasm_accredited: true
+website: "https://peabody.jhu.edu/academics/instruments-areas-of-study/jazz"
+
+programs:
+  primary_jazz_degree: "Bachelor of Music (BM) in Jazz Studies — Trumpet"
+  primary_comp_degree: "Bachelor of Music (BM) in Composition (Contemporary/Classical) or BM in Music for New Media (Film/Game Scoring)"
+  recommended_path: "Apply to the BM in Jazz Studies (Trumpet) under chair Sean Jones and leverage Peabody's Breakthrough Curriculum, jazz arranging/composition coursework, and crossover electives in Composition or Music for New Media (led by Thomas Dolby). For a serious STEM track, apply concurrently to the 5-Year Peabody–Johns Hopkins Double Degree Program (BM + BA from Krieger Arts & Sciences or BS from Whiting Engineering—which ALSO unlocks the Johns Hopkins Tuition Promise!) or Peabody's 5-Year Recording Arts & Sciences dual degree with Whiting Electrical Engineering."
+  classical_vs_jazz_note: "Peabody does not offer a separate standalone BM in Jazz Composition; its BM in Composition is contemporary concert music (with Pulitzer winners Kevin Puts and Du Yun, plus Michael Hersch, Felipe Lara, Sky Macklay, and Eric Wubbels), and its BM in Music for New Media targets film/game scoring. Jazz Studies BM students compose and arrange original works for Peabody's jazz ensembles and combos, and can study arranging/crossover composition alongside Jazz Studies."
+  science_minor_feasibility: "High"
+  science_minor_details: "Johns Hopkins is one of America's premier STEM and biomedical research universities. Peabody students have three elite STEM pathways: (1) 5-Year Double Degree earning a Peabody BM plus a BA from Krieger School of Arts & Sciences or BS from Whiting School of Engineering (documented jazz trumpet + materials science/engineering double-degree students!); (2) 5-Year Recording Arts & Sciences dual degree integrating Whiting Electrical Engineering; (3) cross-registration for STEM courses/minors on JHU's Homewood campus via free Hopkins shuttle."
+
+admissions_2028:
+  application_portal: "Direct (Peabody Admissions Portal; Double Degree requires separate JHU Common App/Coalition App)"
+  ea_ed_deadline: "Early Decision available for Peabody (typically Nov 1, 2027); JHU Homewood ED I (Nov 1) / ED II (Jan 2) for Double Degree"
+  main_deadline: "December 1, 2027 (Regular Decision application & prescreening deadline for Fall 2028 entry)"
+  prescreening_required: "Yes (Trumpet + Comp)"
+  audition_window: "February 2028 (Peabody Audition Week in Baltimore; confirm remote/recorded eligibility for West Coast applicants)"
+  trumpet_audition_notes: "Jazz Trumpet applicants submit prescreening video recordings by Dec 1, 2027 showcasing contrasting jazz standards, blues/ballad phrasing, and improvisation. Invited finalists audition in February for Jazz Studies Chair Sean Jones and Peabody's jazz faculty rhythm section (featuring artists like Warren Wolf, Nasar Abadey, Tim Green, and Richard Johnson)."
+  composition_portfolio_notes: "No composition portfolio is required for Jazz Studies BM admission. Applicants pursuing the separate BM in Composition or BM in Music for New Media submit a portfolio of original scores/recordings (or media cues for New Media) by December 1, 2027 and complete a faculty interview if invited."
+
+faculty:
+  jazz_trumpet:
+    - name: "Sean Jones"
+      role: "Richard and Elizabeth Case Chair of Jazz Studies (former JLCO Lead Trumpet & SFJAZZ Collective)"
+      url: "https://peabody.jhu.edu/faculty/sean-jones/"
+  composition_arranging:
+    - name: "Darin Atwater"
+      role: "Distinguished Visiting Faculty: Jazz / Symphonic Composer & Arranger (2026 Jazz at Lincoln Center album release)"
+      url: "https://magazine.peabody.jhu.edu/tag/jazz/"
+    - name: "Kevin Puts & Du Yun"
+      role: "Composition Faculty (Pulitzer Prize-winning composers alongside Michael Hersch, Felipe Lara & Sky Macklay)"
+      url: "https://magazine.peabody.jhu.edu/2023/03/28/weinberg-wubbels-to-join-peabody-conservatory-composition-faculty/"
+    - name: "Thomas Dolby"
+      role: "Taylor A. Hanex Professor of Music for New Media (Film, Game & Electronic Scoring)"
+      url: "https://magazine.peabody.jhu.edu/first-up/"
+
+outcomes:
+  recent_highlights:
+    - "Peabody Jazz Ensemble (directed by Sean Jones) was invited by Wynton Marsalis to the 2023 Jack Rudin Jazz Championship at Jazz at Lincoln Center, where its Trumpet and Saxophone sections were recognized among the championship's Outstanding Sections."
+    - "Peabody jazz faculty/artist Javier Nero won a 2026 GRAMMY Award for Best Instrumental Arrangement (February 2026), and faculty artist Darin Atwater released 'Let Freedom Swing' with Jazz at Lincoln Center (May 2026)."
+    - "Peabody Jazz Studies expanded with its Graduate Jazz Ensemble and regular performance series at the Johns Hopkins Bloomberg Center in Washington, D.C., plus annual appearances at the Mid-Atlantic Jazz Festival."
+    - "Peabody's Trumpet Studio advanced to the 2026 National Trumpet Competition Semi-Finals, and Peabody's Breakthrough Curriculum / LAUNCHPad career center funds student-pitched creative residencies and Dean's Incentive Grants (including jazz + neuroscience/materials science research)."
+  career_ecosystem: "Situated in Baltimore's Mount Vernon cultural district with direct MARC/Amtrak access to Washington, D.C. (including JHU's Hopkins Bloomberg Center) and Philadelphia/NYC. Strong pathways into performing careers, military premier bands in the DC corridor (22+ Peabody alumni), scoring/recording engineering, and STEM-music hybrid careers."
+  scorecard_notes: "College Scorecard (reported under Johns Hopkins University, IPEDS 162928) reflects JHU's exceptional 93% 6-year graduation rate and $18,431 university-wide average net price. For Music bachelor's specifically (CIP 50.09), median federal debt was $20,500 (expected to drop further after Peabody's 2024 no-loan policy!) and 4-year median earnings were $29,849 (before graduate study or mid-career growth; JHU-wide 10-year median is $104,590)."
+
+scorecard:
+  grad_rate_pct: 93
+  avg_net_price_usd: 18431
+  music_median_debt_usd: 20500
+  music_earnings_4yr_usd: 29849
+  scorecard_url: "https://collegescorecard.ed.gov/school/?162928"
+
+financials:
+  tuition_type: "Private"
+  est_tuition_sticker: 68670
+  est_coa_sticker: 94858
+  aid_model: "Breakthrough no-loan commitment: effective Fall 2024, Peabody meets 100% of demonstrated financial need WITHOUT loans for all domestic undergraduate BM students (plus competitive merit scholarships). Furthermore, Peabody–JHU Double Degree students qualify for the 2026–27 Johns Hopkins Tuition Promise (free tuition up to $200k family income; $0 parent cost up to $100k)."
+  ca_value_notes: "One of the strongest private financial-aid value propositions in the entire country for California families with financial need! Standalone Peabody BM undergrads receive 100% demonstrated need met with zero loans (grants + work-study), and Peabody + JHU Double Degree students qualify directly for the Johns Hopkins Tuition Promise (free tuition for families with typical assets earning up to $200,000, and $0 parent contribution under $100,000). High-income full-pay families still rely on Peabody merit scholarships."
+  net_price_calculator_url: "https://apply.jhu.edu/tuition-aid/estimate-your-college-costs/"
+  aid_forms: "FAFSA + CSS Profile"
+
+scores:
+  jazz_trumpet_studio: 4.5
+  composition_depth: 4.0
+  play_write_synergy: 3.5
+  academic_science_breadth: 5.0
+  outcomes_network: 4.5
+  net_cost_ca_value: 4.0
+
+score_rationales:
+  jazz_trumpet_studio: "Sean Jones (former JLCO lead trumpeter and SFJAZZ Collective star) leads Peabody Jazz Studies personally, backed by an acclaimed faculty rhythm section and a 2023 Jack Rudin Outstanding Trumpet Section honor."
+  composition_depth: "Pulitzer-caliber contemporary composition faculty, Music for New Media (Thomas Dolby), and Grammy-winning jazz arranging talent (Javier Nero, Darin Atwater), though no dedicated undergraduate BM in Jazz Composition."
+  play_write_synergy: "Peabody's Breakthrough Curriculum and ensemble rotations encourage original student works, and cross-departmental collaboration with New Media and Recording Arts is strong, though Jazz Studies and Composition remain distinct BM tracks."
+  academic_science_breadth: "Unbeatable 5.0 benchmark: Johns Hopkins Krieger Arts & Sciences and Whiting School of Engineering offer world-leading STEM majors, formal 5-year Double Degrees (including jazz trumpet + engineering precedents), and the Recording Arts & Sciences EE dual degree."
+  outcomes_network: "93% JHU graduation rate, Jack Rudin Jazz Championship recognition, 2026 faculty Grammy in Instrumental Arrangement, DC/Baltimore corridor gigs, and LAUNCHPad entrepreneurship funding."
+  net_cost_ca_value: "Peabody's 2024 pledge to meet 100% of domestic undergraduate need without loans—plus Johns Hopkins Tuition Promise eligibility (free tuition <=$200k income) for Double Degree students—makes Peabody an extraordinary value for middle- and lower-income California families."
+
+pros:
+  - "Study jazz trumpet directly with Sean Jones inside one of the world's top STEM research universities (Johns Hopkins)."
+  - "Largest U.S. conservatory committed to meeting 100% of demonstrated financial need WITHOUT loans for all domestic BM undergraduates (since Fall 2024)."
+  - "Peabody–JHU Double Degree students qualify for the Johns Hopkins Tuition Promise: free tuition for families earning up to $200,000 ($0 parent cost up to $100,000, typical assets)."
+  - "Breakthrough Curriculum, LAUNCHPad career center, and Music for New Media / Recording Arts & Sciences create unmatched interdisciplinary career readiness."
+
+watchouts:
+  - "No standalone BM in Jazz Composition—students wanting a formal jazz-writing major must piece it together through Jazz Studies electives, Composition, or Music for New Media."
+  - "Peabody's standalone BM students are NOT covered by the JHU $200k free-tuition promise (they use Peabody's 100%-need no-loan aid instead; only Double Degree students get the Tuition Promise)."
+  - "Getting admitted to BOTH Johns Hopkins (6.1% admit rate) and Peabody for the 5-Year Double Degree is a Far Reach, with only ~3–5 students completing it annually."
+  - "Jazz department is relatively boutique (~35 majors), so peer cohort size is smaller than MSM, NEC, or Temple."
+
+sources:
+  - label: "Peabody Jazz Studies Program"
+    url: "https://peabody.jhu.edu/academics/instruments-areas-of-study/jazz"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "Peabody Admissions & Auditions"
+    url: "https://peabody.jhu.edu/audition-apply/"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "Sean Jones — Peabody Jazz Studies Chair Bio"
+    url: "https://peabody.jhu.edu/faculty/sean-jones/"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "Peabody Conservatory 100% Financial Need / No-Loan Policy (JHU Hub)"
+    url: "https://hub.jhu.edu/2024/02/02/peabody-conservatory-student-financial-aid/"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "Johns Hopkins Tuition Promise & Peabody Dual-Degree Eligibility FAQ"
+    url: "https://sfs.jhu.edu/tuition-promise/"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "Johns Hopkins Estimate Your College Costs / Net Price Calculator"
+    url: "https://apply.jhu.edu/tuition-aid/estimate-your-college-costs/"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "Peabody Jazz News (Javier Nero 2026 Grammy, Darin Atwater JALC)"
+    url: "https://magazine.peabody.jhu.edu/tag/jazz/"
+    category: "Outcomes"
+    verified_date: "2026-12-30"
+  - label: "Peabody Magazine — JHU Affiliation, Double Degree & Jazz/Brain Research"
+    url: "https://magazine.peabody.jhu.edu/a-is-for-affiliation-2/"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "Peabody Composition Faculty Roster"
+    url: "https://magazine.peabody.jhu.edu/2023/03/28/weinberg-wubbels-to-join-peabody-conservatory-composition-faculty/"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "College Scorecard — Johns Hopkins University / Peabody (162928)"
+    url: "https://collegescorecard.ed.gov/school/?162928"
+    category: "Scorecard"
+    verified_date: "2026-12-30"

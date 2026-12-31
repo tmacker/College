@@ -1,0 +1,160 @@
+slug: "uoregon"
+name: "University of Oregon (School of Music & Dance)"
+short_name: "UOregon"
+city: "Eugene"
+state: "OR"
+region: "West / Mountain"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Target / Likely"
+ipeds_id: "209551"
+nasm_accredited: true
+website: "https://musicanddance.uoregon.edu/jazz-studies"
+
+programs:
+  primary_jazz_degree: "B.M. in Jazz Studies"
+  primary_comp_degree: "B.M. in Music Composition (plus integrated jazz arranging/composition coursework inside B.M. Jazz Studies; M.M. Jazz Studies Concentration in Composition-Arranging at graduate level)"
+  recommended_path: "Audition on jazz trumpet for the B.M. in Jazz Studies—your applied jazz trumpet professor (Paul Krueger) is also the Director of Jazz Studies, director of the DownBeat-winning Oregon Jazz Ensemble, and instructor of jazz arranging/composition. Add electives in Music Composition or Music Technology, or pair with a science minor."
+  classical_vs_jazz_note: "UOregon offers a strong, hands-on jazz arranging/composition curriculum embedded inside the B.M. in Jazz Studies (big-band & small-group writing regularly performed and recorded by the Oregon Jazz Ensemble and combos) alongside a separate contemporary classical B.M. in Music Composition (David Crumb, Robert Kyr, Jack Boss) and B.A./B.S. degrees in Music Technology and Popular Music."
+  science_minor_feasibility: "High"
+  science_minor_details: "University of Oregon is an AAU public R1 university (strong in Biology, Neuroscience, Physics, Earth Sciences, Environmental Studies, and the Phil & Penny Knight Campus for Accelerating Scientific Impact). Students can add a STEM minor alongside a B.M. with advising—or choose a B.A./B.S. in Music for even broader science coursework—without restrictive internal admissions barriers."
+
+admissions_2028:
+  application_portal: "Common App or UO Application + SOMD Application (Acceptd / SOMD portal)"
+  ea_ed_deadline: "Early Action (UO): Nov 1, 2027 (general university EA; SOMD auditions occur in Jan–Feb 2028)"
+  main_deadline: "Jan 15, 2028 (both UO and School of Music & Dance application deadline for full admission & scholarship consideration); recorded auditions & composition portfolios due ~Jan 29, 2028"
+  prescreening_required: "No (Live Audition)"
+  audition_window: "Late Jan – Feb 2028 (campus audition dates in late Jan and Feb 2028; recorded video audition option available)"
+  trumpet_audition_notes: "No undergraduate prescreening required for B.M. Jazz Studies. Live auditions occur on campus in Eugene across late January and February dates (recorded audition option accepted by late January; on-campus audition strongly recommended for full ensemble/scholarship evaluation). Audition evaluates jazz standards/blues melody and improvisation, tone/technique, and sight-reading; all auditionees are automatically considered for SOMD merit scholarships with no separate music scholarship application."
+  composition_portfolio_notes: "B.M. in Music Composition requires a portfolio of original scores and recordings submitted by late January (~Jan 29, 2028); no instrumental audition is required for B.M. Composition admission, though applicants may elect to audition on trumpet for SOMD scholarship consideration."
+
+faculty:
+  jazz_trumpet:
+    - name: "Paul Krueger"
+      role: "Assistant Professor & Director of Jazz Studies; jazz trumpet, jazz arranging/composition, and Director of the DownBeat-winning Oregon Jazz Ensemble"
+      url: "https://musicanddance.uoregon.edu/directory/faculty/all/kruegerp"
+  composition_arranging:
+    - name: "Paul Krueger"
+      role: "Instructor of Jazz Arranging, Jazz Composition, and Jazz Pedagogy (Director of Jazz Studies)"
+      url: "https://musicanddance.uoregon.edu/directory/faculty/all/kruegerp"
+    - name: "David Crumb"
+      role: "Professor of Composition (contemporary concert composition & music theory)"
+      url: "https://musicanddance.uoregon.edu/directory/faculty/all/drcrumb"
+    - name: "Robert Kyr"
+      role: "Professor of Composition and Theory; Director of Vanguard Concert Series & Music Today Festival"
+      url: "https://musicanddance.uoregon.edu/directory/faculty/all/rkyr"
+    - name: "Jack Boss"
+      role: "Professor of Music Theory and Composition"
+      url: "https://musicanddance.uoregon.edu/directory/faculty/all/jfboss"
+
+outcomes:
+  recent_highlights:
+    - "2026 DownBeat Student Music Awards & 2026 ISJAC/USF Owen Prize: UO jazz student/GE Luke Turner won the 2026 DownBeat Magazine Award for Jazz Arrangement and the 2026 ISJAC/USF Owen Prize."
+    - "2025 DownBeat Student Music Awards: Under Paul Krueger's direction, the Oregon Jazz Ensemble won Graduate College Outstanding Ensemble Performance (its 17th DownBeat honor historically) and toured four European jazz festivals."
+    - "2023–2024 International Competitions: UO jazz trumpeter Julian Borkowski was a 2023 International Trumpet Guild Jazz Trumpet Competition Semi-Finalist, and saxophonist Ben Harris was Runner-Up at the 2024 Carinthian International Jazz Award."
+    - "Notable Trumpeter-Composer Alumnus: GRAMMY-winning NYC jazz trumpeter and composer Josh Deutsch (Dafnis Prieto Big Band, Darcy James Argue's Secret Society) was honored as SOMD Distinguished Alumnus (2022)."
+  career_ecosystem: "Tight-knit, supportive West Coast jazz community with the largest full-time music faculty between Los Angeles and Canada (3 big bands, Latin Jazz Ensemble, 10 jazz combos, dedicated jazz recording studio, regular visits from top artists like Terell Stafford, Ingrid Jensen, and Vijay Iyer), plus Eugene's Jazz Station and Portland's indie/jazz scene ~2 hours north."
+  scorecard_notes: "College Scorecard (IPEDS 209551) reports a 72% 6-year completion rate (highest among Oregon public universities), $22,182–$22,547 average in-state net price, and $20,139 institutional median federal graduate debt. Program-level Music (CIP 5009) 4-year earnings and debt are not publicly reported in current Scorecard tables (set to null)."
+
+scorecard:
+  grad_rate_pct: 72
+  avg_net_price_usd: 22182
+  music_median_debt_usd: null
+  music_earnings_4yr_usd: null
+  scorecard_url: "https://collegescorecard.ed.gov/school/?209551"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 47466
+  est_coa_sticker: 71256
+  aid_model: "Duck Tuition Guarantee (5-year locked tuition) + automatic Summit/Apex non-resident merit scholarships + automatic SOMD audition scholarships (FAFSA only)."
+  ca_value_notes: "CRITICAL CHECK: The University of Oregon NO LONGER participates in WUE. Non-resident 2026–27 tuition & fees are $47,466 ($71,256 total on-campus COA). However, UO's Duck Tuition Guarantee locks your tuition rate for up to 5 years, and California students can combine automatic academic merit awards (Summit or Apex Scholarships, renewable with 3.0 GPA) with automatic SOMD audition scholarships."
+  net_price_calculator_url: "https://financialaid.uoregon.edu/net_price_calculator"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 4.0
+  play_write_synergy: 4.5
+  academic_science_breadth: 4.0
+  outcomes_network: 3.5
+  net_cost_ca_value: 2.5
+
+score_rationales:
+  jazz_trumpet_studio: "Direct mentorship from trumpeter-arranger and Jazz Director Paul Krueger across 3 big bands and 10 combos, backed by recent ITG Jazz Trumpet semi-finalist and GRAMMY-winning trumpet alumni."
+  composition_depth: "Strong jazz arranging/composition culture (2026 DownBeat Jazz Arrangement & ISJAC Owen Prize) paired with a respected concert composition studio (David Crumb, Robert Kyr) and Music Technology."
+  play_write_synergy: "Rare single-mentor integration: the jazz trumpet professor is also the big-band director and jazz arranging/composition teacher, giving trumpeter-writers immediate rehearsal and recording access."
+  academic_science_breadth: "AAU public R1 with strong life/earth/physical sciences and accessible minors without the extreme enrollment caps seen at UW or UT Austin."
+  outcomes_network: "Strong 2023–2026 DownBeat, ISJAC, and ITG competition results and West Coast alumni ties, though Eugene is a smaller college town (~2 hours from Portland)."
+  net_cost_ca_value: "No longer WUE-eligible and carries a $71,256 non-resident COA in 2026–27; value depends heavily on stacking Summit/Apex academic merit with SOMD audition scholarships."
+
+pros:
+  - "Ideal play-and-write mentorship: Jazz Studies Director Paul Krueger teaches jazz trumpet, directs the Oregon Jazz Ensemble, AND teaches jazz arranging/composition."
+  - "Fresh 2025–2026 hardware: 2025 DownBeat Graduate College Large Jazz Ensemble (OJE) and 2026 DownBeat Jazz Arrangement + ISJAC Owen Prize."
+  - "Large full-time music faculty and deep ensemble lineup (3 big bands, Latin Jazz Ensemble, 10 combos) with welcoming Target/Likely admissions."
+  - "Duck Tuition Guarantee locks tuition for 5 years, and every SOMD audition automatically counts for music scholarships."
+  - "AAU R1 STEM breadth with straightforward science minors and easy West Coast travel from California."
+
+watchouts:
+  - "NO LONGER participates in WUE—2026–27 out-of-state COA is $71,256 ($47,466 tuition/fees), making net price steep without strong merit + music scholarships."
+  - "Eugene is a smaller college town (~2 hours from Portland), offering fewer pro freelance club gigs than Seattle, Austin, Miami, or DFW."
+  - "Single full-time jazz trumpet faculty member (Paul Krueger) supported by graduate employees."
+  - "Dedicated Jazz Composition & Arranging concentration is formally an M.M. degree (though undergrads take arranging/composition coursework within the B.M. Jazz Studies)."
+
+sources:
+  - label: "UO School of Music & Dance — Jazz Studies Program"
+    url: "https://musicanddance.uoregon.edu/jazz-studies"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Oregon Jazz Ensemble & Director Paul Krueger"
+    url: "https://jazz.uoregon.edu/oregon-jazz-ensemble/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UO Jazz Studies Faculty Directory"
+    url: "https://musicanddance.uoregon.edu/directory/jazz-studies"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Paul Krueger — UO Faculty Profile"
+    url: "https://musicanddance.uoregon.edu/directory/faculty/all/kruegerp"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UO Composition Faculty Directory"
+    url: "https://musicanddance.uoregon.edu/directory/composition"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UO Undergraduate Music Admissions & Deadlines"
+    url: "https://musicanddance.uoregon.edu/admissions/undergraduate-music"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UO Undergraduate Music Auditions & Portfolios"
+    url: "https://musicanddance.uoregon.edu/undergraduate-music-auditions-and-portfolios"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UO Jazz Studies Awards and Honors (2023–2026)"
+    url: "https://jazz.uoregon.edu/awards-and-honors/"
+    category: "Outcomes"
+    verified_date: "2026-12-31"
+  - label: "UO 2026–2027 Undergraduate Cost of Attendance & Duck Tuition Guarantee"
+    url: "https://financialaid.uoregon.edu/cost_of_attendance"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UO WUE Discontinuation Notice"
+    url: "https://financialaid.uoregon.edu/western_undergraduate_exchange_scholarship"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UO Summit & Apex Scholarship Terms"
+    url: "https://financialaid.uoregon.edu/summit-apex-or-uo-excellence-scholarship-terms-and-conditions"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UO Net Price Calculator"
+    url: "https://financialaid.uoregon.edu/net_price_calculator"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UO Specialized Accreditation (NASM)"
+    url: "https://provost.uoregon.edu/specialized-accreditation"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — University of Oregon (IPEDS 209551)"
+    url: "https://collegescorecard.ed.gov/school/?209551"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

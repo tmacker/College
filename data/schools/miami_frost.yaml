@@ -1,0 +1,156 @@
+slug: "miami_frost"
+name: "University of Miami (Frost School of Music)"
+short_name: "Miami Frost"
+city: "Coral Gables"
+state: "FL"
+region: "South"
+institution_type: "University Conservatory"
+track_category: "University-Conservatory"
+admissions_tier: "Reach"
+ipeds_id: "135726"
+nasm_accredited: true
+website: "https://www.frost.miami.edu/"
+
+programs:
+  primary_jazz_degree: "B.M. in Studio Music and Jazz (Instrumental)"
+  primary_comp_degree: "B.M. in Composition (plus Studio Jazz Writing coursework/M.M. track and B.M. in Media Scoring & Production)"
+  recommended_path: "Apply to the B.M. in Studio Music and Jazz (Instrumental) on jazz trumpet and load electives/studio projects in jazz arranging, Studio Jazz Writing, and Frost's Henry Mancini Institute; alternatively, apply to B.M. in Composition with a jazz trumpet primary audition if concert/hybrid writing is your primary focus."
+  classical_vs_jazz_note: "Frost uniquely supports both worlds at an elite level: the Department of Studio Music and Jazz integrates jazz performance, jazz composition/arranging, studio recording, and music business, while the separate Composition department teaches contemporary concert/electroacoustic composition—and undergraduate Composition applicants may audition on jazz trumpet."
+  science_minor_feasibility: "Medium"
+  science_minor_details: "University of Miami requires all undergraduates to complete an Areas of Knowledge STEM cognate (minimum 9 credits), which can be expanded into a formal minor in the College of Arts & Sciences, College of Engineering, or Rosenstiel School of Marine, Atmospheric, and Earth Science. Pairing a full STEM minor with the credit-heavy B.M. requires AP/IB credit or careful four-year planning; the non-professional B.A. in Music offers wider room for a double major or science minor."
+
+admissions_2028:
+  application_portal: "Common App + UM Applicant Portal (Frost Music Supplemental Application)"
+  ea_ed_deadline: "Early Action: Nov 1, 2027 (required for UM Premier Scholarships; approved EA applicants audition on campus in Dec 2027; ED I/II not available for Jazz or Composition)"
+  main_deadline: "Regular Decision: Dec 1, 2027 (Common App recommended 1–2 weeks earlier to unlock UM Applicant Portal)"
+  prescreening_required: "Yes (Trumpet + Comp)"
+  audition_window: "Dec 2027 (Early Action) or Feb 2028 (Regular Decision)"
+  trumpet_audition_notes: "Prescreen requires 2–3 short jazz tunes with a small rhythm section across varied tempos/feels (swing, Latin, ballad; featured big-band solo recording permitted; original compositions/arrangements optional). Live audition requires a 10-song repertoire list (must include a blues, ballad, and Latin/bossa/bolero), 1–3 tunes played live, either a jazz/classical etude or a 1-minute jazz solo transcription, plus sight-reading (etude, big-band chart, and duet with faculty/TA)."
+  composition_portfolio_notes: "B.M. in Composition applicants must submit both a jazz/classical/contemporary primary-instrument prescreen/audition AND a portfolio of 3–4 original scores (not arrangements) with a single document linking to audio recordings (live preferred; MIDI accepted). B.M. Studio Music & Jazz applicants may include optional original charts/arrangements."
+
+faculty:
+  jazz_trumpet:
+    - name: "Brian Lynch"
+      role: "Professor of Jazz Trumpet; multi-GRAMMY-winning trumpeter, composer, and DownBeat Critics Poll honoree"
+      url: "https://scholarship.miami.edu/esploro/profile/brian_lynch"
+    - name: "John Daversa"
+      role: "Professor and Chair, Department of Studio Music & Jazz; multi-GRAMMY-winning trumpeter, composer, and arranger"
+      url: "https://people.miami.edu/profile/db95273b8cfb8fa2d59248442720390f"
+    - name: "Etienne Charles"
+      role: "Professor of Studio Music & Jazz; acclaimed Trinidadian-American trumpeter, composer, and bandleader"
+      url: "https://people.miami.edu/profile/8f174f1a7ebfac2a62b36bffe6a9da46"
+  composition_arranging:
+    - name: "Stephen Guerra Jr."
+      role: "Assistant Professor & Program Director, Studio Jazz Writing (jazz arranging and large-ensemble composition)"
+      url: "https://people.miami.edu/profile/0fe43f254d991485a300640aae69e748"
+    - name: "Composition Faculty (Charles Norman Mason, Lansing McLoskey, Dorothy Hindman)"
+      role: "Department of Music Theory & Composition (concert, electroacoustic, and contemporary composition)"
+      url: "https://composition.frost.miami.edu/faculty/index.html"
+
+outcomes:
+  recent_highlights:
+    - "2026 DownBeat 49th Annual Student Music Awards: Frost won 13 individual and 4 ensemble awards—including 2026 jazz trumpet graduate Sam Leviatin (mentored by Brian Lynch), who won Undergraduate Original Composition (Large Ensemble & Small Ensemble/Combo) and Graduate Outstanding Soloist."
+    - "2026 DownBeat SMAs: Studio Jazz Writing director Stephen Guerra Jr. mentored three graduate arranging winners (Justin Kinchen, Chelsea McBride, and Jorge Machain—2025 ASMAC Bill Conti Big Band Arranging 2nd-place winner); trumpeter Jacob Batchelder won Graduate Outstanding Soloist."
+    - "2025 DownBeat 48th Annual Student Music Awards: Frost captured 11 individual and 5 ensemble awards, including Dan VanZeeland (mentored by Stephen Guerra) winning Graduate Original Composition (Small Ensemble) and Studio Orchestra Arrangement."
+    - "Ongoing 2025–2026 GRAMMY and Latin GRAMMY nominations and wins across Frost faculty and alumni, plus strong placement in the 73rd Annual DownBeat Critics Poll (Dec 2025)."
+  career_ecosystem: "Premier conservatory-within-a-research-university ecosystem featuring the Henry Mancini Institute, Frost Jazz Orchestra, Stamps Jazz Quintet, high-end campus recording studios, and a vibrant South Florida Latin/Afro-Caribbean and touring jazz hub feeding NYC, LA, and Miami studio/bandleader careers."
+  scorecard_notes: "College Scorecard (IPEDS 135726) shows an 84% 6-year institutional graduation rate and $36,483 average annual net price. Federal Music (CIP 5009) bachelor's graduates carry relatively low median federal debt ($14,250), while 4-year median W-2 earnings ($29,090) reflect early-career freelance/1099 music income and graduate school continuation."
+
+scorecard:
+  grad_rate_pct: 84
+  avg_net_price_usd: 36483
+  music_median_debt_usd: 14250
+  music_earnings_4yr_usd: 29090
+  scorecard_url: "https://collegescorecard.ed.gov/school/?135726"
+
+financials:
+  tuition_type: "Private"
+  est_tuition_sticker: 66312
+  est_coa_sticker: 98872
+  aid_model: "Private need-based aid (FAFSA + CSS Profile) combined with competitive Frost music merit scholarships, Stamps Distinguished Ensembles scholarships, and UM Premier academic scholarships (Early Action required for Premier awards)."
+  ca_value_notes: "Very high private sticker price ($66,312 tuition; $98,872 total on-campus COA in 2026–27) plus cross-country travel from California. Worth applying Early Action (Nov 1, 2027) to compete for Premier/Stamps full-tuition or major merit packages, and run the NPC early to evaluate need-based institutional grants."
+  net_price_calculator_url: "https://npc.collegeboard.org/app/miami"
+  aid_forms: "FAFSA + CSS Profile"
+
+scores:
+  jazz_trumpet_studio: 5.0
+  composition_depth: 4.5
+  play_write_synergy: 5.0
+  academic_science_breadth: 4.0
+  outcomes_network: 5.0
+  net_cost_ca_value: 2.5
+
+score_rationales:
+  jazz_trumpet_studio: "Unrivaled three-professor jazz trumpet bench—GRAMMY winners Brian Lynch and John Daversa plus Etienne Charles—supported by elite big bands, combos, and recording opportunities."
+  composition_depth: "Top-tier jazz arranging/writing under Stephen Guerra Jr. paired with full concert composition and media scoring departments, evidenced by repeated 2025–2026 DownBeat composition and arranging wins."
+  play_write_synergy: "Frost explicitly trains the 'total musician'—jazz trumpet players routinely compose, arrange, record, and win national writing awards while studying performance."
+  academic_science_breadth: "R1 university with a built-in STEM cognate requirement and strong marine/natural sciences, though completing a full STEM minor alongside a B.M. takes careful planning."
+  outcomes_network: "National benchmark in 2025–2026 DownBeat Student Music Awards and GRAMMY recognition, backed by an 84% graduation rate and low $14,250 median federal music debt."
+  net_cost_ca_value: "Nearly $99k annual sticker COA makes Frost financially challenging for California families unless major Frost merit, Stamps, or strong need-based aid closes the gap."
+
+pros:
+  - "Arguably the strongest jazz trumpet faculty trio in the nation (Brian Lynch, John Daversa, Etienne Charles)."
+  - "Proven play-plus-write synergy: a Frost jazz trumpet undergrad swept three 2026 DownBeat awards across both performance and large/small-ensemble composition."
+  - "Built-in recording/production culture, Henry Mancini Institute, and rich Afro-Caribbean/Latin jazz ecosystem in Miami."
+  - "Strong R1 academics with a required STEM cognate and access to minors across Arts & Sciences and Marine Science."
+  - "Low federal median Music debt ($14,250) and high 84% graduation rate."
+
+watchouts:
+  - "Very high 2026–27 sticker cost ($98,872 on-campus COA; $66,312 tuition) and $36,483 average net price."
+  - "Requires both FAFSA and CSS Profile for need-based aid; Early Action (Nov 1, 2027) is mandatory for UM Premier Scholarships and requires a December campus audition."
+  - "Prescreening is mandatory for all jazz and composition applicants; competitive admission both academically (19% UM admit rate) and musically."
+  - "Cross-country flights from California add recurring travel costs."
+
+sources:
+  - label: "Frost School of Music Home"
+    url: "https://www.frost.miami.edu/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "B.M. in Studio Music and Jazz (Instrumental)"
+    url: "https://jazz.frost.miami.edu/degrees-and-programs/bachelor-degrees/studio-music-and-jazz-instrumental-bm/index.html"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Frost Jazz Faculty Directory"
+    url: "https://jazz.frost.miami.edu/faculty/index.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Frost Composition Faculty Directory"
+    url: "https://composition.frost.miami.edu/faculty/index.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Frost Undergraduate How to Apply & Deadlines"
+    url: "https://admissions.frost.miami.edu/undergraduate/how-to-apply/index.html"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "Frost Undergraduate Jazz Audition Requirements"
+    url: "https://admissions.frost.miami.edu/undergraduate/audition-requirements/jazz/index.html"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "Frost Undergraduate Composition Portfolio Requirements"
+    url: "https://admissions.frost.miami.edu/undergraduate/audition-requirements/composition/index.html"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "Frost Students Honored in 2026 DownBeat Student Music Awards"
+    url: "https://news.miami.edu/frost/stories/2026/05/downbeat-student-awards-2026.html"
+    category: "Outcomes"
+    verified_date: "2026-12-31"
+  - label: "Frost Students Honored in 2025 DownBeat Student Music Awards"
+    url: "https://news.miami.edu/frost/stories/2025/05/downbeat-students-2025.html"
+    category: "Outcomes"
+    verified_date: "2026-12-31"
+  - label: "UM 2026–2027 Undergraduate Cost of Attendance"
+    url: "https://finaid.miami.edu/cost/index.html"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UM Areas of Knowledge & STEM Cognates"
+    url: "https://ua.miami.edu/academic-planning/glossary.html"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "University of Miami Net Price Calculator (College Board)"
+    url: "https://npc.collegeboard.org/app/miami"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — University of Miami (IPEDS 135726)"
+    url: "https://collegescorecard.ed.gov/school/?135726"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

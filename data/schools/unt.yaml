@@ -1,0 +1,160 @@
+slug: "unt"
+name: "University of North Texas (College of Music)"
+short_name: "UNT"
+city: "Denton"
+state: "TX"
+region: "South"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Reach / Target"
+ipeds_id: "227216"
+nasm_accredited: true
+website: "https://music.unt.edu/"
+
+programs:
+  primary_jazz_degree: "B.M. in Jazz Studies (Instrumental Performance Emphasis)"
+  primary_comp_degree: "B.M. in Jazz Studies (Jazz Arranging Emphasis) or B.M. in Composition"
+  recommended_path: "Audition on jazz trumpet for the B.M. in Jazz Studies; take the core jazz arranging sequence and apply for the Undergraduate Arranging Emphasis Qualification with Prof. Richard DeRosa (or remain in Instrumental Performance while writing for Lab Bands and combos)."
+  classical_vs_jazz_note: "UNT separates Jazz Arranging/Composition (inside the Division of Jazz Studies under Richard DeRosa and Alan Baylock, focusing on big band, small group, and studio orchestra jazz writing) from its classical/contemporary Division of Composition Studies (chaired by Sungji Hong) and B.A. in Commercial Music (Music for Media track). Both divisions are large and rigorous."
+  science_minor_feasibility: "Medium"
+  science_minor_details: "UNT is a comprehensive public R1 with a full College of Science offering biology, chemistry, physics, math, and computer science minors. However, the B.M. in Jazz Studies is credit-dense, requires a grade of B or better in all major jazz courses, and mandates Lab Band auditions every long semester—so completing a lab-heavy science minor typically requires AP/dual-enrollment transfer credits, summer classes, or a 9th semester."
+
+admissions_2028:
+  application_portal: "ApplyTexas or Common App (UNT) + Acceptd (College of Music)"
+  ea_ed_deadline: "Early audition priority: Nov 1, 2027 (for December 2027 live audition date)"
+  main_deadline: "Priority deadline: Dec 1, 2027 (for Jan/Feb 2028 live auditions); final Jazz Studies video/portfolio deadline: Feb 1, 2028"
+  prescreening_required: "Yes (Trumpet)"
+  audition_window: "Dec 2027 – Feb 2028 (in-person auditions in Denton, TX)"
+  trumpet_audition_notes: "All Jazz Studies areas require an Acceptd preliminary screening video (unedited video recordings within 6 months): upload three separate video files of contrasting jazz standards (e.g., blues, bossa, up-tempo, ballad). Invited applicants complete a live audition on campus in Denton (or approved virtual/final video option if spots fill), with sight-reading evaluated live."
+  composition_portfolio_notes: "Undergraduates aiming for the B.M. in Jazz Studies (Jazz Arranging emphasis) enter via their primary instrument audition and later pass the Undergraduate Arranging Emphasis Qualification with Richard DeRosa. Applicants to the classical B.M. in Composition must audition on their primary instrument and may submit an optional portfolio (2–3 PDF scores + MP3/MP4 or MIDI recordings + list of works) plus a faculty interview."
+
+faculty:
+  jazz_trumpet:
+    - name: "Philip Dizack"
+      role: "Associate Professor of Jazz Trumpet (Improvisation Emphasis) & Jazz Chamber Music Coordinator; ECM recording artist, NTC & Carmine Caruso winner"
+      url: "https://music.unt.edu/people/philip-dizack.html"
+    - name: "Rob Parton"
+      role: "Professor of Jazz Trumpet (Lead Trumpet Emphasis) & Director, Two O'Clock Lab Band"
+      url: "https://music.unt.edu/people/rob-parton.html"
+  composition_arranging:
+    - name: "Richard DeRosa"
+      role: "Professor & Director of Jazz Composition and Arranging; GRAMMY-nominated composer/arranger for Wynton Marsalis/JLCO and WDR Big Band"
+      url: "https://music.unt.edu/people/richard-derosa.html"
+    - name: "Alan Baylock"
+      role: "Professor of Jazz Studies & Director, One O'Clock Lab Band; nationally published big-band composer/arranger and co-founder of Brava Jazz Publishing"
+      url: "https://music.unt.edu/people/alan-baylock.html"
+    - name: "Sungji Hong"
+      role: "Associate Professor & Chair, Division of Composition Studies (contemporary concert composition)"
+      url: "https://music.unt.edu/people/sungji-hong.html"
+
+outcomes:
+  recent_highlights:
+    - "2026 DownBeat 49th Annual SMAs & 2026 ASCAP Herb Alpert Young Jazz Composer Award: UNT jazz composer Teresa Um won three 2026 DownBeat College/Graduate awards (Large Ensemble Original Composition for 'Phonophobia' recorded by the One O'Clock Lab Band on Lab 2025, Small Ensemble Original Composition, and Big Band Arrangement) plus the 2026 ASCAP Herb Alpert Award."
+    - "2023–2024: LA-based UNT jazz composition student Jack Lanhardt (studying with Richard DeRosa) won the 2023 ASCAP Herb Alpert Young Jazz Composers Award and the 2024 DownBeat Student Music Award for Big Band Jazz Arrangement."
+    - "One O'Clock Lab Band (seven-time GRAMMY-nominated flagship ensemble) continues annual professional album releases (Lab 2023, Lab 2025) featuring original student compositions and arrangements."
+    - "UNT Jazz Singers and vocal ensemble Avenue C earned recent DownBeat Student Music Awards, with student originals featured on commercial UNT Jazz releases."
+  career_ecosystem: "The largest public collegiate jazz ecosystem in the U.S.: nine tiered Lab Bands, dozens of combos, dedicated recording services, and proximity to Dallas–Fort Worth (35 miles south) for paid commercial/club gigs, paired with a massive national alumni pipeline into NYC, Los Angeles film/TV/studio work, and major touring big bands."
+  scorecard_notes: "College Scorecard (IPEDS 227216) reports a 63% 6-year institutional completion rate and a very low $15,358 average net price. Federal Music (CIP 5009) bachelor's graduates (198 recent graduates/yr) carry $23,259 median federal debt and earn $43,561 one year after graduation (4-year CIP 5009 earnings not publicly published in latest table; set to null)."
+
+scorecard:
+  grad_rate_pct: 63
+  avg_net_price_usd: 15358
+  music_median_debt_usd: 23259
+  music_earnings_4yr_usd: null
+  scorecard_url: "https://collegescorecard.ed.gov/school/?227216"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 24932
+  est_coa_sticker: 43321
+  aid_model: "Texas Competitive Scholarship Waiver + UNT Excellence Academic Scholarships + College of Music audition scholarships (FAFSA only)."
+  ca_value_notes: "GAME-CHANGER FOR CALIFORNIA STUDENTS: Under Texas law, any non-Texas resident who earns a UNT competitive scholarship of at least $1,000/year (academic UNT Excellence or College of Music talent award) qualifies for the Competitive Scholarship Waiver, reducing tuition from $24,932 non-resident down to Texas in-state rates (~$11,309 tuition/fees; ~$29,698 total on-campus COA in low-cost Denton)—cheaper than staying in-state at a UC!"
+  net_price_calculator_url: "https://estimatemytuition.unt.edu/"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 5.0
+  composition_depth: 5.0
+  play_write_synergy: 5.0
+  academic_science_breadth: 3.0
+  outcomes_network: 4.5
+  net_cost_ca_value: 4.5
+
+score_rationales:
+  jazz_trumpet_studio: "Dedicated two-track jazz trumpet faculty (Philip Dizack for improv/small group, Rob Parton for lead/big band) feeding nine Lab Bands including the iconic One O'Clock."
+  composition_depth: "Gold-standard undergraduate Jazz Arranging specialization under Richard DeRosa and Alan Baylock, plus full classical composition and commercial/media scoring tracks."
+  play_write_synergy: "Built from the ground up for player-writers: jazz trumpeters perform in Lab Bands and combos while getting original charts read and recorded on professional UNT albums."
+  academic_science_breadth: "Full R1 College of Science is available, but UNT's intense music-school culture and dense B.M. requirements make a lab science minor harder to fit in four years than at BA-friendly flagships."
+  outcomes_network: "Perennial national leader in DownBeat SMAs, ASCAP Herb Alpert awards, and pro studio/touring alumni placement; moderated slightly by UNT's 63% campus-wide graduation rate."
+  net_cost_ca_value: "Unbeatable out-of-state ROI: a $1,000+ competitive scholarship unlocks Texas in-state tuition (~$29.7k total COA), rivaling or beating California in-state UC costs."
+
+pros:
+  - "Competitive Scholarship Waiver ($1,000+ UNT scholarship) drops California students to Texas in-state tuition (~$29.7k total COA)."
+  - "Dual specialized jazz trumpet faculty (Philip Dizack for modern improvisation + Rob Parton for lead trumpet/big band)."
+  - "Dedicated undergraduate B.M. Jazz Studies (Jazz Arranging emphasis) with Richard DeRosa—and real Lab Band readings/recordings of student charts."
+  - "Unmatched peer density (9 Lab Bands + combos) and strong 2024–2026 DownBeat and ASCAP Herb Alpert composition/arranging track record."
+  - "Low cost of living in Denton with direct access to Dallas–Fort Worth gigs and DFW airport for California flights."
+
+watchouts:
+  - "Cutthroat chair-audition culture (Lab Band auditions every long semester) and a strict B-or-better minimum grade requirement in all Jazz Studies courses."
+  - "University-wide 6-year graduation rate (63%) is lower than selective R1 flagships, though dedicated music majors who stay on track graduate strongly."
+  - "Large incoming jazz cohort means undergrads often compete with elite master's and doctoral students for top ensemble chairs (One O'Clock / Two O'Clock)."
+  - "Fitting a full STEM minor alongside a B.M. Jazz Studies degree requires AP credits or extra terms."
+
+sources:
+  - label: "UNT College of Music Home"
+    url: "https://music.unt.edu/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UNT Jazz Studies Student Handbook (Degree Plans & Lab Bands)"
+    url: "https://music.unt.edu/jazz/current-students/handbook.html"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UNT Undergraduate Arranging Emphasis Qualification"
+    url: "https://music.unt.edu/jazz/arranging-emphasis-qualification.html"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UNT College of Music Admission Deadlines"
+    url: "https://music.unt.edu/admissions/deadlines.html"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UNT Undergraduate Audition & Screening Requirements"
+    url: "https://music.unt.edu/admissions/undergraduate-repertoire.html"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "Philip Dizack — UNT Faculty Profile"
+    url: "https://music.unt.edu/people/philip-dizack.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Rob Parton — UNT Faculty Profile"
+    url: "https://music.unt.edu/people/rob-parton.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Richard DeRosa — UNT Faculty Profile"
+    url: "https://music.unt.edu/people/richard-derosa.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Alan Baylock — UNT Faculty Profile"
+    url: "https://music.unt.edu/people/alan-baylock.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Sungji Hong — Chair of Composition Studies"
+    url: "https://music.unt.edu/people/sungji-hong.html"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UNT Competitive Scholarship Waiver (Out-of-State Tuition Waiver)"
+    url: "https://financialaid.unt.edu/competitive-scholarship-waiver.html"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UNT Undergraduate Cost of Attendance"
+    url: "https://financialaid.unt.edu/undergraduate.html"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UNT Tuition Estimator"
+    url: "https://estimatemytuition.unt.edu/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — University of North Texas (IPEDS 227216)"
+    url: "https://collegescorecard.ed.gov/school/?227216"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment & secrets (e.g., DATA_GOV_API_KEY)
+.env
+.env.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+~$*.xlsx

@@ -1,0 +1,143 @@
+slug: "william_paterson"
+name: "William Paterson University (Jazz Studies)"
+short_name: "William Paterson"
+city: "Wayne"
+state: "NJ"
+region: "East Coast"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Likely / High Value"
+ipeds_id: "187444"
+nasm_accredited: true
+website: "https://www.wpunj.edu/cohss/departments/music/jazz-studies"
+
+programs:
+  primary_jazz_degree: "BM in Jazz Studies and Performance (also tracks in Sound Engineering Arts, Music & Entertainment Industries, and Music Education)"
+  primary_comp_degree: "Jazz Arranging & Composition sequence within BM Jazz Studies (dedicated MM in Jazz Studies — Arranging track at graduate level)"
+  recommended_path: "Enroll in the tightly capped (~60 students) BM in Jazz Studies and Performance to study jazz trumpet with NYC greats (Jeremy Pelt, Cecil Bridgewater, Bill Mobley) and jazz arranging/composition with 3x Grammy nominee Pete McGuinness and Mitch Butler, while taking advantage of WPU's Out-of-State Tuition Waiver and proximity to Manhattan (20 miles east)."
+  classical_vs_jazz_note: "Pure NYC-tradition jazz arranging and composition focus: undergraduates complete full sequences in small-group and big-band arranging, improvisation, jazz analysis, and ear training (plus optional Sound Engineering Arts crossover for recording original charts). There is no classical orchestral composition conservatory major; dedicated Jazz Arranging specialization is housed at the MM level."
+  science_minor_feasibility: "Medium"
+  science_minor_details: "WPU's College of Science and Health offers undergraduate minors in Biology, Chemistry, Physics, Mathematics, and Computer Science, so a science minor is feasible alongside a BM with careful scheduling—though WPU is a regional public comprehensive university rather than an R1 STEM powerhouse."
+
+admissions_2028:
+  application_portal: "WPU Online Application or Common App + Music Department Application (via My Application Status Page after receiving WPU 855 student ID)"
+  ea_ed_deadline: "Jan 1, 2028 (Priority deadline for full institutional scholarship consideration)"
+  main_deadline: "Feb 1, 2028 (Final deadline for Fall 2028 Jazz Studies applications and all recorded audition materials)"
+  prescreening_required: "Recorded Audition Only (No In-Person Jazz Auditions)"
+  audition_window: "Recorded submission due Feb 1, 2028 (Jan 1, 2028 priority for scholarships)"
+  trumpet_audition_notes: "All undergraduate Jazz Studies auditions are evaluated strictly by uploaded recording (no in-person auditions; note department apply page specifies audio recordings, audition page notes audio/video—confirm format on portal). Perform at least 3 tunes demonstrating group + solo playing: 1 up-tempo (e.g., Cherokee, Ornithology, Just Friends), 1 medium-tempo (e.g., All the Things You Are, Have You Met Miss Jones?), and 1 ballad (e.g., Body and Soul, In a Sentimental Mood). One improvised chorus in both the medium and up-tempo tunes MUST be performed completely unaccompanied. Plus a separate ear-training pitch-matching recording."
+  composition_portfolio_notes: "No separate undergraduate composition portfolio is required for admission to the BM in Jazz Studies and Performance; jazz arranging/composition coursework begins within the BM curriculum (dedicated composition/arranging portfolio applies to WPU's MM in Jazz Studies — Arranging track)."
+
+faculty:
+  jazz_trumpet:
+    - name: "Jeremy Pelt"
+      role: "Adjunct Faculty, Jazz Trumpet (Internationally acclaimed NYC trumpeter & bandleader)"
+      url: "https://www.wpunj.edu/cohss/departments/music/faculty/"
+    - name: "Cecil Bridgewater"
+      role: "Adjunct Faculty, Jazz Arranging & Trumpet (Veteran Thad Jones/Mel Lewis & Max Roach trumpeter; Grammy-nominated arranger)"
+      url: "https://www.wpunj.edu/cohss/departments/music/faculty/"
+  composition_arranging:
+    - name: "Pete McGuinness"
+      role: "Arranging Area Coordinator (3x Grammy-nominated jazz composer-arranger; NYC big band leader)"
+      url: "https://wpconnect.wpunj.edu/directories/faculty/default.cfm?user=mcguinnessp1"
+    - name: "Mitch Butler"
+      role: "Full-time Faculty, Jazz Studies Coordinator & Director of the Big Band (Jazz trombonist, composer & arranger)"
+      url: "https://www.wpunj.edu/cohss/departments/music/faculty/"
+    - name: "Bill Charlap"
+      role: "Director of Jazz Studies (Grammy-winning jazz pianist)"
+      url: "https://www.wpunj.edu/cohss/departments/music/faculty/"
+
+outcomes:
+  recent_highlights:
+    - "WPU Jazz Orchestra, WP Female Composer Ensemble, and WP Woody Shaw Ensemble headlined Dizzy's Club at Jazz at Lincoln Center in NYC (March 2026)."
+    - "Three WPU students won prizes across all three categories of the 2026 New Jersey Jazz Society (NJJS) Juried Scholarship Competition: Sally Shupe (Instrumental), Kyra Cioffi (Vocal), and Simon Bahadoran (Jazz Composition)."
+    - "Celebrated the 50th anniversary of WPU's historic Jazz Studies program (founded 1973) and ongoing Jazz Room concert series (launched 1978, longest-running campus jazz series in the US) featuring Bob Mintzer, Carl Allen, Camille Thurman, and the permanently resident Vanguard Jazz Orchestra."
+    - "All student performances are professionally multi-track recorded by WPU's Billboard-recognized Sound Engineering Arts & Music Industry students."
+  career_ecosystem: "250-acre suburban NJ campus just 20 miles west of Manhattan—students immerse in 24 small and large jazz ensembles per semester (capped at ~60 total jazz majors), open Sunday Jazz Room concerts for NYC legends, interact with the permanently resident Vanguard Jazz Orchestra, and gig/network directly in New York City at public-university prices."
+  scorecard_notes: "College Scorecard reports a low institution-wide 6-year graduation rate of 44.0% (2024 IPEDS, reflecting a broad commuter/regional student body) and $13,509 average net price (primarily NJ residents). Note that the tightly selective 60-student Jazz Studies cohort has much higher artistic engagement than general campus averages. Bachelor's CIP 5009 earnings/debt are not listed here."
+
+scorecard:
+  grad_rate_pct: 44.0
+  avg_net_price_usd: 13509
+  music_median_debt_usd: null
+  music_earnings_4yr_usd: null
+  scorecard_url: "https://collegescorecard.ed.gov/school/?187444"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 27384
+  est_coa_sticker: 47306
+  aid_model: "Low public base tuition + WPU Out-of-State Tuition Waivers allowing qualified domestic out-of-state students to pay the NJ in-state rate ($17,324/yr tuition & fees, saving ~$10,626/yr), plus freshman merit scholarships and endowed jazz awards (e.g., Rufus Reid Endowed Scholarship)."
+  ca_value_notes: "Unbeatable NYC-metro financial value for California families: 2026–27 out-of-state tuition & mandatory fees are $27,950/yr ($13,975/sem, plus $540/sem in music program & private lesson fees) for an estimated COA of ~$47,306—less than half the cost of NYC private conservatories (MSM/Juilliard/New School), and dropping to ~$36,700 COA if awarded the Out-of-State Tuition Waiver."
+  net_price_calculator_url: "https://wpunj.clearcostcalculator.com/student"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.5
+  composition_depth: 4.0
+  play_write_synergy: 4.5
+  academic_science_breadth: 3.0
+  outcomes_network: 4.0
+  net_cost_ca_value: 4.5
+
+score_rationales:
+  jazz_trumpet_studio: "NYC A-list faculty (Jeremy Pelt, Cecil Bridgewater, Bill Charlap, Vincent Herring, Johnathan Blake, Joe Farnsworth), Vanguard Jazz Orchestra in permanent residence, and 24 ensembles for only ~60 jazz majors."
+  composition_depth: "Strong practical jazz arranging and composition under 3x Grammy nominee Pete McGuinness, Cecil Bridgewater, and Mitch Butler, though lacking a classical/orchestral composition conservatory department."
+  play_write_synergy: "Small-group-first culture with 24 ensembles, twice-semester faculty-critiqued Dialogue Days, a dedicated Composer Ensemble, and free multi-track recordings by Sound Engineering Arts majors."
+  academic_science_breadth: "College of Science and Health offers standard STEM minors (Biology, Chemistry, CS, Math), but WPU lacks R1 research university depth or formal Music+STEM dual-degree infrastructure."
+  outcomes_network: "Direct NYC club access (Dizzy's Club showcases, 2026 NJJS composition/performance wins, 50+ years of NYC jazz alumni), tempered by a weak 44% institution-wide graduation rate."
+  net_cost_ca_value: "Premier East Coast ROI: ~$47K out-of-state COA (and ~$36.7K with WPU's Out-of-State Tuition Waiver) gives California students genuine NYC jazz faculty at roughly 40% of Manhattan conservatory cost."
+
+pros:
+  - "Massive NYC-metro value: 2026–27 out-of-state tuition & fees are $27,950/yr, and qualified domestic out-of-state students can receive an Out-of-State Tuition Waiver down to the $17,324 NJ in-state rate."
+  - "Intimate ~60-student jazz program with 24 ensembles per semester, permanently resident Vanguard Jazz Orchestra, and NYC A-list faculty (Bill Charlap, Jeremy Pelt, Cecil Bridgewater, Pete McGuinness)."
+  - "No costly East Coast audition flight needed—Jazz Studies auditions are 100% recorded (due Feb 1; Jan 1 priority for scholarships)."
+  - "Student original charts and combos get professionally multi-track recorded by WPU's Sound Engineering Arts program and perform at Dizzy's Club in NYC."
+
+watchouts:
+  - "Institution-wide 6-year graduation rate is low (~44%), and broader campus academic/STEM prestige is far below R1 research universities."
+  - "Suburban Wayne, NJ campus is 20 miles from Manhattan (car or NJ Transit bus/train required for NYC gigs)."
+  - "No classical composition conservatory track; dedicated Jazz Arranging degree concentration is at the Master's (MM) level."
+  - "Unaccompanied improvised choruses are strictly required in the recorded audition—must prepare specifically for WPU's format."
+
+sources:
+  - label: "William Paterson Jazz Studies Program Overview"
+    url: "https://www.wpunj.edu/cohss/departments/music/jazz-studies"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "WPU BM Jazz Admissions Steps & Deadlines"
+    url: "https://www.wpunj.edu/cohss/departments/music/prospective-students/apply/admissionsUGjazz.html"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "WPU Undergraduate Jazz Audition Requirements"
+    url: "https://www.wpunj.edu/cohss/departments/music/prospective-students/audition/auditionsUGjazz.html"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "WPU Music Faculty Directory (Jeremy Pelt, Cecil Bridgewater, Bill Charlap, Mitch Butler)"
+    url: "https://www.wpunj.edu/cohss/departments/music/faculty/"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "Pete McGuinness Faculty Profile (Arranging Coordinator)"
+    url: "https://wpconnect.wpunj.edu/directories/faculty/default.cfm?user=mcguinnessp1"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "WPU 2026–27 Undergraduate Tuition, Fees & Out-of-State Waivers"
+    url: "https://www.wpunj.edu/studentaccounts/tuition-and-fees/"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "WPU Net Price Calculator"
+    url: "https://wpunj.clearcostcalculator.com/student"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "WPU Department of Music (NASM Accreditation)"
+    url: "https://www.wpunj.edu/cohss/departments/music/"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "WP Jazz Students at Dizzy's Club in NYC (March 2026)"
+    url: "https://www.wpunj.edu/articles/news/2026-03-13/wp-jazz-students-to-perform-at-dizzy-s-club-in-new-york-city-on-march-30"
+    category: "Outcomes"
+    verified_date: "2026-12-30"
+  - label: "William Paterson University College Scorecard Profile"
+    url: "https://collegescorecard.ed.gov/school/?187444"
+    category: "Scorecard"
+    verified_date: "2026-12-30"

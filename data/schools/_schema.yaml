@@ -1,0 +1,77 @@
+# Schema Reference for data/schools/<slug>.yaml
+# Every school file MUST conform to these keys so build_all.py, score_and_rank.py,
+# build_dossiers.py, build_tracker_xlsx.py, build_dashboard.py, and verify_links.py work reliably.
+
+schema_version: "1.0"
+required_fields:
+  slug: "lowercase_underscore_id (matches filename)"
+  name: "Official School / Conservatory Name"
+  short_name: "Short label for charts and tables"
+  city: "City"
+  state: "2-letter US state code"
+  region: "California | West / Mountain | East Coast | Midwest | South"
+  institution_type: "Standalone Conservatory | University Conservatory | Research University (Public) | Research University (Private)"
+  track_category: "Conservatory | University-Conservatory | CA & WUE Public"
+  admissions_tier: "Far Reach | Reach | Reach / Target | Target | Target / Likely | Likely / High Value"
+  ipeds_id: "6-digit NCES/IPEDS UnitID (for College Scorecard API lookup)"
+  nasm_accredited: "true | false | N/A (e.g., independent conservatory with regional accreditation)"
+  website: "Primary music school or department URL"
+  programs:
+    primary_jazz_degree: "Exact jazz performance/studies degree name"
+    primary_comp_degree: "Exact jazz/contemporary/classical composition degree name"
+    recommended_path: "Actionable guidance for a jazz trumpet + composition student"
+    classical_vs_jazz_note: "Explicit explanation of whether composition is classical, jazz, or hybrid"
+    science_minor_feasibility: "High | Medium | Via Partner Consortium | Limited / None"
+    science_minor_details: "Specific rules for adding a STEM minor or dual degree"
+  admissions_2028:
+    application_portal: "Common App + Acceptd / UC App + Acceptd / CSU Apply / Direct"
+    ea_ed_deadline: "Early Action / ED info or N/A"
+    main_deadline: "Target Fall 2028 cycle deadline (typically Fall 2027)"
+    prescreening_required: "Yes (Trumpet + Comp) | Yes (Trumpet) | Portfolio Only | No (Live Audition) | Optional"
+    audition_window: "Jan–Mar 2028 or specific window"
+    trumpet_audition_notes: "Expected jazz trumpet repertoire / sight-reading / rhythm section format"
+    composition_portfolio_notes: "Required score count, live vs MIDI recordings, essays/interviews"
+  faculty:
+    jazz_trumpet:
+      - name: "Professor Name"
+        role: "Title / notable affiliation"
+        url: "Verified faculty bio or studio page URL"
+    composition_arranging:
+      - name: "Professor Name"
+        role: "Title / specialty"
+        url: "Verified faculty bio or department page URL"
+  outcomes:
+    recent_highlights:
+      - "2022–2026 traceable award, DownBeat/ASCAP/NTC recognition, or notable young alumni outcome"
+    career_ecosystem: "Local gigging/industry network and typical graduate paths"
+    scorecard_notes: "Context on federal Music (CIP 5009) or institutional outcomes"
+  financials:
+    tuition_type: "CA In-State | WUE Eligible | Private | Out-of-State Public"
+    est_tuition_sticker: "Annual tuition integer (USD, latest published)"
+    est_coa_sticker: "Annual full Cost of Attendance integer (USD, latest published)"
+    aid_model: "Short summary of merit/need/in-state aid model"
+    ca_value_notes: "Specific California family advantages (Cal Grant, WUE, income threshold, scholarship waiver)"
+    net_price_calculator_url: "Direct official NPC URL"
+    aid_forms: "FAFSA | FAFSA + CSS Profile"
+  scores:
+    # Each score 1.0 to 5.0 (half-point increments allowed)
+    jazz_trumpet_studio: 4.5
+    composition_depth: 4.5
+    play_write_synergy: 4.5
+    academic_science_breadth: 4.0
+    outcomes_network: 4.5
+    net_cost_ca_value: 3.5
+  score_rationales:
+    jazz_trumpet_studio: "1-2 sentence evidence-backed rationale"
+    composition_depth: "1-2 sentence evidence-backed rationale"
+    play_write_synergy: "1-2 sentence evidence-backed rationale"
+    academic_science_breadth: "1-2 sentence evidence-backed rationale"
+    outcomes_network: "1-2 sentence evidence-backed rationale"
+    net_cost_ca_value: "1-2 sentence evidence-backed rationale"
+  pros: ["Bullet 1", "Bullet 2"]
+  watchouts: ["Bullet 1", "Bullet 2"]
+  sources:
+    - label: "Official Page Title"
+      url: "https://..."
+      category: "Program | Admissions | Faculty | Outcomes | Financial Aid | Scorecard"
+      verified_date: "2026-12-30"

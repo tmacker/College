@@ -1,0 +1,162 @@
+slug: "cu_boulder"
+name: "University of Colorado Boulder (Thompson Jazz Studies)"
+short_name: "CU Boulder"
+city: "Boulder"
+state: "CO"
+region: "West / Mountain"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Target"
+ipeds_id: "126614"
+nasm_accredited: true
+website: "https://www.colorado.edu/music/ensembles/thompson-jazz-studies-program"
+
+programs:
+  primary_jazz_degree: "B.M. in Jazz Studies (or B.A. in Music with Emphasis in Jazz)"
+  primary_comp_degree: "B.M. in Composition (plus Thompson Jazz Composers Orchestra & jazz arranging/composition coursework; M.M. in Jazz Composition at graduate level)"
+  recommended_path: "Audition on jazz trumpet for the B.M. in Jazz Studies (or B.A. in Music with Jazz emphasis if double-majoring in a STEM field), write actively for your combos and the Thompson Jazz Composers Orchestra, and take jazz arranging/composition electives with John Gunther and Annie Booth alongside optional concert composition or Music Technology certificate coursework."
+  classical_vs_jazz_note: "CU Boulder's College of Music houses a dedicated Thompson Jazz Studies Program (emphasizing jazz improvisation, combo writing, and big-band arranging via the Thompson Jazz Composers Orchestra) alongside a separate classical/contemporary Composition department chaired by Pulitzer finalist Carter Pann (whose B.M. Composition welcomes diverse sound mediums and does not require a classical instrumental audition)."
+  science_minor_feasibility: "High"
+  science_minor_details: "Exceptionally friendly to STEM double majors and minors: approximately 25% of CU Boulder College of Music undergraduates pursue a double major outside music, and the college even offers a formal B.A. in Music in conjunction with an Engineering degree. Minors across Physics, Aerospace, Earth/Environmental Sciences, Biology, and Computer Science are straightforward—especially on the B.A. Music (Jazz Emphasis) track."
+
+admissions_2028:
+  application_portal: "Common App (CU Boulder) + CU Boulder Application Status Page (College of Music Application)"
+  ea_ed_deadline: "Early Action (CU Boulder): Nov 15, 2027 (non-binding)"
+  main_deadline: "Priority College of Music deadline: Dec 1, 2027 (mandatory for Composition portfolio; strongly recommended for Jazz); CU Regular Decision: Jan 15, 2028; final Jazz application/recorded audition deadline: Feb 1, 2028"
+  prescreening_required: "Portfolio Only"
+  audition_window: "Jan–Feb 2028 (college-wide audition days in mid-Jan and early-to-mid Feb 2028; both in-person and remote video + Zoom interview options)"
+  trumpet_audition_notes: "No prescreening for undergraduate Jazz Trumpet. Prepare at least 3 contrasting jazz selections (melody + improvisation) from styles including 12-bar blues (e.g., 'Blues for Alice', 'Now's the Time'), medium up-tempo swing ('Green Dolphin Street', 'Stella by Starlight'), bebop ('Confirmation', 'Oleo'), Latin/bossa ('Black Orpheus', 'Wave'), ballad ('Body and Soul'), or jazz waltz ('All Blues'). Also requires a 500-word music essay and 1 music teacher recommendation. Remote option: upload video (live band or iReal Pro/Aebersold backing track) + complete a Zoom faculty interview."
+  composition_portfolio_notes: "B.M. in Composition applicants must submit a portfolio by Dec 1, 2027 containing 3 or more original works with recordings (scores, code, or video encouraged) and complete a required live or Zoom composition interview (no instrumental audition required for the non-performance Composition track). Jazz Studies applicants write within combos and the Thompson Jazz Composers Orchestra without a separate undergraduate jazz-comp portfolio."
+
+faculty:
+  jazz_trumpet:
+    - name: "Brad Goode"
+      role: "Professor of Jazz Studies (Jazz Trumpet); acclaimed jazz trumpeter, improviser, and pedagogue"
+      url: "https://www.colorado.edu/music/brad-goode"
+    - name: "Hugh Ragin"
+      role: "Assistant Teaching Professor of Jazz Studies (Jazz Trumpet); renowned modern/avant-garde jazz trumpeter"
+      url: "https://www.colorado.edu/music/academics/departments/jazz-studies/jazz-studies-faculty"
+    - name: "Gregory Gisbert"
+      role: "Lecturer in Jazz Studies (Jazz Trumpet); lead trumpeter with the Maria Schneider Orchestra and veteran big-band/studio artist"
+      url: "https://www.colorado.edu/music/academics/departments/jazz-studies/jazz-studies-faculty"
+  composition_arranging:
+    - name: "John Gunther"
+      role: "Professor & Director, Thompson Jazz Studies Program (jazz composition, improvisation, Boulder Laptop Orchestra / STEM-arts initiatives)"
+      url: "https://www.colorado.edu/music/john-gunther"
+    - name: "Annie Booth"
+      role: "Assistant Professor of Jazz Studies (jazz piano, composition & arranging; ASCAP Young Jazz Composers winner, co-founder of Brava Jazz Publishing, 2026 CU Sesquicentennial Faculty Scholar)"
+      url: "https://www.colorado.edu/music/annie-booth"
+    - name: "Carter Pann"
+      role: "Professor & Chair of Composition; 2016 Pulitzer Prize Finalist and conductor of Boulder Altitude Directive new-music ensemble"
+      url: "https://www.colorado.edu/music/carter-pann"
+
+outcomes:
+  recent_highlights:
+    - "2023–2026: Jazz Studies faculty/double alumna Annie Booth co-founded Brava Jazz Publishing (with UNT's Alan Baylock) to publish women big-band composers/arrangers, released her 2024 live album, and was named a CU Boulder Sesquicentennial Faculty Scholar (Oct 2026)."
+    - "Fall 2025–2026: Posi-Tone recording artist and trombonist-composer Altin Sencalar (2023–2026 Posi-Tone releases including Natural Rhythm, 2026) joined Thompson Jazz Studies faculty, expanding national recording-label connections."
+    - "2026 American Prize Charles Ives Award in Composition (college/university chamber division) recognized CU Boulder B.M. Composition alumnus Joshua Carter Maynard."
+    - "Thompson Jazz Studies ensembles (Concert Jazz Ensemble, Thompson Jazz Composers Orchestra, Combos) have earned DownBeat Student Music Awards and Monterey Next Generation Festival invitations, and actively premiere student original works."
+  career_ecosystem: "Vibrant Boulder/Denver Front Range music scene anchored by Denver's premier jazz club Dazzle Jazz, Boulder Philharmonic's Emerging Composers Project, and CU's Entrepreneurship Center for Music—plus strong R1 STEM and tech-industry career options along the Front Range."
+  scorecard_notes: "College Scorecard (IPEDS 126614) reports a 74% 6-year institutional completion rate and $23,708 average annual net price (mostly in-state weighted). Federal Music (CIP 5009) bachelor's graduates carry low median federal debt ($15,000) and report $38,701 4-year median earnings (0.39x debt-to-earnings ratio)."
+
+scorecard:
+  grad_rate_pct: 74
+  avg_net_price_usd: 23708
+  music_median_debt_usd: 15000
+  music_earnings_4yr_usd: 38701
+  scorecard_url: "https://collegescorecard.ed.gov/school/?126614"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 46058
+  est_coa_sticker: 66500
+  aid_model: "Automatic non-resident academic merit (Chancellor's Achievement Scholarship / Presidential Scholarship) + College of Music audition scholarships + CU 4-year tuition guarantee (FAFSA only)."
+  ca_value_notes: "IMPORTANT: CU Boulder does NOT participate in WUE (unlike CU Denver or UCCS). Non-resident 2026–27 Base Rate tuition & fees are $46,058–$48,222 (total COA ~$66,500–$68,664), though CU locks incoming undergraduate tuition for four years via its tuition guarantee. Strong California applicants are automatically considered for the non-resident Chancellor's Achievement or Presidential Scholarships plus College of Music talent awards."
+  net_price_calculator_url: "https://ofa.colorado.edu/NetPriceCalculator/"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.5
+  composition_depth: 4.0
+  play_write_synergy: 4.0
+  academic_science_breadth: 4.5
+  outcomes_network: 3.5
+  net_cost_ca_value: 2.5
+
+score_rationales:
+  jazz_trumpet_studio: "Unusually deep three-person jazz trumpet roster (Brad Goode, Hugh Ragin, and Maria Schneider Orchestra lead trumpeter Gregory Gisbert) for a Western public research university."
+  composition_depth: "Strong jazz writing outlet via the Thompson Jazz Composers Orchestra (John Gunther, Annie Booth) alongside a respected classical/contemporary Composition department (Carter Pann)."
+  play_write_synergy: "Combos and the Thompson Jazz Composers Orchestra explicitly emphasize student original works, though there is no dedicated undergraduate B.M. Jazz Composition degree (offered at the M.M. level)."
+  academic_science_breadth: "Elite STEM R1 university where ~25% of music undergraduates double-major outside music, including a formal B.A. Music + Engineering pathway."
+  outcomes_network: "Solid 74% graduation rate, low $15,000 federal music debt, active Denver/Boulder jazz scene, and strong faculty publishing/label ties, though a smaller metro music market than LA, NYC, or Miami."
+  net_cost_ca_value: "No WUE discount and ~$66.5k–$68.7k non-resident COA create a high price hurdle for California families unless paired with Chancellor's/Presidential + College of Music merit awards."
+
+pros:
+  - "Standout jazz trumpet faculty depth: Brad Goode, Hugh Ragin, and Gregory Gisbert (Maria Schneider Orchestra)."
+  - "Dedicated Thompson Jazz Composers Orchestra plus faculty writing mentors John Gunther and Annie Booth (Brava Jazz Publishing)."
+  - "Exceptional STEM + Music integration: ~25% of College of Music undergrads double-major outside music, with flexible B.A. Jazz and Engineering/Science options."
+  - "No jazz prescreening required, remote video + Zoom audition option available, and 4-year locked tuition guarantee."
+  - "Low median federal Music debt ($15,000) and direct flights from California to Denver International Airport."
+
+watchouts:
+  - "Does NOT participate in WUE—out-of-state 2026–27 sticker COA is ~$66.5k–$68.7k before merit scholarships."
+  - "No standalone undergraduate B.M. in Jazz Composition (jazz composition is integrated into B.M./B.A. Jazz Studies; dedicated Jazz Composition degree is at the M.M. level)."
+  - "Denver/Boulder is a lively regional scene (Dazzle Jazz) but offers less national studio/touring density than NYC, LA, Miami, or DFW."
+
+sources:
+  - label: "CU Boulder Thompson Jazz Studies Program"
+    url: "https://www.colorado.edu/music/ensembles/thompson-jazz-studies-program"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder College of Music Undergraduate Degrees"
+    url: "https://www.colorado.edu/music/academics/undergraduate-advising/degrees"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder Jazz Studies Faculty"
+    url: "https://www.colorado.edu/music/academics/departments/jazz-studies/jazz-studies-faculty"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Brad Goode — CU Boulder Faculty Profile"
+    url: "https://www.colorado.edu/music/brad-goode"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "John Gunther — CU Boulder Faculty Profile"
+    url: "https://www.colorado.edu/music/john-gunther"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Annie Booth — CU Boulder Faculty Profile"
+    url: "https://www.colorado.edu/music/annie-booth"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Carter Pann — Chair of Composition Profile"
+    url: "https://www.colorado.edu/music/carter-pann"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder College of Music Application Instructions & Deadlines"
+    url: "https://www.colorado.edu/music/admissions/prospective-undergraduate-students/application-instructions"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder Jazz Audition Information"
+    url: "https://www.colorado.edu/music/academics/departments/jazz-studies/jazz-audition-info"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder Composition Audition & Portfolio Information"
+    url: "https://www.colorado.edu/music/academics/departments/composition/composition-audition-info"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder 2026–2027 Incoming Undergraduate Cost"
+    url: "https://www.colorado.edu/bursar/costs/undergraduate"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder Chancellor's Achievement Scholarship (Nonresident)"
+    url: "https://www.colorado.edu/scholarships/chancellors-achievement-scholarship"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "CU Boulder Net Price Calculator"
+    url: "https://ofa.colorado.edu/NetPriceCalculator/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — CU Boulder (IPEDS 126614)"
+    url: "https://collegescorecard.ed.gov/school/?126614"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

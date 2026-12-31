@@ -1,0 +1,156 @@
+# School Profile: University of Nevada, Reno (UNR) — WUE Eligible for California
+slug: "unr"
+name: "University of Nevada, Reno (UNR)"
+short_name: "UNR (Nevada Reno)"
+city: "Reno"
+state: "NV"
+region: "West / Mountain"
+institution_type: "Research University (Public)"
+track_category: "CA & WUE Public"
+admissions_tier: "Likely / High Value"
+ipeds_id: "182290"
+nasm_accredited: true
+website: "https://www.unr.edu/music"
+
+programs:
+  primary_jazz_degree: "B.M. in Applied Music — Applied Jazz Music Specialization"
+  primary_comp_degree: "B.M. in Composition"
+  recommended_path: "Audition on jazz trumpet for the B.M. in Applied Jazz Music to study closely with Eastman-trained trumpeter-composer Josh D. Reed while taking jazz composition/arranging with Grammy-nominated pianist Adam Benjamin and Hans Halt—and optionally pair with electroacoustic composition courses (Jean-Paul Perrotte) or a STEM minor/dual major at this Carnegie R1 flagship."
+  classical_vs_jazz_note: "Collaborative hybrid atmosphere: While the B.M. in Composition centers on instrumental, vocal, and electroacoustic composition (collaborating with Computer Science and Digital Media), the Applied Jazz Music faculty are themselves active contemporary composers (Adam Benjamin of Kneebody, Josh Reed, Peter Epstein, Hans Halt) who teach jazz arranging/composition and explicitly welcome original compositions in entrance auditions."
+  science_minor_feasibility: "High"
+  science_minor_details: "UNR is a Carnegie R1 flagship public research university whose School of Music website explicitly highlights that B.M. Applied Music, B.M. Composition, and B.A. Music can all be paired as dual majors or minors with STEM fields (Engineering, Computer Science, Physics, Biology, Earth Sciences, Neuroscience). Flexible advising and WUE coverage across ALL majors (no major caps) make Music + Science exceptionally smooth."
+
+admissions_2028:
+  application_portal: "UNR Direct Application ($0 domestic freshman application fee) + School of Music Audition/Scholarship Application"
+  ea_ed_deadline: "Nov 15, 2027 (Early Action — non-binding, faster admission decision and early class registration)"
+  main_deadline: "Feb 15, 2028 (Priority Scholarship, Financial Aid, Housing & Video Audition deadline; Live campus audition ~mid-Jan 2028; Final UNR admission deadline ~Apr 7, 2028)"
+  prescreening_required: "No (Live Audition)"
+  audition_window: "Jan–Feb 2028 (in-person campus audition typically mid-January, following Jan 16, 2027 date; video audition submission accepted through Feb 15, 2028)"
+  trumpet_audition_notes: "Students must apply and be admitted to UNR prior to auditioning (apply by Nov 15 Early Action to be cleared well before January!). No prescreen required. Live audition: perform 2 jazz standards with a UNR-provided rhythm section (melody + improvised solo on each), plus optional 1 original composition or 1 non-jazz piece. Video option (due Feb 15): 2 jazz standards with live rhythm section or recorded play-along + optional original composition or non-jazz piece."
+  composition_portfolio_notes: "B.M. Composition applicants submit at least 3 sample compositions (at least 2 original works; 1 may be an arrangement) in score form (unless purely electronic) with live or MIDI recordings emailed to Dr. Jean-Paul Perrotte (jperrotte@unr.edu), PLUS complete an entrance audition on primary instrument (trumpet)."
+
+faculty:
+  jazz_trumpet:
+    - name: "Josh D. Reed"
+      role: "Associate Professor of Jazz Trumpet, Director of Jazz Lab I & Associate Director of Reno Jazz Festival — DMA, Eastman & CU Boulder alumnus, active trumpeter & composer"
+      url: "https://www.unr.edu/music/people/josh-reed"
+  composition_arranging:
+    - name: "Adam Benjamin"
+      role: "Professor of Jazz Studies & Piano, Director of Reno Jazz Festival — Grammy-nominated Kneebody co-founder, DownBeat Rising Star, film & contemporary jazz composer"
+      url: "https://www.unr.edu/music/people/adam-benjamin"
+    - name: "Hans Halt"
+      role: "Lecturer II, Jazz Bass & Director of Jazz Lab II — teaches all levels of jazz arranging, jazz composition, improvisation & jazz keyboard"
+      url: "https://www.unr.edu/music/people/hans-halt"
+    - name: "Jean-Paul Perrotte"
+      role: "Associate Professor of Composition & Director of Electro-Acoustic Lab — University of Iowa PhD, acoustic & electroacoustic composition"
+      url: "https://www.unr.edu/music/people/jean-paul-perrotte"
+
+outcomes:
+  recent_highlights:
+    - "Hosts the iconic annual Reno Jazz Festival (60+ years strong; 2026 competitive rankings & guest artist series featuring national headliners like Nick Finzer), where UNR Jazz Lab I and select UNR jazz students share the mainstage with guest artists."
+    - "Elevated from Department of Music to the UNR School of Music in 2023 (NASM-accredited since 1981), expanding performance venues, recording arts, and interdisciplinary STEM/digital-media collaborations."
+    - "Active recording and regional performance footprint: faculty jazz quintet Manzanita Quintet released Osmosis (Origin Records, 2022) and collaborates closely with the professional Reno Jazz Orchestra and Reno Philharmonic, giving undergrads early pro-side-by-side opportunities."
+    - "Strong federal College Scorecard early-career Music earnings ($50,691 median early-career earnings for UNR Music bachelor's grads; $67,303 institutional 10-year median earnings)."
+  career_ecosystem: "A tight-knit, high-mentorship mountain-west jazz community just 3.5 hours from the Bay Area and 2 hours from Sacramento. Students gain hands-on performance and festival-production experience via the Reno Jazz Festival, Reno Jazz Orchestra, Reno Philharmonic, Lake Tahoe summer music gigs, and Northern California regional touring."
+  scorecard_notes: "Federal College Scorecard institutional data report a 60% completion rate (63% on BigFuture), $13,797 average annual net price, and $17,978 institutional median federal debt. Program-level Music (CIP 5009) bachelor's figures report $27,000 median debt alongside strong $50,691 early-career median earnings."
+
+scorecard:
+  grad_rate_pct: 60
+  avg_net_price_usd: 13797
+  music_median_debt_usd: 27000
+  music_earnings_4yr_usd: 50691
+  scorecard_url: "https://collegescorecard.ed.gov/school/?182290"
+
+financials:
+  tuition_type: "WUE Eligible"
+  est_tuition_sticker: 15770
+  est_coa_sticker: 35458
+  aid_model: "Generous Western Undergraduate Exchange (WUE) reduced tuition for California residents (3.0 weighted academic GPA, or 1120 SAT / 22 ACT for incoming 2027–28+ freshmen; NO major restrictions; NO renewal GPA/credit hoops for 4 consecutive years), PLUS stackable 4-year academic merit scholarships ($500–$10,000/year starting Fall 2027) and School of Music talent scholarships."
+  ca_value_notes: "One of the strongest financial deals for California students anywhere in the West: 2026–27 WUE tuition ($14,074 at 30 cr) + mandatory fees ($1,696) = $15,770/year (estimated WUE on-campus total cost $29,898–$35,458; 2027–28 WUE base tuition $15,221). Starting with Fall 2027 freshmen, UNR allows stacking $500–$10,000/year 4-year academic merit awards (up to $40,000 over 4 years) directly ON TOP of WUE—potentially bringing net tuition below in-state CA CSU levels—plus $0 domestic application fee."
+  net_price_calculator_url: "https://www.unr.edu/tuition-and-fees/cost-calculator"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 3.5
+  play_write_synergy: 4.0
+  academic_science_breadth: 4.5
+  outcomes_network: 3.5
+  net_cost_ca_value: 5.0
+
+score_rationales:
+  jazz_trumpet_studio: "Eastman-trained trumpeter-composer Josh D. Reed (Director of Jazz Lab I & Associate Director of Reno Jazz Festival) leads an attentive studio alongside Grammy-nominated Adam Benjamin and Peter Epstein."
+  composition_depth: "Offers both a B.M. in Composition with an active Electro-Acoustic Lab (Jean-Paul Perrotte) and dedicated jazz arranging/composition mentorship (Adam Benjamin, Hans Halt, Josh Reed), though the overall composition faculty is smaller than UNC, CSULB, or CSUN."
+  play_write_synergy: "Intimate School of Music where jazz faculty actively write and encourage original compositions even at the entrance audition, making it effortless to merge trumpet performance, jazz writing, and electroacoustic studio work."
+  academic_science_breadth: "Carnegie R1 flagship research university just over the Sierra from California; the School of Music explicitly promotes STEM dual majors alongside B.M. degrees, and WUE covers every major with zero restrictions."
+  outcomes_network: "Hosting the 60+-year Reno Jazz Festival gives undergrads rare annual access to top national jazz artists and clinics alongside Reno Jazz Orchestra ties, though the year-round local gig market is smaller than LA or the Bay Area."
+  net_cost_ca_value: "Elite 5.0 California value: accessible 3.0 weighted AGPA WUE eligibility across all majors (saving $16,000+/yr), newly stackable $500–$10,000/yr 4-year freshman merit scholarships on top of WUE, School of Music talent awards, and $0 application fee."
+
+pros:
+  - "Exceptional California WUE financial package: 3.0 weighted AGPA qualifies for WUE across all majors (~$15.8K tuition/fees), and beginning Fall 2027 UNR stacks $500–$10,000/yr 4-year academic merit scholarships ON TOP of WUE."
+  - "Strong, accessible jazz faculty led by trumpeter-composer Josh D. Reed, Grammy-nominated pianist-composer Adam Benjamin (Kneebody), and saxophonist Peter Epstein."
+  - "Home of the prestigious Reno Jazz Festival, putting UNR jazz undergrads onstage with major touring headliners every spring."
+  - "Carnegie R1 flagship research university explicitly supporting Music + STEM dual majors/minors just 2–3.5 hours from Sacramento and the Bay Area, with a $0 domestic freshman application fee."
+
+watchouts:
+  - "You must apply and be admitted to UNR BEFORE auditioning for the School of Music—apply by the Nov 15, 2027 Early Action deadline to be ready for the mid-January live audition."
+  - "Reno's local jazz gigging scene is much smaller than Los Angeles or San Francisco, making self-driven regional networking and summer intensives important."
+  - "Smaller total School of Music and composition faculty roster than larger CSU or conservatory programs, and College Scorecard shows $27,000 median debt for UNR Music grads (higher than campus median of $17,978)."
+
+sources:
+  - label: "UNR School of Music — Home"
+    url: "https://www.unr.edu/music"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UNR School of Music — Undergraduate Degrees (B.M. Applied Jazz & Composition)"
+    url: "https://www.unr.edu/music/undergraduate"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UNR School of Music — Undergraduate Auditions & Portfolio Requirements"
+    url: "https://www.unr.edu/music/undergraduate/auditions"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UNR Freshman Admissions Deadlines (Early Action Nov 15)"
+    url: "https://www.unr.edu/admissions/freshman"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UNR Faculty — Josh D. Reed (Jazz Trumpet)"
+    url: "https://www.unr.edu/music/people/josh-reed"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UNR Faculty — Adam Benjamin (Jazz Studies & Reno Jazz Festival)"
+    url: "https://www.unr.edu/music/people/adam-benjamin"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UNR Faculty — Hans Halt (Jazz Arranging & Composition)"
+    url: "https://www.unr.edu/music/people/hans-halt"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UNR Faculty — Jean-Paul Perrotte (Composition & Electro-Acoustic Lab)"
+    url: "https://www.unr.edu/music/people/jean-paul-perrotte"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UNR Reno Jazz Festival Organizers & Staff"
+    url: "https://www.unr.edu/reno-jazz-festival/about/people/organizers-and-staff"
+    category: "Outcomes"
+    verified_date: "2026-12-31"
+  - label: "UNR School of Music NASM Accreditation & 150th Anniversary News"
+    url: "https://www.unr.edu/nevada-today/news/2024/-school-of-music-150th-performances"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UNR WUE Tuition & Fees (2026–2027)"
+    url: "https://www.unr.edu/tuition-and-fees/wue"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UNR WUE Eligibility & Stackable 4-Year Merit Scholarships (2027–2028)"
+    url: "https://www.unr.edu/financial-aid/scholarships/first-year-scholarships/non-residents/wue"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UNR Tuition & Cost Calculator"
+    url: "https://www.unr.edu/tuition-and-fees/cost-calculator"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — University of Nevada-Reno (IPEDS 182290)"
+    url: "https://collegescorecard.ed.gov/school/?182290"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

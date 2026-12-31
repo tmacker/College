@@ -1,0 +1,169 @@
+slug: ucla
+name: UCLA Herb Alpert School of Music
+short_name: UCLA Herb Alpert
+city: Los Angeles
+state: CA
+region: California
+institution_type: University Conservatory
+track_category: CA & WUE Public
+admissions_tier: Far Reach
+ipeds_id: "110662"
+nasm_accredited: false
+website: https://schoolofmusic.ucla.edu/academics/global-jazz-studies/ba/
+
+programs:
+  primary_jazz_degree: "Bachelor of Arts (BA) in Global Jazz Studies"
+  primary_comp_degree: "BA in Music Composition (or jazz composition/arranging electives within BA Global Jazz Studies)"
+  recommended_path: >-
+    Select Global Jazz Studies BA (Trumpet) as your FIRST-CHOICE major on the UC Application by Nov 30, 2027 (UCLA does not consider alternate majors for School of Music programs) and submit the Acceptd supplemental prescreening by early December 2027. Take jazz arranging/composition coursework inside Global Jazz Studies with Tamir Hendelman, Charley Harrison, Salim Washington, and Hitomi Oba—and add a UCLA College science minor—or audition in a subsequent Fall quarter if you wish to formally add Music Composition as a double major.
+  classical_vs_jazz_note: >-
+    Two distinct BA pathways inside the same school: the BA in Global Jazz Studies is an interdisciplinary jazz performance, history, and creative-practice major (jointly drawing on Ethnomusicology, Music, and African American Studies) where students regularly compose and arrange for combos and ensembles. The BA in Music Composition focuses on contemporary concert music and film/multimedia composition (requiring 3–5 notated scores with at least 3 live acoustic recordings) while also referencing jazz, rock, and global traditions.
+  science_minor_feasibility: High
+  science_minor_details: >-
+    Because UCLA awards a BA rather than a 130-unit BM, students in the Herb Alpert School of Music have stronger flexibility to add a UCLA College science minor (e.g., Evolutionary Medicine, Bioinformatics, Atmospheric & Oceanic Sciences, Environmental Systems, Cognitive Science/Math) within the 4-year normative time limit, provided they plan quarter-system prerequisites early.
+
+admissions_2028:
+  application_portal: UC App + Acceptd
+  ea_ed_deadline: "N/A (Single UC Application deadline)"
+  main_deadline: "November 30, 2027 (UC Application); ~December 3–4, 2027 (Acceptd Supplemental Application & prescreening)"
+  prescreening_required: "Yes (Trumpet + Comp)"
+  audition_window: "Late January – Early February 2028 (prescreening decisions late Dec 2027; live on-campus auditions/interviews)"
+  trumpet_audition_notes: >-
+    Acceptd supplemental requires personal statement responses, unofficial transcripts, contact info for 2 teacher references (no letters initially), and unedited prescreening videos of 2–3 selections from UCLA's Global Jazz Studies repertoire list showing both melody (head) and original improvisation. Final live auditions on campus (late Jan) include a UCLA student rhythm section (bring lead sheets), improvisation, and potential sight-reading.
+  composition_portfolio_notes: >-
+    Only applicable if applying to Music Composition BA as first-choice major (or Fall change/double-major petition after enrolling): requires 3–5 scores in varied instrumentations demonstrating 20th/21st-century fluency, with at least 3 accompanied by LIVE recordings (not MIDI), followed by an invited on-campus faculty interview in late January.
+
+faculty:
+  jazz_trumpet:
+    - name: Daniel Rosenboom
+      role: "Lecturer, Jazz Trumpet Performance (LA trumpeter, composer & Orenda Records founder)"
+      url: https://schoolofmusic.ucla.edu/people/daniel-rosenboom/
+  composition_arranging:
+    - name: Salim Washington
+      role: "Professor & Chair, Global Jazz Studies (Composer, Multi-Reedist & Scholar)"
+      url: https://schoolofmusic.ucla.edu/people/salim-washington/
+    - name: Tamir Hendelman
+      role: "Continuing Lecturer, Jazz Piano, Harmony, Theory & Improvisation/Arranging"
+      url: https://schoolofmusic.ucla.edu/people/tamir-hendelman/
+    - name: Charley Harrison
+      role: "Continuing Lecturer, Director of UCLA Jazz Orchestra & Jazz Combo"
+      url: https://schoolofmusic.ucla.edu/people/charley-harrison/
+    - name: Richard Danielpour
+      role: "Distinguished Professor & Division Head of Composition"
+      url: https://schoolofmusic.ucla.edu/people/richard-danielpour/
+    - name: David Lefkowitz
+      role: "Professor of Composition"
+      url: https://schoolofmusic.ucla.edu/people/david-lefkowitz/
+    - name: Peter Golub
+      role: "Continuing Lecturer, Composition, Music and Film"
+      url: https://schoolofmusic.ucla.edu/people/peter-golub/
+
+outcomes:
+  recent_highlights:
+    - "UCLA Herb Alpert School of Music faculty and alumni earned multiple 2025 (67th), 2026 (68th), and 2027 GRAMMY Award nominations and wins."
+    - "Global Jazz Studies / Hancock Institute educator JB Dyas was inducted into DownBeat Magazine's Hall of Fame and named Jazz Educator of the Year."
+    - "Home to the prestigious full-scholarship Herbie Hancock Institute of Jazz Performance at UCLA (Class of 2025 & 2027 graduate fellows), bringing world-class touring masters directly onto campus for concerts, clinics, and student mentorship."
+    - "Recent BA Composition graduates (e.g., Mia Ruhman, Class of 2025) have been LA Phil Composer Fellows and debuted original operas and orchestral works in Los Angeles."
+  career_ecosystem: >-
+    Unbeatable public-university platform in West Los Angeles: combines the Herbie Hancock Institute's global jazz prestige, LA's thriving jazz/creative-music scene (Orenda Records, World Stage, Baked Potato, Blue Whale lineage), and Hollywood film/media scoring opportunities with UCLA's elite STEM and general alumni network.
+  scorecard_notes: >-
+    College Scorecard (UnitID 110662) shows a 93% six-year graduation rate, $14,659 average annual net price, and $13,750 institutional median federal debt for graduates ($88,581 institutional 10-year median earnings); program-level Music CIP 5009 earnings/debt are not separately broken out in our verified Scorecard summaries.
+
+scorecard:
+  grad_rate_pct: 93
+  avg_net_price_usd: 14659
+  music_median_debt_usd: null
+  music_earnings_4yr_usd: null
+  scorecard_url: https://collegescorecard.ed.gov/school/?110662
+
+financials:
+  tuition_type: CA In-State
+  est_tuition_sticker: 16430
+  est_coa_sticker: 45500
+  aid_model: >-
+    UC public need-based aid (Blue and Gold Opportunity Plan, Cal Grant, UC Grants, Middle Class Scholarship) plus merit-based Herb Alpert School of Music scholarships awarded after final auditions.
+  ca_value_notes: >-
+    Arguably the single best financial value in California for jazz + STEM: 2026–27 CA resident tuition & campus fees are $16,430 ($45,500 on-campus COA including health insurance, waivable with family coverage) and locked for up to 6 years under the UC Tuition Stability Plan. Blue and Gold covers systemwide tuition for CA families earning up to $100,000, and the Middle Class Scholarship assists CA families earning up to ~$250,000, plus Herb Alpert School of Music audition scholarships.
+  net_price_calculator_url: https://admission.ucla.edu/tuition-aid/net-price-calculator
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 4.0
+  play_write_synergy: 4.0
+  academic_science_breadth: 4.5
+  outcomes_network: 4.5
+  net_cost_ca_value: 5.0
+
+score_rationales:
+  jazz_trumpet_studio: >-
+    LA trumpeter-composer Daniel Rosenboom leads jazz trumpet studio instruction inside an extraordinary Global Jazz Studies faculty (Salim Washington, Tamir Hendelman, Regina Carter, Clayton Cameron) amplified by the Herbie Hancock Institute on campus, though having a single lecturer for jazz trumpet makes the studio slightly smaller than USC or SFCM.
+  composition_depth: >-
+    Strong dual ecosystem pairing jazz arranging/composition inside Global Jazz Studies with an acclaimed concert and film composition faculty (Richard Danielpour, David Lefkowitz, Peter Golub, Ian Krouse).
+  play_write_synergy: >-
+    Global Jazz Studies explicitly nurtures creative composer-improvisers (including Daniel Rosenboom himself), though UCLA's strict rule barring entering double majors means formally combining Global Jazz + Music Composition requires a competitive second Fall audition.
+  academic_science_breadth: >-
+    World-class R1 public university where the BA degree structure makes pairing music with a rigorous UCLA STEM minor realistic with early quarter-system planning.
+  outcomes_network: >-
+    93% graduation rate, ultra-low $13.7k institutional median debt, Herbie Hancock Institute prestige, consistent 2025–2027 GRAMMY visibility, and direct access to the LA jazz and film-scoring industries.
+  net_cost_ca_value: >-
+    National gold-standard CA value: $16,430 tuition locked for 6 years, Blue and Gold free tuition up to $100k income, Middle Class Scholarship, School of Music audition scholarships, and $14,659 Scorecard average net price.
+
+pros:
+  - "Best-in-class California ROI: elite LA jazz school + top public R1 university at $16,430 in-state tuition locked via UC Tuition Stability."
+  - "On-campus presence of the Herbie Hancock Institute of Jazz Performance brings touring jazz legends into regular contact with students."
+  - "Daniel Rosenboom is a highly active LA trumpeter-composer who models the exact jazz-trumpet + modern-composition career path."
+  - "BA degree structure leaves realistic room to add a UCLA College science minor."
+  - "No CSS Profile required—FAFSA only—and School of Music merit scholarships stack after final auditions."
+
+watchouts:
+  - "You MUST list Global Jazz Studies (or Music Composition) as your FIRST-CHOICE major on the UC App—no alternate-major consideration and no entering as a double major."
+  - "If you do not pass the December prescreening round, you receive no offer of admission to UCLA at all (you cannot fall back to an L&S science major)."
+  - "Extremely competitive overall admissions (~9% campus-wide plus selective prescreen/audition)."
+  - "Single lecturer on jazz trumpet (Daniel Rosenboom); classical trumpet is in a separate studio (Jens Lindemann)."
+
+sources:
+  - label: "UCLA Herb Alpert School of Music — Global Jazz Studies BA"
+    url: https://schoolofmusic.ucla.edu/academics/global-jazz-studies/ba/
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "UCLA Herb Alpert School of Music — Music Composition BA"
+    url: https://schoolofmusic.ucla.edu/academics/music/composition-ba/
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "UCLA Herb Alpert School of Music — Global Jazz Studies Admissions"
+    url: https://schoolofmusic.ucla.edu/admissions/undergraduate/global-jazz-studies/
+    category: Admissions
+    verified_date: "2026-12-30"
+  - label: "UCLA Herb Alpert School of Music — Music Composition Admissions"
+    url: https://schoolofmusic.ucla.edu/admissions/undergraduate/composition/
+    category: Admissions
+    verified_date: "2026-12-30"
+  - label: "UCLA Herb Alpert School of Music — Minors and Double Majors Policy"
+    url: https://schoolofmusic.ucla.edu/admissions/minors-and-double-majors/
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "UCLA Herb Alpert School of Music — Global Jazz Studies Faculty"
+    url: https://schoolofmusic.ucla.edu/academics/global-jazz-studies/faculty-2/
+    category: Faculty
+    verified_date: "2026-12-30"
+  - label: "UCLA Herb Alpert School of Music — 2026 GRAMMY Awards Recognition"
+    url: https://schoolofmusic.ucla.edu/faculty-and-alumni-recognized-in-2026-grammy-awards/
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "Herbie Hancock Institute of Jazz Performance at UCLA"
+    url: https://hancockinstitute.org/education-program/institute-of-jazz-performance/
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "UCLA Financial Aid — 2026–27 Undergraduate Cost of Attendance"
+    url: https://financialaid.ucla.edu/go/coa
+    category: Financial Aid
+    verified_date: "2026-12-30"
+  - label: "UCLA Undergraduate Admission — Net Price Calculator"
+    url: https://admission.ucla.edu/tuition-aid/net-price-calculator
+    category: Financial Aid
+    verified_date: "2026-12-30"
+  - label: "U.S. Dept. of Education College Scorecard — UCLA (110662)"
+    url: https://collegescorecard.ed.gov/school/?110662
+    category: Scorecard
+    verified_date: "2026-12-30"

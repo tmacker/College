@@ -1,0 +1,86 @@
+# Customizable Weighted Ranking Rubric (Class of 2028 — Jazz Trumpet + Composition)
+# Weights must sum to 100. Edit default_weights or run with --preset <name>.
+
+dimensions:
+  jazz_trumpet_studio:
+    label: "Jazz Trumpet Studio & Performance"
+    short_label: "Trumpet Studio"
+    description: "Jazz trumpet faculty stature, ensemble depth (big bands + combos), local gigging & scene access."
+  composition_depth:
+    label: "Composition & Arranging Depth"
+    short_label: "Composition"
+    description: "Jazz composition/arranging coursework, contemporary/crossover writing, live readings & recordings of student works."
+  play_write_synergy:
+    label: "Play + Write Synergy"
+    short_label: "Play+Write"
+    description: "How seamlessly a jazz trumpet player can formally study composition/arranging without siloed department walls."
+  academic_science_breadth:
+    label: "Academic Breadth & Science Minor"
+    short_label: "Science Minor"
+    description: "Realistic ability to take STEM coursework or complete a science minor / dual degree alongside music."
+  outcomes_network:
+    label: "Recent Outcomes & Network"
+    short_label: "Outcomes"
+    description: "Traceable 2022–2026 awards (DownBeat, ASCAP, BMI, NTC), active alumni career network, and College Scorecard grad/debt profile."
+  net_cost_ca_value:
+    label: "Net Cost & California Value"
+    short_label: "CA Value / ROI"
+    description: "CA in-state/Cal Grant/WUE tuition advantage, need/merit aid generosity, living costs, and manageable debt."
+
+default_preset: "balanced_explorer"
+
+presets:
+  balanced_explorer:
+    name: "Balanced Explorer (Default)"
+    description: "Equal emphasis on jazz trumpet & composition, with meaningful weight on science minor flexibility, outcomes, and CA value."
+    weights:
+      jazz_trumpet_studio: 20
+      composition_depth: 20
+      play_write_synergy: 15
+      academic_science_breadth: 15
+      outcomes_network: 15
+      net_cost_ca_value: 15
+
+  jazz_conservatory_first:
+    name: "Jazz Conservatory First"
+    description: "Prioritizes elite jazz trumpet mentorship, jazz composition, play+write integration, and gigging network over STEM minors."
+    weights:
+      jazz_trumpet_studio: 28
+      composition_depth: 22
+      play_write_synergy: 20
+      academic_science_breadth: 5
+      outcomes_network: 15
+      net_cost_ca_value: 10
+
+  music_plus_science:
+    name: "Music + Science Minor / Dual Degree"
+    description: "Prioritizes strong research universities and double-degree programs where a science minor or BS/BA is fully supported."
+    weights:
+      jazz_trumpet_studio: 15
+      composition_depth: 15
+      play_write_synergy: 12
+      academic_science_breadth: 33
+      outcomes_network: 13
+      net_cost_ca_value: 12
+
+  california_roi:
+    name: "California Budget & ROI"
+    description: "Prioritizes California in-state tuition, WUE discounts, generous income-based aid, and strong outcomes per dollar."
+    weights:
+      jazz_trumpet_studio: 16
+      composition_depth: 16
+      play_write_synergy: 13
+      academic_science_breadth: 10
+      outcomes_network: 10
+      net_cost_ca_value: 35
+
+  pure_jazz_artistry:
+    name: "Pure Jazz Studio & Comp (Cost/STEM Agnostic)"
+    description: "Evaluates pure jazz trumpet studio, composition depth, play+write synergy, and industry outcomes without weighting STEM minors or cost."
+    weights:
+      jazz_trumpet_studio: 30
+      composition_depth: 25
+      play_write_synergy: 25
+      academic_science_breadth: 0
+      outcomes_network: 20
+      net_cost_ca_value: 0

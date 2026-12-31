@@ -1,0 +1,170 @@
+slug: usc_thornton
+name: USC Thornton School of Music
+short_name: USC Thornton
+city: Los Angeles
+state: CA
+region: California
+institution_type: University Conservatory
+track_category: University-Conservatory
+admissions_tier: Far Reach
+ipeds_id: "123961"
+nasm_accredited: true
+website: https://music.usc.edu/departments/jazz-studies/
+
+programs:
+  primary_jazz_degree: "Bachelor of Music (BM) in Jazz Studies"
+  primary_comp_degree: "BM in Jazz Studies (jazz composition/arranging coursework with Vince Mendoza) or BM in Composition (contemporary classical)"
+  recommended_path: >-
+    Apply as a first-choice BM in Jazz Studies (Trumpet) via Common App + SlideRoom by December 1, 2027, and leverage jazz arranging/composition mentorship with Vince Mendoza plus senior capstone projects. Students wanting formal contemporary concert composition training can either add a Second Major Request by Dec 1 (requiring a separate Composition portfolio) or take upper-division composition/scoring electives alongside a Dornsife STEM minor.
+  classical_vs_jazz_note: >-
+    Clear structural distinction with strong internal bridges: USC Thornton's standalone BM in Composition focuses primarily on contemporary classical music (with jazz/popular pieces encouraged only as supplemental portfolio elements). Meanwhile, the BM in Jazz Studies embeds jazz composition and large-ensemble arranging directly inside the Contemporary Music Division under Grammy-winning composer/arranger Vince Mendoza and the Thornton Jazz Orchestra.
+  science_minor_feasibility: High
+  science_minor_details: >-
+    USC actively encourages interdisciplinary study (including the Renaissance Scholar distinction). A BM Jazz Studies student can realistically add a minor in USC Dornsife (e.g., Physics, Chemistry, Biological Sciences, Environmental Studies, Neuroscience) or Viterbi/Data Science, though completing a full second BS degree usually requires careful AP credit planning or a 5th year due to BM unit density.
+
+admissions_2028:
+  application_portal: Common App + SlideRoom
+  ea_ed_deadline: "N/A (EA/ED is NOT available for USC Thornton majors; must select Regular Decision)"
+  main_deadline: "December 1, 2027 (Common App + SlideRoom portfolio both strictly due Dec 1)"
+  prescreening_required: "Yes (Trumpet + Comp)"
+  audition_window: "Late January – Early February 2028 (prescreening notifications late Dec 2027)"
+  trumpet_audition_notes: >-
+    Prescreening video requires 3–5 contrasting standard jazz selections playing melody and improvised solo, and MUST include 'Well You Needn't' (Thelonious Monk) and 'Chi-Chi' (Charlie Parker); lead trumpet applicants must also add two contrasting big-band lead excerpts. Also requires a 1–2 min Intro Video and a <=2 min Capstone Project Pitch video. Invited finalists perform the same repertoire live on campus with a provided rhythm section (bring legible lead sheets), plus improvisation and sight-reading. Applicants living within 100 miles of USC must audition in person.
+  composition_portfolio_notes: >-
+    Applying to BM Composition (either primary or via the Dec 1 Second Major Request) requires a SlideRoom portfolio focused on contemporary classical composition (scores + recordings; jazz/pop works welcome only as extra elements), plus the two Thornton undergraduate videos (Intro + Capstone pitch), résumé, and repertoire list.
+
+faculty:
+  jazz_trumpet:
+    - name: Ronald C. McCurdy
+      role: "Professor of Music, Jazz Trumpet (former Jazz Studies Chair)"
+      url: https://music.usc.edu/ronald-c-mccurdy/
+    - name: Michael Stever
+      role: "Adjunct Instructor, Jazz Trumpet & Arranging/Composition"
+      url: https://music.usc.edu/michael-stever/
+  composition_arranging:
+    - name: Vince Mendoza
+      role: "Professor of Jazz Studies (Jazz Composition, Arranging & Conducting; multi-Grammy winner)"
+      url: https://music.usc.edu/vince-mendoza/
+    - name: Donald Crockett
+      role: "Professor & Chair, Composition Department; Director of Thornton Edge"
+      url: https://music.usc.edu/donald-crockett/
+    - name: Andrew Norman
+      role: "Professor of Composition (Rome Prize, Grawemeyer Award)"
+      url: https://music.usc.edu/andrew-norman/
+    - name: Ted Hearne
+      role: "Professor of Composition (cross-genre composer & bandleader)"
+      url: https://music.usc.edu/ted-hearne/
+
+outcomes:
+  recent_highlights:
+    - "Multiple USC Thornton faculty and alumni—including Jazz Studies composer Vince Mendoza (MM '85)—earned 2027 GRAMMY Award nominations announced in November 2026."
+    - "USC Thornton Trumpet Quintet won 1st place in the Ensemble Division at the 2023 National Trumpet Competition, advancing past 40 collegiate ensembles."
+    - "USC Thornton Jazz Studies students earned multiple honors in DownBeat's 45th Annual Student Music Awards (2022), while alumni earned 2024 ASCAP Composers' Choice Award nominations across film, documentary, and game scoring; recent composition students won 2024 ASCAP Morton Gould and Herb Alpert Young Jazz Composer honors."
+    - "Expanded full-time Jazz Studies faculty with Grammy-nominated vocalist Luciana Souza (Fall 2024) alongside Gerald Clayton, Clarence Penn, Bob Reynolds, and Chair Jason Goldman."
+  career_ecosystem: >-
+    Unrivaled Los Angeles music-industry and jazz nexus: students gig across LA clubs, record in top studios, collaborate with USC's world-famous School of Cinematic Arts film directors, and tap into a massive Trojan alumni network spanning modern jazz (e.g., Ambrose Akinmusire), Hollywood scoring, touring, and record production.
+  scorecard_notes: >-
+    College Scorecard (UnitID 123961) reports a 90% six-year institutional graduation rate, $33,056 average annual net price, and strong Music bachelor's (CIP 5009) debt control at $16,649 median federal debt with $34,124 Year-4 median earnings (reflecting common early-career freelance/grad-school years in music).
+
+scorecard:
+  grad_rate_pct: 90
+  avg_net_price_usd: 33056
+  music_median_debt_usd: 16649
+  music_earnings_4yr_usd: 34124
+  scorecard_url: https://collegescorecard.ed.gov/school/?123961
+
+financials:
+  tuition_type: Private
+  est_tuition_sticker: 75384
+  est_coa_sticker: 103162
+  aid_model: >-
+    Meets 100% of USC-determined demonstrated need plus competitive merit scholarships (up to half- and full-tuition Trustee/Presidential awards, plus Thornton talent scholarships). About two-thirds of undergraduates receive financial aid.
+  ca_value_notes: >-
+    USC's Affordability Initiative provides tuition-free attendance for incoming U.S. undergraduates from families earning $80,000 or less with typical assets (excluding primary home equity), and California residents can layer Cal Grant onto USC aid. For middle-to-upper-income CA families who do not receive major merit scholarships, however, the $103,162 sticker COA (2026–27) is substantially higher than UCLA.
+  net_price_calculator_url: https://atweb.usc.edu/npc/
+  aid_forms: "FAFSA + CSS Profile"
+
+scores:
+  jazz_trumpet_studio: 4.5
+  composition_depth: 5.0
+  play_write_synergy: 4.5
+  academic_science_breadth: 4.5
+  outcomes_network: 5.0
+  net_cost_ca_value: 3.0
+
+score_rationales:
+  jazz_trumpet_studio: >-
+    Ronald C. McCurdy and studio/jazz trumpeter-composer Michael Stever anchor a premier LA Jazz Studies program featuring Gerald Clayton, Clarence Penn, Luciana Souza, and the Thornton Jazz Orchestra.
+  composition_depth: >-
+    National top-tier benchmark across every writing idiom: 6-time Grammy winner Vince Mendoza leads jazz composition/arranging inside Jazz Studies, while Andrew Norman, Donald Crockett, and Ted Hearne anchor an elite concert Composition department alongside USC's screen-scoring powerhouse.
+  play_write_synergy: >-
+    Jazz Studies integrates improvisation, Vince Mendoza's arranging/composition workshops, and an individualized senior capstone project; only the formal double-major hurdle (separate classical-oriented Composition portfolio) keeps it a half-point shy of 5.0.
+  academic_science_breadth: >-
+    Full R1 university offering top-flight STEM minors in Dornsife and Viterbi plus Renaissance Scholar support, easily paired with a BM if planned early.
+  outcomes_network: >-
+    National benchmark combining 90% graduation rate, modest $16.6k Music median federal debt, consistent Grammy/ASCAP/DownBeat/NTC recognition, and Los Angeles's strongest music + film scoring alumni pipeline.
+  net_cost_ca_value: >-
+    Generous need-based aid (free tuition under $80k income with typical assets) and big merit scholarships bring average net price to ~$33k, but the $103k sticker COA creates steep financial risk for middle/high-income CA families compared to UC in-state tuition.
+
+pros:
+  - "Rare combination of elite jazz performance (Jazz Studies BM), Vince Mendoza's jazz arranging/composition, and world-class concert composition/film scoring on one campus."
+  - "Full R1 research university access for adding a science or engineering minor alongside conservatory-caliber music training."
+  - "Unbeatable Los Angeles professional ecosystem and USC School of Cinematic Arts collaboration pipeline."
+  - "Strong outcomes profile: 90% 6-year graduation rate and $16,649 median federal debt for Music bachelor's graduates."
+  - "Free tuition under USC's Affordability Initiative for families earning <=$80,000 with typical assets, plus merit scholarship potential."
+
+watchouts:
+  - "Strict December 1 deadline for BOTH Common App and SlideRoom—no Early Action or Early Decision option for Thornton majors."
+  - "Extremely selective admissions ('Far Reach' academically and musically) with a very high $103,162 published COA (2026–27) for full-pay families."
+  - "Standalone BM Composition is contemporary-classical focused; double-majoring in Jazz Studies + Composition requires a formal Second Major Request by Dec 1."
+  - "Requires both FAFSA and CSS Profile for institutional need-based aid."
+
+sources:
+  - label: "USC Thornton — Jazz Studies Department"
+    url: https://music.usc.edu/departments/jazz-studies/
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — Composition Department"
+    url: https://music.usc.edu/departments/composition/
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — Jazz Studies Undergraduate Application & Audition Requirements"
+    url: https://music.usc.edu/admission/appreqs/jazz-studies-undergraduate/
+    category: Admissions
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — Undergraduate Admissions Overview"
+    url: https://music.usc.edu/admissions-undergraduate/
+    category: Admissions
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — Jazz Studies Faculty Roster"
+    url: https://music.usc.edu/faculty/jazz-studies-faculty/
+    category: Faculty
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — Composition Faculty Roster"
+    url: https://music.usc.edu/faculty/composition-faculty/
+    category: Faculty
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — 2027 GRAMMY Nominations"
+    url: https://music.usc.edu/spotlights/usc-thornton-2027-grammy-nominations/
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — Trumpet Quintet Wins National Trumpet Competition (2023)"
+    url: https://music.usc.edu/thornton-trumpet-quintet-wins-national-trumpet-competition/
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "USC Thornton — 2024 ASCAP Composers' Choice Nominations"
+    url: https://music.usc.edu/2024-ascap-composers-choice-awards/
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "USC Financial Aid — 2026–27 Undergraduate Cost of Attendance"
+    url: https://financialaid.usc.edu/undergraduate-financial-aid/cost-of-attendance/
+    category: Financial Aid
+    verified_date: "2026-12-30"
+  - label: "USC Financial Aid — Applying for Financial Aid (FAFSA + CSS Profile)"
+    url: https://financialaid.usc.edu/undergraduate-financial-aid/applying-for-financial-aid/
+    category: Financial Aid
+    verified_date: "2026-12-30"
+  - label: "U.S. Dept. of Education College Scorecard — USC (123961)"
+    url: https://collegescorecard.ed.gov/school/?123961
+    category: Scorecard
+    verified_date: "2026-12-30"

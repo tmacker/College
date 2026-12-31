@@ -1,0 +1,158 @@
+slug: "indiana_jacobs"
+name: "Indiana University (Jacobs School of Music)"
+short_name: "IU Jacobs"
+city: "Bloomington"
+state: "IN"
+region: "Midwest"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Reach / Target"
+ipeds_id: "151351"
+nasm_accredited: true
+website: "https://music.indiana.edu/degrees-programs/areas-of-study/jazz/index.html"
+
+programs:
+  primary_jazz_degree: "BM in Jazz Studies (also BSOF: Bachelor of Science in Music and an Outside Field — Jazz Studies Emphasis)"
+  primary_comp_degree: "BM in Composition (plus Jazz Composition & Arranging sequence inside BM Jazz Studies)"
+  recommended_path: "Apply to BM in Jazz Studies (studying Jazz Trumpet with John Raymond and big-band arranging/composition with Brent Wallarab, Wayne Wallace, and Greg Ward), OR choose Jacobs' signature 4-year B.S.O.F. (Bachelor of Science in Music and an Outside Field — Jazz Studies Emphasis) to formally combine conservatory jazz trumpet with a full science outside field in four years."
+  classical_vs_jazz_note: "BM in Jazz Studies integrates jazz arranging, jazz composition, improvisation, and studio writing directly within the historic David Baker curriculum (with 3 jazz big bands and combos reading student charts). Jacobs also houses one of America's largest contemporary/classical Composition departments (Aaron Travers, Don Freund) offering a separate BM in Composition and Computer Music options."
+  science_minor_feasibility: "High"
+  science_minor_details: "Standout 4-year pathway: the Bachelor of Science in Music and an Outside Field (B.S.O.F.) lets Jazz Studies students dedicate a substantial outside concentration to Biology, Chemistry, Physics, Psychology, or Computer Science/Informatics (Luddy School) within 4 years. Students can also pursue 5-year Dual Degrees pairing a BM with a College of Arts & Sciences or Luddy School BS/BA."
+
+admissions_2028:
+  application_portal: "Common App or IU Application + Jacobs School of Music Supplemental Application"
+  ea_ed_deadline: "Early Action (IU + optional Jazz Trumpet EA): Nov 1, 2027 (preferred IU deadline for Selective Scholarship eligibility; EA Jazz Trumpet requires prescreening for mid-Nov 2027 audition)"
+  main_deadline: "Dec 1, 2027 (Final IU Application + Jacobs Supplemental Application + Composition prescreening)"
+  prescreening_required: "Yes (Comp); No (Trumpet Regular Decision — EA only)"
+  audition_window: "Late Jan – late Feb 2028 (typically 3 audition weekends; final recorded auditions due Feb 15, 2028)"
+  trumpet_audition_notes: "No prescreening required for Regular Decision Jazz Trumpet (prescreening required only for Early Action). Live audition with live rhythm section: perform melody and improvise from memory on 2 tunes (one non-blues/non-rhythm-changes/non-ballad + one from IU's standard list such as All the Things You Are, Confirmation, Joy Spring, Stella by Starlight, or On Green Dolphin Street), scales/modes (major, whole tone, diminished, melodic minor), sight-reading of changes/ensemble parts, and a prepared jazz ensemble part sent in advance."
+  composition_portfolio_notes: "Prescreening portfolio due Dec 1, 2027 via Jacobs Supplemental: 2–3 original scores (PDF, max 1 large ensemble work), chronological works list, and live or good MIDI recordings. Undergrads select Option 1 (400-level applied instrument study, requiring full instrumental audition) or Option 2 (100-level applied study, no audition). Invited finalists complete a ~20-min interview plus brief ear-training test."
+
+faculty:
+  jazz_trumpet:
+    - name: "John Raymond"
+      role: "Associate Professor of Music in Jazz Studies: Trumpet (Grammy-nominated trumpeter & bandleader)"
+      url: "https://music.indiana.edu/faculty/current_adjunct/raymond-john.html"
+  composition_arranging:
+    - name: "Brent Wallarab"
+      role: "David N. Baker Professor of Jazz Studies (Jazz Orchestra Composition & Arranging; Buselli-Wallarab Jazz Orchestra)"
+      url: "https://music.indiana.edu/faculty/current_adjunct/wallarab-brent.html"
+    - name: "Wayne Wallace"
+      role: "Professor of Practice in Jazz Studies & Trombone (5x Grammy-nominated Latin jazz arranger & composer; Bay Area native)"
+      url: "https://music.indiana.edu/faculty/current_adjunct/wallace-wayne.html"
+    - name: "Greg Ward"
+      role: "Associate Professor of Music in Jazz Studies (Saxophone & Contemporary Jazz Composition)"
+      url: "https://music.indiana.edu/faculty/current_adjunct/ward-greg.html"
+    - name: "Aaron Travers"
+      role: "Associate Professor & Chair of Composition (Contemporary Concert Composition)"
+      url: "https://music.indiana.edu/faculty/current_adjunct/travers-aaron.html"
+
+outcomes:
+  recent_highlights:
+    - "Jacobs Jazz Ensemble and Jazz Combo competed at Jazz at Lincoln Center's Jack Rudin Jazz Championship (2022) and maintain national touring and festival visibility."
+    - "IU Jazz alumna Hannah Marks (BM) honored with the ASCAP Foundation Herb Alpert Young Jazz Composer Award and residencies at MacDowell (2023), Yaddo (2024), and VCCA (2025)."
+    - "Jacobs Jazz alumnus Josh Johnson won the 2024 Grammy Award for Best Alternative Jazz Album (co-producer/performer on Meshell Ndegeocello's The Omnichord Real Book) and leads LA's modern jazz scene alongside IU alums Anna Butterss and Ben Lumsdaine."
+    - "Historic West Coast & NYC alumni network spans Michael & Randy Brecker, John Clayton, Jeff Hamilton, Chris Botti, Sara Caswell, and Matt Mitchell."
+  career_ecosystem: "Conservatory-scale campus ecosystem in Bloomington (1,600+ music students, 30+ ensembles, 6:1 jazz faculty ratio, 3 big bands + Latin Jazz Ensemble) 50 miles south of Indianapolis, with a remarkably strong Los Angeles / West Coast jazz alumni network (John Clayton, Jeff Hamilton, Josh Johnson, Wayne Wallace) alongside NYC and Chicago pipelines."
+  scorecard_notes: "College Scorecard reports an 80.0% 6-year graduation rate, $19,000 institutional median federal debt, and $16,003 institutional average net price (reflecting ~70% Indiana in-state students; California out-of-state net prices are higher before Jacobs merit awards). Bachelor's CIP 5009 earnings/debt are not listed here."
+
+scorecard:
+  grad_rate_pct: 80.0
+  avg_net_price_usd: 16003
+  music_median_debt_usd: null
+  music_earnings_4yr_usd: null
+  scorecard_url: "https://collegescorecard.ed.gov/school/?151351"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 41181
+  est_coa_sticker: 65465
+  aid_model: "Automatic merit scholarship consideration for all Jacobs applicants (Dean's Scholarship, Premier Young Artist Award, Jacobs Scholar Award) combining audition talent and academics; over 80% of Jacobs students receive financial aid. Apply to IU by Nov 1 EA for Selective Scholarship Application eligibility."
+  ca_value_notes: "2026–27 non-resident Jacobs tuition & fees total $45,211 ($41,181 tuition + $1,522 service fee + $2,508 Jacobs program fee), with full COA at $65,465—roughly $23K–$34K/yr below UMich OOS and top private conservatories before Jacobs merit scholarships."
+  net_price_calculator_url: "https://bloomington.iu.edu/cost-aid/cost-attendance/net-price-calculator.html"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.5
+  composition_depth: 4.5
+  play_write_synergy: 4.0
+  academic_science_breadth: 4.5
+  outcomes_network: 4.5
+  net_cost_ca_value: 3.5
+
+score_rationales:
+  jazz_trumpet_studio: "Grammy-nominated trumpeter John Raymond leads a dedicated studio within one of America's foundational jazz departments (6:1 ratio, 3 big bands, Latin Jazz Ensemble, deep combos)."
+  composition_depth: "Outstanding dual strength: big-band & Latin jazz arranging/composition with Brent Wallarab, Wayne Wallace, and Greg Ward plus a massive, nationally ranked classical Composition faculty."
+  play_write_synergy: "Jazz Studies majors write regularly for Jacobs' 3 big bands and combos; pairing formal BM Composition with Jazz Trumpet requires careful advising across two large departments."
+  academic_science_breadth: "The 4-year B.S.O.F. (Bachelor of Science in Music and an Outside Field) is one of the smartest structures in the country for combining Jazz Trumpet with a formal STEM concentration without needing 5 years."
+  outcomes_network: "Legendary multi-generational alumni network with unusually strong Los Angeles/California jazz ties (John Clayton, Jeff Hamilton, Josh Johnson) plus recent ASCAP and Grammy honors."
+  net_cost_ca_value: "At $65,465 non-resident COA (2026–27) plus automatic Jacobs merit awards (80%+ aided), IU Jacobs delivers much stronger California ROI than $90K+ private conservatories or UMich OOS."
+
+pros:
+  - "No prescreening required for Regular Decision Jazz Trumpet—applicants go straight to a live rhythm-section audition."
+  - "Unique 4-year B.S.O.F. (Jazz Studies Emphasis) lets students pair Jazz Trumpet with a science outside field without extending to 5 years."
+  - "Significantly lower non-resident sticker COA ($65,465 in 2026–27) than private conservatories and UMich, plus automatic merit awards."
+  - "Deep California/West Coast jazz alumni network (John Clayton, Jeff Hamilton, Josh Johnson) plus Bay Area native Wayne Wallace on faculty."
+
+watchouts:
+  - "Bloomington is a college town (~50 miles south of Indianapolis), so off-campus professional club gigging is more limited than in NYC, LA, or Chicago."
+  - "Jacobs is massive (1,600+ music students), so navigating double majors across Jazz Studies and Classical Composition requires proactive advising."
+  - "Must apply to IU by Nov 1 (preferred Early Action) to unlock IU's Selective Scholarship Application."
+
+sources:
+  - label: "IU Jacobs Jazz Studies Area & Faculty Roster"
+    url: "https://music.indiana.edu/degrees-programs/areas-of-study/jazz/index.html"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs Composition Area"
+    url: "https://music.indiana.edu/degrees-programs/areas-of-study/composition.html"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs Dual Degrees & B.S.O.F. Overview"
+    url: "https://music.indiana.edu/admissions/double-degrees.html"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs How to Apply & Deadlines"
+    url: "https://music.indiana.edu/admissions/how-to-apply/index.html"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs Jazz Studies Audition Requirements"
+    url: "https://music.indiana.edu/admissions/auditions/jazz-studies.html"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs Composition Portfolio & Interview Requirements"
+    url: "https://music.indiana.edu/admissions/auditions/composition.html"
+    category: "Admissions"
+    verified_date: "2026-12-30"
+  - label: "John Raymond Faculty Profile"
+    url: "https://music.indiana.edu/faculty/current_adjunct/raymond-john.html"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "Brent Wallarab Faculty Profile"
+    url: "https://music.indiana.edu/faculty/current_adjunct/wallarab-brent.html"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "Wayne Wallace Faculty Profile"
+    url: "https://music.indiana.edu/faculty/current_adjunct/wallace-wayne.html"
+    category: "Faculty"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs 2026–27 Financial Aid & Costs"
+    url: "https://music.indiana.edu/admissions/financial-aid-costs/index.html"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "IU Bloomington Net Price Calculator"
+    url: "https://bloomington.iu.edu/cost-aid/cost-attendance/net-price-calculator.html"
+    category: "Financial Aid"
+    verified_date: "2026-12-30"
+  - label: "IU Jacobs NASM Accreditation"
+    url: "https://music.indiana.edu/about/accreditation.html"
+    category: "Program"
+    verified_date: "2026-12-30"
+  - label: "ASCAP Spotlight on IU Jacobs Alumna Hannah Marks"
+    url: "https://www.ascap.com/press/2026/08/08-04-dc-jazz"
+    category: "Outcomes"
+    verified_date: "2026-12-30"
+  - label: "Indiana University-Bloomington College Scorecard Profile"
+    url: "https://collegescorecard.ed.gov/school/?151351"
+    category: "Scorecard"
+    verified_date: "2026-12-30"

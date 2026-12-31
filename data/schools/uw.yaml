@@ -1,0 +1,149 @@
+slug: "uw"
+name: "University of Washington (School of Music)"
+short_name: "UW Seattle"
+city: "Seattle"
+state: "WA"
+region: "West / Mountain"
+institution_type: "Research University (Public)"
+track_category: "University-Conservatory"
+admissions_tier: "Reach / Target"
+ipeds_id: "236948"
+nasm_accredited: true
+website: "https://music.washington.edu/"
+
+programs:
+  primary_jazz_degree: "B.M. in Jazz Studies (or B.A. in Music, Instrumental Option in Jazz Studies)"
+  primary_comp_degree: "B.M. in Composition (plus Modern Jazz Composition / Free Improvisation sequences inside Jazz Studies and DXARTS digital/experimental audio)"
+  recommended_path: "Audition on jazz trumpet for the B.M. in Jazz Studies—or the B.A. in Music (Instrumental Option in Jazz Studies) if adding a science minor or double degree—and take Chair Cuong Vu's MUSIC 411–412 (Free Improvisation / Modern Jazz Composition) plus introductory/upper-division Composition or DXARTS electives."
+  classical_vs_jazz_note: "UW's Jazz and Improvised Music area leans strongly toward modern, combo-driven, and experimental jazz composition/improvisation under trumpeter Cuong Vu (rather than commercial big-band arranging), while the formal B.M. in Composition (Huck Hodge, Joël-François Durand) focuses on contemporary concert and electroacoustic composition. Together with DXARTS, it is a dream fit for genre-bending composer-improvisers."
+  science_minor_feasibility: "High"
+  science_minor_details: "UW Seattle is one of the top public STEM research universities in the country (Computer Science, Bioengineering, Oceanography, Physics, Data Science, Neuroscience). Because the School of Music sits inside the College of Arts & Sciences and offers a flexible B.A. in Music (Jazz Studies option) alongside the B.M., adding a science minor or double major is highly feasible—though capacity-constrained STEM majors (especially CS and Engineering) require separate competitive admission."
+
+admissions_2028:
+  application_portal: "Common App (UW Seattle) + UW School of Music Audition Sign-Up"
+  ea_ed_deadline: "N/A (UW Seattle uses a single early freshman deadline)"
+  main_deadline: "Nov 15, 2027 (hard UW Freshman deadline—no late materials accepted); live audition sign-ups close 2 weeks before audition dates; digital video auditions and B.M. Composition direct-to-major portfolios due Jan 31, 2028"
+  prescreening_required: "No (Live Audition)"
+  audition_window: "Jan–Feb 2028 (live campus auditions in Seattle; digital video audition option due Jan 31, 2028)"
+  trumpet_audition_notes: "No prescreening for undergraduate Jazz Trumpet. Audition requires: (1) Major and minor scales memorized; (2) Play melody and improvise on three jazz standards (e.g., 'Seven Steps to Heaven', 'Body and Soul', 'Confirmation', 'Desafinado', 'Chelsea Bridge')—one must be medium-tempo swing, and two chosen from blues, ballad, straight-eighth, or backbeat grooves; (3) Sight-reading. Backing tracks supported via PA/aux input if needed; live campus auditions strongly encouraged."
+  composition_portfolio_notes: "B.M. in Composition offers two pathways: Direct-to-Major (submit application form and Google Drive portfolio of original works/recordings to SoMAdmit@uw.edu by Jan 31, 2028—no instrumental audition required) OR Current UW Student admission after completing MUSIC 216, 217, and 218."
+
+faculty:
+  jazz_trumpet:
+    - name: "Cuong Vu"
+      role: "Professor & Chair, Jazz Studies (and DXARTS affiliate); two-time GRAMMY-winning jazz trumpeter, composer, and Pat Metheny Group alum"
+      url: "https://music.washington.edu/people/cuong-vu"
+  composition_arranging:
+    - name: "Cuong Vu"
+      role: "Instructor of MUSIC 411/412 (Free Improvisation / Modern Jazz Composition) & Jazz Workshop"
+      url: "https://music.washington.edu/people/cuong-vu"
+    - name: "Huck Hodge"
+      role: "Professor of Composition (contemporary concert composition, instrumentation, 20th/21st-century analysis)"
+      url: "https://music.washington.edu/people/huck-hodge"
+    - name: "Joël-François Durand"
+      role: "Director of School of Music & Aura B. Morrison Endowed Professor of Composition (Seattle Symphony commission, Kairos Records 2024 release)"
+      url: "https://music.washington.edu/people/joel-francois-durand"
+
+outcomes:
+  recent_highlights:
+    - "Chair Cuong Vu (two-time GRAMMY winner with Pat Metheny Group) continues to bridge Jazz Studies and UW's DXARTS experimental media program, teaching dedicated Modern Jazz Composition and Free Improvisation workshops (Autumn 2025–Winter 2026)."
+    - "Professor Ted Poor (Jazz Studies & Associate Director; Verve Records recording artist and Andrew Bird/Live From Here drummer) was selected in 2025 as an inaugural UW Provost's Academy Fellow for campus-wide arts initiatives."
+    - "UW School of Music hosts IMPFEST (student-curated improvised music festival) and annual Concerto & Composition Competitions, with students actively performing across Seattle's Earshot Jazz Festival, Royal Room, and Seattle Repertory Jazz Orchestra ecosystem."
+    - "Composition Director Joël-François Durand released Geister (double CD on Kairos, 2024), maintaining high international visibility for UW's composition studio."
+  career_ecosystem: "Seattle offers a creative, adventurous improvised-music scene (Earshot Jazz Festival, Royal Room, Jazz Alley, Seattle Symphony, SRJO) combined with one of the nation's strongest tech, audio-engineering, and scientific research hubs—ideal for musicians blending jazz, electronics, and STEM."
+  scorecard_notes: "College Scorecard (IPEDS 236948) reports a strong 85% 6-year completion rate, $13,663 average net price (heavily in-state weighted), and very low institutional median federal debt ($14,008; 70% of UW seniors graduate with no student loan debt). Program-level Music (CIP 5009) 4-year earnings and debt are suppressed/unavailable in public Scorecard tables due to small federal-aid cohort size (set to null)."
+
+scorecard:
+  grad_rate_pct: 85
+  avg_net_price_usd: 13663
+  music_median_debt_usd: null
+  music_earnings_4yr_usd: null
+  scorecard_url: "https://collegescorecard.ed.gov/school/?236948"
+
+financials:
+  tuition_type: "Out-of-State Public"
+  est_tuition_sticker: 45789
+  est_coa_sticker: 69129
+  aid_model: "Automatic non-resident Purple and Gold Scholarship consideration (merit-based, renewable 4 years) + School of Music audition scholarships (FAFSA due Jan 15, 2028; no CSS Profile)."
+  ca_value_notes: "IMPORTANT: UW Seattle does NOT participate in WUE, and institutional need-based aid (like Husky Promise) is restricted to Washington residents. California students face a $45,789 non-resident tuition / $69,129 total 2026–27 COA; the main discount paths are the automatic Purple and Gold Scholarship plus School of Music audition scholarships."
+  net_price_calculator_url: "https://www.washington.edu/financialaid/getting-started/net-price-calculator/"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 4.0
+  play_write_synergy: 4.0
+  academic_science_breadth: 5.0
+  outcomes_network: 4.0
+  net_cost_ca_value: 2.5
+
+score_rationales:
+  jazz_trumpet_studio: "Direct mentorship from two-time GRAMMY-winning trumpeter Cuong Vu in an intimate, modern-improvisation studio—though a smaller big-band ecosystem than UNT or Frost."
+  composition_depth: "Strong modern jazz composition (Cuong Vu), serious contemporary concert composition (Huck Hodge, Joël-François Durand), and experimental audio via DXARTS."
+  play_write_synergy: "High creative overlap for combo-oriented modern jazz composer-performers (Modern Band, Small Jazz Ensembles, Jazz Innovations concerts), less centered on commercial big-band arranging."
+  academic_science_breadth: "National top-tier R1 STEM powerhouse inside the College of Arts & Sciences, with a flexible B.A. Jazz Studies option making STEM minors or double majors highly realistic."
+  outcomes_network: "85% graduation rate, very low institutional borrowing, and a thriving Seattle creative-music and tech ecosystem (Earshot Jazz, Royal Room, SRJO)."
+  net_cost_ca_value: "No WUE discount and $69,129 non-resident COA make UW pricey for California families unless offset by Purple and Gold plus music merit awards."
+
+pros:
+  - "Direct jazz trumpet and modern jazz composition mentorship with two-time GRAMMY winner Cuong Vu."
+  - "World-class R1 STEM academics (CS, Bioengineering, Oceanography, Data Science, Physics) with flexible B.A. Jazz Studies option."
+  - "Unique experimental/electronic crossover via UW's DXARTS center and Seattle's adventurous Earshot Jazz / Royal Room scene."
+  - "No jazz prescreening required; optional digital audition due Jan 31, 2028; 85% graduation rate."
+  - "Close West Coast proximity with frequent, short flights from California to Seattle."
+
+watchouts:
+  - "Early, strict Nov 15, 2027 university application deadline—UW does not accept late materials."
+  - "Does NOT participate in WUE; 2026–27 non-resident COA is $69,129 and UW institutional need aid is limited to Washington residents."
+  - "Small jazz faculty footprint (longtime jazz piano professor Marc Seales retired in 2025); less traditional big-band/commercial-arranging infrastructure than UNT, Frost, or UOregon."
+  - "High-demand UW STEM majors (especially Computer Science and Engineering) are capacity-constrained and competitive to enter."
+
+sources:
+  - label: "UW School of Music Home"
+    url: "https://music.washington.edu/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UW Jazz and Improvised Music Program"
+    url: "https://music.washington.edu/areas/jazz-and-improvised-music"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "UW B.M. in Jazz Studies"
+    url: "https://music.washington.edu/bachelor-music-jazz-studies"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Cuong Vu — UW Faculty Profile"
+    url: "https://music.washington.edu/people/cuong-vu"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Huck Hodge — UW Composition Faculty Profile"
+    url: "https://music.washington.edu/people/huck-hodge"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "Joël-François Durand — UW Composition Faculty Profile"
+    url: "https://music.washington.edu/people/joel-francois-durand"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "UW First-Year Application Procedure & Nov 15 Deadline"
+    url: "https://music.washington.edu/first-year-or-new-major-application-procedure"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UW Jazz & Composition Audition Repertoire & Direct-to-Major Portfolio"
+    url: "https://music.washington.edu/suggested-admissions-audition-repertoire"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "UW 2026–2027 Undergraduate Cost of Attendance"
+    url: "https://admit.washington.edu/costs/coa/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UW Non-Resident Purple and Gold Scholarship"
+    url: "https://www.washington.edu/financialaid/undergraduate-aid/undergraduate-scholarships/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "UW Net Price Calculator"
+    url: "https://www.washington.edu/financialaid/getting-started/net-price-calculator/"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — University of Washington-Seattle (IPEDS 236948)"
+    url: "https://collegescorecard.ed.gov/school/?236948"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

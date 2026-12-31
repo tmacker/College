@@ -1,0 +1,163 @@
+# School Profile: San Diego State University (SDSU)
+slug: "sdsu"
+name: "San Diego State University (SDSU)"
+short_name: "SDSU"
+city: "San Diego"
+state: "CA"
+region: "California"
+institution_type: "Research University (Public)"
+track_category: "CA & WUE Public"
+admissions_tier: "Reach / Target"
+ipeds_id: "122409"
+nasm_accredited: true
+website: "https://music.sdsu.edu/music-program/jazz-studies"
+
+programs:
+  primary_jazz_degree: "B.M. in Music — Jazz Studies Specialization"
+  primary_comp_degree: "B.M. in Music — Global Composition Specialization"
+  recommended_path: "Audition for the B.M. in Jazz Studies to train directly with Jazz Trumpet Artist in Residence Gilbert Castellanos and studio faculty Derek Cannon while taking jazz composition/arranging with Karl Soukup; alternatively, pursue B.M. in Global Composition with Dr. Kevin Day and Dr. Christopher Warren while taking applied jazz trumpet and performing in SDSU's jazz ensembles and recording studios."
+  classical_vs_jazz_note: "Explicitly hybrid and cross-genre: Inspired by maverick composer Harry Partch (whose ensemble was long in residence at SDSU), the B.M. in Global Composition intentionally breaks classical-only silos, welcoming jazz big band, contemporary concert, film scoring, cross-cultural, and electroacoustic/sound-design portfolios. Jazz Studies also provides dedicated jazz arranging, conceptual analysis, and large/small ensemble writing."
+  science_minor_feasibility: "Medium"
+  science_minor_details: "SDSU is a major public research university with a strong College of Sciences (Biology, Physics, Chemistry, Computer Science, Astronomy) and Weber Honors College. Minors are permitted alongside a B.M. degree (a minor is optional, not required), though completing a lab-intensive science minor alongside a B.M. requires careful 4-year advising and AP/transfer credit to avoid a 5th year."
+
+admissions_2028:
+  application_portal: "Cal State Apply + SDSU School of Music and Dance Audition Portal (Interfolio / Composition Application Form)"
+  ea_ed_deadline: "N/A (CSU system does not offer Early Action or Early Decision)"
+  main_deadline: "Nov 30, 2027 (Cal State Apply); ~Jan 15, 2028 (Audition registration via SDSU Music Audition Form); ~Feb 1, 2028 (Digital auditions & Global Composition portfolio + 2 LoRs)"
+  prescreening_required: "No (Live Audition)"
+  audition_window: "Early–Mid Feb 2028 (two on-campus audition weekends following Feb 6–7 & Feb 13–14, 2027 schedule; video audition accepted by Feb 1 if unable to travel)"
+  trumpet_audition_notes: "No prescreen required for Jazz Studies. Live ~15-minute audition (strongly preferred) with an SDSU rhythm section: prepare two contrasting jazz standards (differing in style such as swing, up-tempo, ballad, Latin/bossa nova, and/or harmonic form such as blues, song form, or Coltrane changes; bring 3 copies of lead sheets), plus live sight-reading of a standard jazz chart or big-band excerpt with the rhythm section."
+  composition_portfolio_notes: "B.M. Global Composition portfolio (due ~Feb 1, 2028) requires 3 original composition scores (PDF) with matching audio/MIDI recordings (WAV/MP3/MP4) showing varied styles/media—a large ensemble work (jazz band, wind band, orchestra, or chorus) is strongly suggested—plus an optional DAW electronic track, 2 letters of recommendation emailed to Dr. Kevin Day, unofficial transcripts, and two 1-page statements (Artistic Practice & Artistic Process), along with a primary instrument audition."
+
+faculty:
+  jazz_trumpet:
+    - name: "Gilbert Castellanos"
+      role: "Artist in Residence, Jazz Trumpet — former Clayton-Hamilton Jazz Orchestra trumpeter, 6x San Diego Music Awards Best Jazz Artist, founder of Young Lions Jazz Conservatory"
+      url: "https://music.sdsu.edu/people/castellanos-gilbert"
+    - name: "Derek Cannon"
+      role: "Studio Faculty, Jazz Trumpet — veteran touring jazz trumpeter & Director of Jazz Studies at Grossmont College"
+      url: "https://music.sdsu.edu/people/cannon-derek"
+  composition_arranging:
+    - name: "Karl Soukup"
+      role: "Lecturer, Jazz Ensembles & Jazz Composition/Arranging — Interim Jazz Studies Director, Manhattan School of Music alumnus"
+      url: "https://music.sdsu.edu/people/soukup-karl"
+    - name: "Kevin Day"
+      role: "Lecturer of Composition — DMA University of Miami Frost, nationally commissioned brass/jazz-influenced composer"
+      url: "https://music.sdsu.edu/people/day-kevin"
+    - name: "Christopher Warren"
+      role: "Associate Professor of Digital Composition & Sound Design — creator of EchoThief acoustic library, Electronic Music Studio"
+      url: "https://music.sdsu.edu/people/warren-christopher"
+
+outcomes:
+  recent_highlights:
+    - "SDSU Jazz Ensembles headlined alongside Grammy-winning pianist/composer Danilo Pérez at the 2025–2026 San Diego Tijuana International Jazz Festival, earning feature coverage in DownBeat's December 2026 issue."
+    - "Artist in Residence Gilbert Castellanos won San Diego Music Awards Album of the Year (first jazz artist ever) for Espérame en el Cielo (2022) and connects SDSU students directly to the San Diego Symphony (Jazz @ The Jacobs), Panama 66 weekly jazz jams, and Young Lions Jazz Conservatory."
+    - "SDSU's Cruzan Jazz Guest Artist Series regularly brings national jazz luminaries (including Joe Farnsworth in 2025) to campus alongside resident jazz faculty Ralph Moore, Jane Monheit, Mark Ferber, and Brian Levy."
+    - "Strong federal Music (CIP 5009) outcomes: $42,090 median 4-year earnings (clearing the federal earnings-premium benchmark) against just $15,383 median debt."
+  career_ecosystem: "San Diego's premier collegiate jazz hub—connected through Gilbert Castellanos to Panama 66, the San Diego Symphony, San Diego Tijuana International Jazz Festival, and nearby Orange County/LA studio networks—paired with an acclaimed Music Recording Technology & Audio Design program and state-of-the-art Electronic Music Studio."
+  scorecard_notes: "SDSU leads the CSU jazz schools in institutional completion (76.4% 6-year graduation rate) and posts standout College Scorecard Music (CIP 5009) ROI: $42,090 median earnings 4 years out vs. $15,383 median federal debt (0.36x debt-to-earnings ratio), with $13,017 average net price."
+
+scorecard:
+  grad_rate_pct: 76.4
+  avg_net_price_usd: 13017
+  music_median_debt_usd: 15383
+  music_earnings_4yr_usd: 42090
+  scorecard_url: "https://collegescorecard.ed.gov/school/?122409"
+
+financials:
+  tuition_type: "CA In-State"
+  est_tuition_sticker: 10346
+  est_coa_sticker: 36840
+  aid_model: "CSU in-state tuition with Cal Grant, State University Grant, California Middle Class Scholarship, Aztec Scholarships, and School of Music and Dance talent awards."
+  ca_value_notes: "SDSU's published 2027–28 CA resident tuition ($7,248) + campus fees ($3,098) total $10,346/year ($36,840 on-campus COA; $37,524 off-campus; $27,276 with parents). Slightly higher campus fees and San Diego housing costs than CSUN, but exceptional overall CA value with a 76.4% grad rate and $13,017 avg net price."
+  net_price_calculator_url: "https://sacd.sdsu.edu/financial-aid/financial-aid/eligibility/cost-of-attendance/net-price-calculator"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 4.0
+  play_write_synergy: 4.0
+  academic_science_breadth: 4.0
+  outcomes_network: 4.0
+  net_cost_ca_value: 4.5
+
+score_rationales:
+  jazz_trumpet_studio: "Artist in Residence Gilbert Castellanos (former Clayton-Hamilton Jazz Orchestra) and Derek Cannon anchor a vibrant jazz trumpet studio alongside national jazz artists Ralph Moore, Jane Monheit, Mark Ferber, and Brian Levy."
+  composition_depth: "The Harry Partch-inspired B.M. in Global Composition with rising composer Dr. Kevin Day, sound designer Dr. Christopher Warren, film scorer Jon Kull, and jazz arranger Karl Soukup offers unusually broad genre and studio technology depth."
+  play_write_synergy: "Global Composition explicitly encourages large-ensemble jazz charts in its admissions portfolio and bridges jazz, concert, film, and electroacoustic music without rigid classical-only barriers."
+  academic_science_breadth: "Major public research university with a respected College of Sciences, engineering programs, and Weber Honors College; science minors are supported alongside music degrees with proactive advising."
+  outcomes_network: "Highest 6-year graduation rate (76.4%) and strongest Music (CIP 5009) median earnings ($42,090) among the CA CSUs, plus DownBeat-covered San Diego Tijuana International Jazz Festival collaborations and deep local gig ties."
+  net_cost_ca_value: "At $10,346 CA resident tuition & fees (2027–28), $13,017 average net price, and $15,383 median music debt, SDSU offers strong California public value despite slightly higher San Diego housing and campus fees."
+
+pros:
+  - "Direct jazz trumpet mentorship from San Diego jazz icon Gilbert Castellanos (plus Derek Cannon) and an all-star jazz roster including Ralph Moore, Jane Monheit, and Mark Ferber."
+  - "Forward-thinking B.M. in Global Composition welcoming jazz big-band, contemporary concert, film scoring, and electronic/sound-design writers (led by Dr. Kevin Day and Dr. Christopher Warren)."
+  - "Strongest College Scorecard completion and music ROI profile among the CA CSUs (76.4% 6-yr grad rate, $42,090 4-yr Music median earnings, $15,383 median music debt)."
+  - "No prescreening barrier for Jazz Studies—direct live audition with an SDSU rhythm section in February."
+
+watchouts:
+  - "SDSU is the most academically selective CSU on this list (~36% overall university admission rate), so university GPA/rigor must be strong in addition to passing the music audition."
+  - "San Diego on-campus housing and campus fees push full COA to $36,840 (2027–28), higher than CSUN or CSULB."
+  - "Local San Diego jazz gig market is warm and tight-knit (anchored by Panama 66 and binational festivals) but smaller than Los Angeles's studio/recording industry."
+
+sources:
+  - label: "SDSU School of Music and Dance — Jazz Studies"
+    url: "https://music.sdsu.edu/music-program/jazz-studies"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "SDSU Jazz Program Faculty"
+    url: "https://music.sdsu.edu/music-program/jazz-studies/jazz-faculty"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "SDSU Faculty — Gilbert Castellanos"
+    url: "https://music.sdsu.edu/people/castellanos-gilbert"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "SDSU Faculty — Derek Cannon"
+    url: "https://music.sdsu.edu/people/cannon-derek"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "SDSU Faculty — Karl Soukup"
+    url: "https://music.sdsu.edu/people/soukup-karl"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "SDSU Composition and Technology (B.M. Global Composition)"
+    url: "https://music.sdsu.edu/music-program/composition-technology"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "SDSU Faculty — Dr. Kevin Day"
+    url: "https://music.sdsu.edu/people/day-kevin"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "SDSU Faculty — Dr. Christopher Warren"
+    url: "https://music.sdsu.edu/people/warren-christopher"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "SDSU Music Undergraduate Admissions & Auditions"
+    url: "https://music.sdsu.edu/admission/music-undergraduate"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "SDSU Jazz Studies Audition Repertoire"
+    url: "https://music.sdsu.edu/music-program/jazz-studies/repertoire-jazz"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "SDSU NASM Accreditation Confirmation"
+    url: "https://music.sdsu.edu/admission/music-graduate"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "SDSU 2027–28 & 2026–27 Cost of Attendance (CA Resident)"
+    url: "https://sacd.sdsu.edu/financial-aid/financial-aid/eligibility/cost-of-attendance/cost-of-attendance-tables/undergraduate-california-resident"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "SDSU Net Price Calculator"
+    url: "https://sacd.sdsu.edu/financial-aid/financial-aid/eligibility/cost-of-attendance/net-price-calculator"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "DownBeat — San Diego Tijuana International Jazz Fest (Nov/Dec 2026)"
+    url: "https://downbeat.com/news/detail/san-diego-tijuana-international-jazz-fest-bridges-nations"
+    category: "Outcomes"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — San Diego State University (IPEDS 122409)"
+    url: "https://collegescorecard.ed.gov/school/?122409"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

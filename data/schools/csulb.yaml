@@ -1,0 +1,155 @@
+# School Profile: California State University, Long Beach — Bob Cole Conservatory of Music
+slug: "csulb"
+name: "California State University, Long Beach (Bob Cole Conservatory of Music)"
+short_name: "CSULB (Bob Cole)"
+city: "Long Beach"
+state: "CA"
+region: "California"
+institution_type: "Research University (Public)"
+track_category: "CA & WUE Public"
+admissions_tier: "Target"
+ipeds_id: "110583"
+nasm_accredited: true
+website: "https://web.csulb.edu/colleges/cota/music/areas/jazz-studies/"
+
+programs:
+  primary_jazz_degree: "B.M. in Music, Option in Performance — Concentration in Jazz Studies"
+  primary_comp_degree: "B.M. in Music, Option in Composition"
+  recommended_path: "Apply for the B.M. in Performance — Concentration in Jazz Studies to study trumpet and jazz writing directly with Jeff Jarvis and Kye Palmer while performing in the Concert Jazz Orchestra and combos, and use electives to tap Bob Cole's film-scoring, jazz arranging, and electronic/interactive media classes. Alternatively, B.M. Composition majors can audition into BCCM jazz ensembles and study with crossover faculty like Raymond Torres-Santos."
+  classical_vs_jazz_note: "Hybrid-friendly conservatory setup: B.M. Jazz Studies explicitly trains students in jazz performance, jazz theory, and jazz composition/arranging as core professional pillars. Meanwhile, the B.M. Option in Composition spans contemporary concert music, film/TV/game scoring, songwriting, sound design, and experimental/interactive media (New Music Ensemble & Laptop Ensemble), with open access to jazz theory and arranging electives."
+  science_minor_feasibility: "Medium"
+  science_minor_details: "CSULB offers full STEM minors through the College of Natural Sciences and Mathematics (2.5+ cumulative/major GPA required to declare a minor). However, the conservatory-style B.M. in Performance (132 units) carries a heavy ensemble and studio load, so pairing a science minor typically requires AP/dual-enrollment units, summer sessions, or a fifth year—or switching to the more flexible B.A. in Music."
+
+admissions_2028:
+  application_portal: "Cal State Apply + Bob Cole Conservatory Prescreen / Supplemental Application"
+  ea_ed_deadline: "N/A (CSU system does not offer Early Action or Early Decision)"
+  main_deadline: "Nov 30, 2027 (Cal State Apply); ~Jan 9–10, 2028 (Prescreen video & Composition portfolio deadline, following the Jan 10, 2027 Fall 2027 schedule)"
+  prescreening_required: "Yes (Trumpet + Comp)"
+  audition_window: "Feb 2028 (Instrumental Jazz live audition day typically mid-to-late February, following Feb 20, 2027; no Spring entry for Instrumental Jazz)"
+  trumpet_audition_notes: "Mandatory prescreen video: perform two medium-tempo or up-tempo jazz standards/etudes in contrasting styles (melody + improvisation over chord changes with live musicians or applicant-provided backing tracks). Candidates who pass prescreening are invited to the February on-campus audition, where faculty evaluate musicianship, sight-reading, jazz concept, and improvisation (applicants provide backing tracks; sound system supplied)."
+  composition_portfolio_notes: "Mandatory prescreen portfolio for first-year B.M. Composition applicants: 2–3 recent original compositions (at least 1 notated by hand or notation software; others may be DAW realizations), audio recordings for all works (1 live recording preferred, electronic acceptable), plus a complete list of works detailing title, duration, instrumentation, and performances. Selected applicants advance to February on-campus audition/interview."
+
+faculty:
+  jazz_trumpet:
+    - name: "Jeff Jarvis"
+      role: "Director of Jazz Studies — S.E. Shires trumpet artist, prolific published jazz composer/arranger, Concert Jazz Orchestra director"
+      url: "https://web.csulb.edu/colleges/cota/music/areas/jazz-studies/jeff-jarvis.php"
+    - name: "Kye Palmer"
+      role: "Faculty, Trumpet / Jazz Trumpet — active Los Angeles studio and jazz trumpeter"
+      url: "https://web.csulb.edu/colleges/cota/music/areas/brass-studies/kye-palmer.php"
+  composition_arranging:
+    - name: "Robin Bargar"
+      role: "Professor & Director of Composition Studies — computer-generated sound, interactive media & contemporary composition"
+      url: "https://web.csulb.edu/colleges/cota/music/areas/composition-studies/robin-bargar.php"
+    - name: "Raymond Torres-Santos"
+      role: "Professor of Theory & Composition — UCLA PhD, former ASMAC Vice President, Grammy judge, orchestral, jazz-crossover & film/media composer"
+      url: "https://web.csulb.edu/colleges/cota/music/areas/composition-studies/raymond-torres-santos.php"
+    - name: "Insook Choi"
+      role: "Professor of Theory & Composition — electroacoustic & interdisciplinary media composition"
+      url: "https://web.csulb.edu/colleges/cota/music/areas/composition-studies/insook-choi.php"
+
+outcomes:
+  recent_highlights:
+    - "Bob Cole Conservatory ensembles and students earned multiple 2022–2024 DownBeat Student Music Awards, including Jazz & Tonic (consecutive DownBeat awards under Jonny Arenas) and Coastline A Cappella Ensemble (2024 DownBeat Award, Large Undergraduate Vocal Jazz Ensemble), alongside individual DownBeat honors for Best Soloist, Best Original Composition, and Jazz Arranging."
+    - "CSULB Concert Jazz Orchestra (CJO) and Pacific Standard Time have won 1st place at the Monterey Next Generation Jazz Festival and performed at the Monterey Jazz Festival, Hollywood Bowl, Jazz at Lincoln Center, Montreux, and North Sea Jazz Festivals."
+    - "CSULB owns and operates Southern California's flagship jazz radio station KKJZ 88.1 FM, directly funding KKJZ jazz scholarships and broadcasting conservatory talent across Greater LA."
+    - "Distinguished Bob Cole Jazz Studies alumni span national and LA scenes, including John Patitucci, Mark Turner, Chad Wackerman (also on jazz drum faculty), Andy Martin, Stan Martin, Tom Kubis, Sal Lozano, and film composer Basil Poledouris."
+  career_ecosystem: "Founded in 1975 as the first four-year California university to offer a B.M. in Jazz Studies, Bob Cole sits at the LA/Orange County border with direct access to Los Angeles recording studios, Hollywood soundstages, Disneyland/theme-park commercial horn gigs, and the KKJZ 88.1 FM jazz network."
+  scorecard_notes: "CSULB boasts a strong 73% institutional 6-year graduation rate (69–73% across recent cohorts) and low $10,062 average net price. Federal College Scorecard Music (CIP 5009) data show $20,550 median debt and $28,306 median 4-year earnings (which excludes non-W2/freelance gig income common among early-career LA musicians)."
+
+scorecard:
+  grad_rate_pct: 73
+  avg_net_price_usd: 10062
+  music_median_debt_usd: 20550
+  music_earnings_4yr_usd: 28306
+  scorecard_url: "https://collegescorecard.ed.gov/school/?110583"
+
+financials:
+  tuition_type: "CA In-State"
+  est_tuition_sticker: 8748
+  est_coa_sticker: 34462
+  aid_model: "CSU in-state tuition with Cal Grant, State University Grant, California Middle Class Scholarship, plus Bob Cole Conservatory, Ella Fitzgerald, and KKJZ 88.1 FM music merit scholarships (note: per BCCM Jazz Handbook, music merit awards cover tuition/fees not already met by other aid)."
+  ca_value_notes: "2026–27 CA resident tuition ($6,838) + mandatory fees ($1,910) total $8,748/year ($34,462 on-campus COA; $28,860 commuter; $42,476 off-campus). Conservatory-branded training in Greater LA at CSU pricing makes Bob Cole one of California's strongest value plays."
+  net_price_calculator_url: "https://app.meadowfi.com/csulb"
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 4.0
+  composition_depth: 4.0
+  play_write_synergy: 4.0
+  academic_science_breadth: 3.5
+  outcomes_network: 4.0
+  net_cost_ca_value: 5.0
+
+score_rationales:
+  jazz_trumpet_studio: "Dual trumpet mentorship from Jazz Studies Director Jeff Jarvis and LA studio veteran Kye Palmer, backed by California's oldest 4-year B.M. Jazz Studies program (1975), Concert Jazz Orchestra, and high-level faculty like Chad Wackerman and Andy Langham."
+  composition_depth: "Conservatory-level B.M. Composition with live film-scoring sessions, Composers Guild, Laptop Ensemble, and New Music Ensemble, complemented by dedicated jazz composition and arranging courses inside Jazz Studies."
+  play_write_synergy: "Having trumpeter-composer-publisher Jeff Jarvis lead Jazz Studies and former ASMAC VP Raymond Torres-Santos in Composition creates a natural bridge between jazz trumpet performance, big-band arranging, and media/concert writing."
+  academic_science_breadth: "Comprehensive CSU research/teaching campus with strong Natural Sciences & Mathematics minors, though the 132-unit B.M. conservatory structure leaves tight scheduling room for lab sciences."
+  outcomes_network: "Strong 73% campus graduation rate, decades of DownBeat/Monterey Next Generation accolades, direct KKJZ 88.1 FM jazz radio ties, and a deep LA/OC commercial and jazz alumni network."
+  net_cost_ca_value: "$8,748 CA in-state tuition & fees, ~$10,062 average net price, Cal Grant/MCS eligibility, and dedicated Bob Cole, Ella Fitzgerald, and KKJZ music scholarships deliver elite public conservatory ROI."
+
+pros:
+  - "California's original 4-year B.M. in Jazz Studies (est. 1975) inside a true conservatory-branded school (Bob Cole Conservatory of Music) at CSU in-state tuition ($8,748/yr)."
+  - "Two accomplished trumpet mentors (Jeff Jarvis and Kye Palmer) plus working LA jazz heavyweights including drummer Chad Wackerman and pianist Andy Langham."
+  - "Direct integration with CSULB-owned KKJZ 88.1 FM jazz radio (funding KKJZ scholarships) and strong LA/Orange County gigging and studio access."
+  - "Robust Composition department offering live film-scoring recording sessions, interactive media/Laptop Ensemble, and frequent student premieres."
+
+watchouts:
+  - "Highly impacted CSU campus plus mandatory early January prescreen video/portfolio (~Jan 10, 2028) and February live audition; no Spring entry for Jazz."
+  - "Music scholarships (Bob Cole, Ella Fitzgerald, KKJZ) only offset tuition/fees not already covered by Cal Grant/Pell/SUG—they do not stack above tuition toward housing."
+  - "The 132-unit B.M. Performance degree leaves minimal free electives for a science minor without AP credit or extra terms."
+
+sources:
+  - label: "Bob Cole Conservatory of Music — Jazz Studies"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/jazz-studies/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Bob Cole Conservatory — Jazz Ensembles & DownBeat History"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/jazz-studies/jazz-ensembles.php"
+    category: "Outcomes"
+    verified_date: "2026-12-31"
+  - label: "Bob Cole Conservatory — Jazz Studies Handbook 2026–2027 (PDF)"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/jazz-studies/rep/jazz_handbook.pdf"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Bob Cole Conservatory — Composition Studies"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/composition-studies/"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "Bob Cole Conservatory — Undergraduate Admissions & Auditions"
+    url: "https://web.csulb.edu/colleges/cota/music/prospective-students/undergraduate-admissions.php"
+    category: "Admissions"
+    verified_date: "2026-12-31"
+  - label: "BCCM Faculty — Jeff Jarvis"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/jazz-studies/jeff-jarvis.php"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "BCCM Faculty — Kye Palmer"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/brass-studies/kye-palmer.php"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "BCCM Faculty — Robin Bargar"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/composition-studies/robin-bargar.php"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "BCCM Faculty — Raymond Torres-Santos"
+    url: "https://web.csulb.edu/colleges/cota/music/areas/composition-studies/raymond-torres-santos.php"
+    category: "Faculty"
+    verified_date: "2026-12-31"
+  - label: "BCCM NASM Accreditation & Program Learning Outcomes"
+    url: "https://web.csulb.edu/colleges/cota/music/information/program-learning-outcomes.php"
+    category: "Program"
+    verified_date: "2026-12-31"
+  - label: "CSULB 2026–2027 Undergraduate Cost of Attendance"
+    url: "https://www.csulb.edu/financial-aid-and-scholarships/undergraduate-costs-0"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "CSULB Net Price Calculator (Meadow)"
+    url: "https://app.meadowfi.com/csulb"
+    category: "Financial Aid"
+    verified_date: "2026-12-31"
+  - label: "College Scorecard — CSU Long Beach (IPEDS 110583)"
+    url: "https://collegescorecard.ed.gov/school/?110583"
+    category: "Scorecard"
+    verified_date: "2026-12-31"

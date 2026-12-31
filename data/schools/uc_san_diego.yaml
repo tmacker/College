@@ -1,0 +1,161 @@
+slug: uc_san_diego
+name: UC San Diego (Department of Music)
+short_name: UC San Diego
+city: La Jolla
+state: CA
+region: California
+institution_type: Research University (Public)
+track_category: CA & WUE Public
+admissions_tier: Reach
+ipeds_id: "110680"
+nasm_accredited: false
+website: https://music-cms.ucsd.edu/
+
+programs:
+  primary_jazz_degree: "Bachelor of Arts (BA) in Music — Jazz & Music of the African Diaspora Emphasis"
+  primary_comp_degree: "BA in Music — Composition Emphasis (or BA in ICAM: Interdisciplinary Computing & the Arts — Music)"
+  recommended_path: >-
+    Apply to UC San Diego via the UC Application by Nov 30, 2027 (no pre-admission audition required) and declare the BA in Music, mixing upper-division emphasis courses across Jazz (MUS 105 Jazz Composition & Analysis, MUS 137A-B-C Jazz Theory & Improvisation, MUS 95JC Jazz Ensemble) and Composition (MUS 103A-B-C Composition Seminar), while adding a UCSD STEM minor or double major (or exploring ICAM for music+CS). IMPORTANT: Confirm current Fall 2027/2028 brass/jazz trumpet private-lesson faculty before enrolling, as trumpeter Stephanie Richards is no longer on the active UCSD regular faculty roster.
+  classical_vs_jazz_note: >-
+    Avant-garde contemporary composition & creative-improvisation powerhouse with an unusually flexible BA. Students can formally take MUS 105 (Jazz Composition and Analysis), MUS 137A-C (Jazz Theory & Improvisation), and Honors in Jazz Studies (MUS 137D-E-F) alongside UCSD's legendary contemporary/experimental concert composition faculty (Anthony Davis, Lei Liang, Rand Steiger, Karola Obermüller, Michelle Lou) and computer-music labs.
+  science_minor_feasibility: High
+  science_minor_details: >-
+    Exceptional STEM integration: UCSD is a top global research university in Bioengineering, Neuroscience, Cognitive Science, Computer Science, and Oceanography (Scripps). The BA in Music or ICAM-Music pairs cleanly with STEM minors or double majors (note UCSD's eight residential colleges have varying general-education loads—rank Muir or Sixth higher for lighter GE requirements when double-majoring/minoring).
+
+admissions_2028:
+  application_portal: UC App (No Pre-Admission Audition Required)
+  ea_ed_deadline: "N/A (Single UC Application deadline)"
+  main_deadline: "November 30, 2027 (UC Application for Fall 2028 entry)"
+  prescreening_required: "No (Live Audition)"
+  audition_window: "September 2028 (Welcome Week on-campus auditions for MUS 032/132 private lessons and MUS 95JC Jazz Ensemble)"
+  trumpet_audition_notes: >-
+    No pre-admission audition for UCSD admission. Once enrolled, students audition once per year during Fall Welcome Week for tuition-included weekly private lessons (MUS 032/132, $50–$70 quarterly lab fee as of Fall 2026; requires a 3-quarter commitment + concurrent music class/ensemble). Prepare a contrasting movement or major solo work (5–10 min). Jazz Ensemble (MUS 95JC, directed by Kamau Kenyatta) auditions quarterly.
+  composition_portfolio_notes: >-
+    No admissions portfolio required to declare the BA in Music. To enter upper-division Composition Seminar (MUS 103A-B-C) or Junior-year Honors in Composition (MUS 103D-E-F, requiring 3.6 major GPA / 3.0 overall GPA), students complete lower-division music theory/musicianship prerequisites and submit a portfolio to the faculty honors committee.
+
+faculty:
+  jazz_trumpet:
+    - name: Kamau Kenyatta
+      role: "Teaching Professor, Music-Jazz & Director of UCSD Jazz Ensemble (MUS 95JC; Grammy-winning producer/arranger; note: no active tenure-track jazz trumpet professor listed on 2026 roster)"
+      url: https://music-cms.ucsd.edu/people/faculty/regular_faculty/kamau-kenyatta/index.html
+    - name: Department Brass / Individual Instruction (MUS 032/132)
+      role: "Welcome Week Audition-Based Brass Lessons & San Diego Referral Instructors (Stephanie Richards departed faculty; Edwin Harkins is Emeritus)"
+      url: https://music-cms.ucsd.edu/ugrad/courses/lessons.html
+  composition_arranging:
+    - name: Anthony Davis
+      role: "Distinguished Professor, Composition, Piano & Integrative Studies (2020 Pulitzer Prize; 2024 Opera Hall of Fame)"
+      url: https://music-cms.ucsd.edu/people/faculty/regular_faculty/anthony-davis/index.html
+    - name: Lei Liang
+      role: "Professor of Composition (2020 Grawemeyer Award for Music Composition)"
+      url: https://music-cms.ucsd.edu/people/faculty/regular_faculty/lei-liang/index.html
+    - name: Rand Steiger
+      role: "Distinguished Professor of Composition (Conrad Prebys Presidential Chair)"
+      url: https://music-cms.ucsd.edu/people/faculty/regular_faculty/rand-steiger/index.html
+    - name: David Borgo
+      role: "Professor, Saxophone & Integrative Studies (Improvisation, Jazz & Cognitive Science)"
+      url: https://music-cms.ucsd.edu/people/faculty/regular_faculty/david-borgo/index.html
+
+outcomes:
+  recent_highlights:
+    - "Distinguished Professor Anthony Davis was inducted into the Opera Hall of Fame in 2024 following the acclaimed Metropolitan Opera staging of 'X: The Life and Times of Malcolm X,' and premiered his new bilingual opera 'Pancho Rabbit and the Coyote' in 2025."
+    - "Jazz & Improvisation faculty include Grammy-winning producer/arranger Kamau Kenyatta (directing Jazz Ensemble MUS 95JC), renowned contrabassist Mark Dresser, saxophonist-scholar David Borgo (revised 'Sync or Swarm,' Bloomsbury 2022), and composer-saxophonist Matana Roberts."
+    - "Department of Music faculty span Pulitzer Prize, Grawemeyer Award (Lei Liang), Tony Award, and MacArthur Fellowship honors, housed in the state-of-the-art Conrad Prebys Music Center."
+  career_ecosystem: >-
+    Elite academic, contemporary-composition, and music-technology/STEM launchpad in La Jolla, with strong ties to San Diego's jazz community (Gilbert Castellanos's Young Lions/San Diego jazz venues) and UCSD's research labs, though the local commercial jazz-trumpet gigging scene is smaller than Los Angeles or San Francisco.
+  scorecard_notes: >-
+    College Scorecard (UnitID 110680) reports an 86% six-year graduation rate, $14,794 average annual net price, $13,000 institutional median federal debt, and $96,197 institutional 10-year median earnings; Music CIP 5009 sub-field debt/earnings are not separately disaggregated in our verified pulls.
+
+scorecard:
+  grad_rate_pct: 86
+  avg_net_price_usd: 14794
+  music_median_debt_usd: null
+  music_earnings_4yr_usd: null
+  scorecard_url: https://collegescorecard.ed.gov/school/?110680
+
+financials:
+  tuition_type: CA In-State
+  est_tuition_sticker: 18105
+  est_coa_sticker: 47283
+  aid_model: >-
+    UC public need-based aid (Blue and Gold Opportunity Plan, Cal Grant, UC Grants, Middle Class Scholarship) plus UCSD's Regents Scholarship ($5,000/yr—most generous Regents cash honorarium in the UC system) and Chancellor's Scholarship (up to $5,000/yr for CA residents with need).
+  ca_value_notes: >-
+    Exceptional California public value: 2026–27 CA resident systemwide tuition ($15,588) + mandatory campus fees ($2,517) total $18,105 (locked for 6 years via UC Tuition Stability), with total CA on-campus COA around $47,283 (including waivable health insurance). Blue and Gold covers tuition up to $100k family income, Middle Class Scholarship extends up to ~$250k, and College Scorecard average net price is $14,794 with $13,000 median federal debt.
+  net_price_calculator_url: https://fas.ucsd.edu/resources/helpful-tools/financial-aid-estimator/
+  aid_forms: "FAFSA"
+
+scores:
+  jazz_trumpet_studio: 2.5
+  composition_depth: 4.5
+  play_write_synergy: 3.5
+  academic_science_breadth: 5.0
+  outcomes_network: 3.5
+  net_cost_ca_value: 5.0
+
+score_rationales:
+  jazz_trumpet_studio: >-
+    Major watchout for trumpet specialists: avant-garde trumpeter Stephanie Richards is no longer on the active regular faculty roster and Edwin Harkins is Emeritus; despite great jazz leadership from Kamau Kenyatta, Mark Dresser, and David Borgo, dedicated jazz trumpet studio mentorship is currently thin.
+  composition_depth: >-
+    Elite contemporary, jazz-crossover, and computer-music composition powerhouse featuring Pulitzer winner Anthony Davis, Grawemeyer winner Lei Liang, Rand Steiger, MUS 105 Jazz Composition & Analysis, and ICAM.
+  play_write_synergy: >-
+    UCSD's BA explicitly allows mixing emphasis courses across Jazz, Composition, Performance, and Technology (e.g., MUS 105 + MUS 103A-C + MUS 137A-C), though the absence of a dedicated jazz trumpet professor limits trumpet-led play+write mentorship.
+  academic_science_breadth: >-
+    National top-tier STEM and interdisciplinary computing powerhouse (Bioengineering, Neuroscience, Cognitive Science, CS, ICAM) that pairs seamlessly with a BA in Music.
+  outcomes_network: >-
+    Strong 86% graduation rate, $13k median debt, and world-renowned contemporary composition/academic/tech-music prestige, though a more modest commercial jazz gigging ecosystem in La Jolla than LA or SF.
+  net_cost_ca_value: >-
+    Top-tier CA public ROI: $18,105 tuition/fees locked 6 years, Blue and Gold up to $100k, UC-leading $5,000/yr Regents Scholarship, and $14,794 Scorecard average net price.
+
+pros:
+  - "One of the premier contemporary and jazz-crossover composition departments in the U.S. (Anthony Davis, Lei Liang, Rand Steiger, Kamau Kenyatta, Mark Dresser)."
+  - "Explicitly mixes Jazz Composition (MUS 105), Jazz Improv (MUS 137A-C), Composition Seminar (MUS 103A-C), and Music Technology/ICAM inside one flexible BA."
+  - "World-class STEM research university (Cognitive Science, Bioengineering, CS, Physics) with no pre-admission music audition risk."
+  - "State-of-the-art Conrad Prebys Music Center and tuition-included weekly private lessons (MUS 032/132) upon passing Welcome Week auditions."
+  - "Outstanding California in-state value ($14,794 average net price, $13,000 median debt, and UC-high $5,000/yr Regents Scholarship)."
+
+watchouts:
+  - "CRITICAL TRUMPET WATCHOUT: Trumpeter Stephanie Richards is no longer listed on UCSD's active regular faculty (2025–2026) and Edwin Harkins is Emeritus; verify current Fall 2027/2028 brass/jazz trumpet instructor availability directly with mus-ug@ucsd.edu."
+  - "Private lessons (MUS 032/132) are competitive, auditioned only once a year during Fall Welcome Week, and require a full 3-quarter commitment."
+  - "Composition and improvisation culture skews experimental/contemporary/avant-garde rather than traditional straight-ahead bop or commercial big-band writing."
+  - "La Jolla/San Diego has a smaller professional jazz club and studio recording ecosystem than Los Angeles or San Francisco."
+
+sources:
+  - label: "UC San Diego Department of Music — BA Music Major Curriculum"
+    url: https://music-cms.ucsd.edu/ugrad/music-major.html
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Department of Music — Undergraduate Admissions"
+    url: https://music-cms.ucsd.edu/ugrad/undergrad-admissions.html
+    category: Admissions
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Department of Music — Individual Lessons & Welcome Week Auditions"
+    url: https://music-cms.ucsd.edu/ugrad/courses/lessons.html
+    category: Admissions
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Department of Music — Active Faculty Roster"
+    url: https://music-cms.ucsd.edu/people/faculty/index.html
+    category: Faculty
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Department of Music — Jazz Ensemble (MUS 95JC)"
+    url: https://music-cms.ucsd.edu/ensembles/jazz-ensemble/index.html
+    category: Program
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Today — Anthony Davis Opera Hall of Fame & Met Opera (2024)"
+    url: https://today.ucsd.edu/story/a-standing-ovation-for-opera-icon-anthony-davis
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Today — Anthony Davis Bilingual Opera Premiere (2025)"
+    url: https://today.ucsd.edu/story/new-bilingual-opera-explores-migrant-journey-in-pancho-rabbit-and-the-coyote
+    category: Outcomes
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Financial Aid — Undergraduate Cost of Attendance"
+    url: https://fas.ucsd.edu/cost-of-attendance/undergraduates/index.html
+    category: Financial Aid
+    verified_date: "2026-12-30"
+  - label: "UC San Diego Financial Aid — Net Price Calculator (2026–27)"
+    url: https://fas.ucsd.edu/resources/helpful-tools/financial-aid-estimator/
+    category: Financial Aid
+    verified_date: "2026-12-30"
+  - label: "U.S. Dept. of Education College Scorecard — UC San Diego (110680)"
+    url: https://collegescorecard.ed.gov/school/?110680
+    category: Scorecard
+    verified_date: "2026-12-30"

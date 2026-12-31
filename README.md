@@ -9,7 +9,7 @@ This repository builds directly off the original [`Music_Composition_Application
 ## Quick Start
 
 ### 1. Open the Deliverables Right Away (No Code Needed)
-- **Interactive Comparison Dashboard:** Open [`dashboard/index.html`](dashboard/index.html) directly in any web browser (works 100% offline). Adjust ranking weight sliders live, switch priority presets, filter by region/tier/science-minor feasibility, and compare schools side by side.
+- **Live Mobile & Web Dashboard (GitHub Pages):** https://tmacker.github.io/College/ — works on iPhone, Android, tablet, and desktop (tip: tap **Share → Add to Home Screen** on your phone to save it like an app!). Adjust ranking weight sliders live, switch priority presets, filter by region/tier/science-minor feasibility, and compare schools side by side. *(Also available offline locally at [`dashboard/index.html`](dashboard/index.html).)*
 - **Enhanced Excel Application Tracker:** Open [`outputs/Music_College_Application_Tracker_2028.xlsx`](outputs/Music_College_Application_Tracker_2028.xlsx) — 6 formula-driven sheets (`School Overview`, `Weighted Rankings`, `Master Checklist (2028)`, `Financial Aid & ROI`, `Faculty & Trial Lessons`, `Audition & Portfolio Matrix`).
 - **Rankings Summary Table:** Read [`outputs/rankings_summary.md`](outputs/rankings_summary.md) for a quick side-by-side overview of all 30 programs across presets.
 - **Individual School Dossiers:** Browse [`dossiers/`](dossiers/) for full citation-backed profiles (e.g., [`dossiers/sfcm.md`](dossiers/sfcm.md), [`dossiers/ucla.md`](dossiers/ucla.md), [`dossiers/msm.md`](dossiers/msm.md)).

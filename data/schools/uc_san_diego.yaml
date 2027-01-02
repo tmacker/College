@@ -26,6 +26,12 @@ admissions_2028:
   application_portal: UC App (No Pre-Admission Audition Required)
   ea_ed_deadline: "N/A (Single UC Application deadline)"
   main_deadline: "November 30, 2027 (UC Application for Fall 2028 entry)"
+  ea_ed_dropdown: "No"
+  ea_ed_notes: "Single UC Application deadline (no EA/ED)"
+  priority_early_deadline: "None"
+  regular_decision_deadline: "2027-11-30"
+  other_prescreen_portfolio_deadline: "None"
+  deadline_notes: "No pre-admission audition or portfolio required; Welcome Week placement auditions Sep 2028"
   prescreening_required: "No (Live Audition)"
   audition_window: "September 2028 (Welcome Week on-campus auditions for MUS 032/132 private lessons and MUS 95JC Jazz Ensemble)"
   trumpet_audition_notes: >-

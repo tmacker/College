@@ -26,6 +26,12 @@ admissions_2028:
   application_portal: Direct (CalArts Online Application & Portfolio)
   ea_ed_deadline: "December 1, 2027 (Priority/Preferred deadline with reduced application fee; non-binding)"
   main_deadline: "January 5, 2028 (Regular Fall 2028 deadline)"
+  ea_ed_dropdown: "Yes — 2027-12-01"
+  ea_ed_notes: "Priority/Preferred deadline Dec 1 (non-binding; reduced application fee)"
+  priority_early_deadline: "2027-12-01"
+  regular_decision_deadline: "2028-01-05"
+  other_prescreen_portfolio_deadline: "2028-01-05"
+  deadline_notes: "BFA Jazz is recorded-portfolio only (due Dec 1 priority / Jan 5 regular); Performer-Composer adds live audition"
   prescreening_required: "Portfolio Only"
   audition_window: "Jan–Mar 2028 (BFA Jazz is recorded-portfolio ONLY with optional virtual interview; BFA Performer-Composer includes live in-person audition/interview)"
   trumpet_audition_notes: >-

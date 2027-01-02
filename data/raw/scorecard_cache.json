@@ -9,7 +9,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?110583",
     "slug": "csulb",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "110608": {
     "avg_net_price_usd": 8936,
@@ -21,7 +21,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?110608",
     "slug": "csun",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "110635": {
     "avg_net_price_usd": 14538,
@@ -33,7 +33,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?110635",
     "slug": "uc_berkeley",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "110662": {
     "avg_net_price_usd": 14659,
@@ -45,7 +45,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?110662",
     "slug": "ucla",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "110680": {
     "avg_net_price_usd": 14794,
@@ -57,7 +57,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?110680",
     "slug": "uc_san_diego",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "111081": {
     "avg_net_price_usd": 49996,
@@ -69,7 +69,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?111081",
     "slug": "calarts",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "122409": {
     "avg_net_price_usd": 13017,
@@ -81,7 +81,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?122409",
     "slug": "sdsu",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "122506": {
     "avg_net_price_usd": 48678,
@@ -93,7 +93,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?122506",
     "slug": "sfcm",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "122755": {
     "avg_net_price_usd": 14241,
@@ -105,7 +105,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?122755",
     "slug": "sjsu",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "123961": {
     "avg_net_price_usd": 33056,
@@ -117,7 +117,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?123961",
     "slug": "usc_thornton",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "126614": {
     "avg_net_price_usd": 23708,
@@ -129,7 +129,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?126614",
     "slug": "cu_boulder",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "127741": {
     "avg_net_price_usd": 18310,
@@ -141,7 +141,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?127741",
     "slug": "unco",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "135726": {
     "avg_net_price_usd": 36483,
@@ -153,7 +153,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?135726",
     "slug": "miami_frost",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "147767": {
     "avg_net_price_usd": 34420,
@@ -165,7 +165,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?147767",
     "slug": "northwestern",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "151351": {
     "avg_net_price_usd": 16003,
@@ -177,7 +177,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?151351",
     "slug": "indiana_jacobs",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "162928": {
     "avg_net_price_usd": 18431,
@@ -189,7 +189,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?162928",
     "slug": "peabody",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "167057": {
     "avg_net_price_usd": 46754,
@@ -201,7 +201,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?167057",
     "slug": "nec",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "170976": {
     "avg_net_price_usd": 17574,
@@ -213,7 +213,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?170976",
     "slug": "umich",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "171100": {
     "avg_net_price_usd": 19680,
@@ -225,7 +225,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?171100",
     "slug": "msu",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "182290": {
     "avg_net_price_usd": 13797,
@@ -237,7 +237,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?182290",
     "slug": "unr",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "187444": {
     "avg_net_price_usd": 13509,
@@ -249,7 +249,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?187444",
     "slug": "william_paterson",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "192110": {
     "avg_net_price_usd": 41799,
@@ -261,7 +261,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?192110",
     "slug": "juilliard",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "192712": {
     "avg_net_price_usd": 55613,
@@ -273,7 +273,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?192712",
     "slug": "msm",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "195030": {
     "avg_net_price_usd": 34347,
@@ -285,7 +285,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?195030",
     "slug": "eastman",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "204501": {
     "avg_net_price_usd": 41987,
@@ -297,7 +297,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?204501",
     "slug": "oberlin",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "209551": {
     "avg_net_price_usd": 22182,
@@ -309,7 +309,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?209551",
     "slug": "uoregon",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "216339": {
     "avg_net_price_usd": 23058,
@@ -321,7 +321,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?216339",
     "slug": "temple_boyer",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "227216": {
     "avg_net_price_usd": 15358,
@@ -333,7 +333,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?227216",
     "slug": "unt",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "228778": {
     "avg_net_price_usd": 19857,
@@ -345,7 +345,7 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?228778",
     "slug": "ut_austin",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   },
   "236948": {
     "avg_net_price_usd": 13663,
@@ -357,6 +357,6 @@
     "scorecard_url": "https://collegescorecard.ed.gov/school/?236948",
     "slug": "uw",
     "source_mode": "verified_snapshot",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-02"
   }
 }

@@ -1,6 +1,6 @@
 # Music College Rankings Summary — Jazz Trumpet & Composition (Class of 2028)
 
-> Generated automatically on **2026-12-31** from `30` verified school profiles in `data/schools/*.yaml` using `config/weights.yaml`.
+> Generated automatically on **2027-01-02** from `30` verified school profiles in `data/schools/*.yaml` using `config/weights.yaml`.
 > Customize weights anytime in `config/weights.yaml`, in `dashboard/index.html`, or in the `Weighted Rankings` tab of `outputs/Music_College_Application_Tracker_2028.xlsx`.
 
 ## Active Default Weights (`balanced_explorer`)

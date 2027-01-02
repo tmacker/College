@@ -26,6 +26,12 @@ admissions_2028:
   application_portal: Common App + SlideRoom
   ea_ed_deadline: "N/A (EA/ED is NOT available for USC Thornton majors; must select Regular Decision)"
   main_deadline: "December 1, 2027 (Common App + SlideRoom portfolio both strictly due Dec 1)"
+  ea_ed_dropdown: "No"
+  ea_ed_notes: "EA/ED not available for Thornton majors; must apply Regular Decision"
+  priority_early_deadline: "2027-12-01"
+  regular_decision_deadline: "2027-12-01"
+  other_prescreen_portfolio_deadline: "2027-12-01"
+  deadline_notes: "Common App + SlideRoom prescreen/portfolio both strictly due Dec 1 (also Named Scholarship cutoff)"
   prescreening_required: "Yes (Trumpet + Comp)"
   audition_window: "Late January – Early February 2028 (prescreening notifications late Dec 2027)"
   trumpet_audition_notes: >-

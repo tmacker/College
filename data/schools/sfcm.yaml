@@ -26,6 +26,12 @@ admissions_2028:
   application_portal: Direct (SFCM Application Portal)
   ea_ed_deadline: "N/A (Single Fall cycle; application opens Sept 1, 2027)"
   main_deadline: "December 1, 2027 (Fall 2028 entry; extended deadline historically early December)"
+  ea_ed_dropdown: "No"
+  ea_ed_notes: "Single Fall cycle (opens Sep 1, 2027; no EA/ED)"
+  priority_early_deadline: "None"
+  regular_decision_deadline: "2027-12-01"
+  other_prescreen_portfolio_deadline: "2027-12-01"
+  deadline_notes: "Application + RJAM trumpet prescreen video & composition portfolio due Dec 1, 2027"
   prescreening_required: "Yes (Trumpet + Comp)"
   audition_window: "February 2028 (prescreening results mid-Dec 2027; live auditions in SF or approved Zoom)"
   trumpet_audition_notes: >-

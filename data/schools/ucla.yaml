@@ -26,6 +26,12 @@ admissions_2028:
   application_portal: UC App + Acceptd
   ea_ed_deadline: "N/A (Single UC Application deadline)"
   main_deadline: "November 30, 2027 (UC Application); ~December 3–4, 2027 (Acceptd Supplemental Application & prescreening)"
+  ea_ed_dropdown: "No"
+  ea_ed_notes: "Single UC Application deadline (no EA/ED; no alternate major allowed)"
+  priority_early_deadline: "None"
+  regular_decision_deadline: "2027-11-30"
+  other_prescreen_portfolio_deadline: "2027-12-03"
+  deadline_notes: "UC App due Nov 30; Acceptd Supplemental & prescreen/portfolio due ~Dec 3–4, 2027"
   prescreening_required: "Yes (Trumpet + Comp)"
   audition_window: "Late January – Early February 2028 (prescreening decisions late Dec 2027; live on-campus auditions/interviews)"
   trumpet_audition_notes: >-

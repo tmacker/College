@@ -19,6 +19,7 @@ from typing import Any
 import openpyxl
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.datavalidation import DataValidation
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (
@@ -243,7 +244,67 @@ def build_weighted_rankings_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, 
     set_col_widths(ws, [10, 26, 7, 22, 18, 13, 13, 15, 13, 15, 13, 14, 13, 21])
 
 
-def build_school_overview_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, Any]]) -> None:
+def build_dropdown_lists_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, Any]]) -> dict[str, str]:
+    """Create a hidden sheet holding standardized chronologically sortable dropdown options.
+
+    Using a sheet range for DataValidation avoids Excel's 255-char inline formula limit
+    and imports cleanly into Google Sheets as native Dropdown chips.
+    """
+    ws = wb.create_sheet("_DropdownLists")
+    ws.sheet_state = "hidden"
+
+    ea_dates = sorted(
+        {
+            "Yes — 2027-10-15",
+            "Yes — 2027-11-01",
+            "Yes — 2027-11-15",
+            "Yes — 2027-12-01",
+            "Yes — 2028-01-01",
+            "Yes — 2028-01-05",
+            *(
+                s["admissions_2028"]["ea_ed_dropdown"]
+                for s in ranked
+                if s["admissions_2028"].get("ea_ed_dropdown", "No") != "No"
+            ),
+        }
+    )
+    ea_options = ["No"] + ea_dates
+
+    def date_options(field: str) -> list[str]:
+        dates = sorted(
+            {
+                s["admissions_2028"][field]
+                for s in ranked
+                if s["admissions_2028"].get(field, "None") not in ("None", "", None)
+            }
+        )
+        return ["None"] + dates
+
+    lists = [
+        ("ea_ed", "EA / ED Options", ea_options),
+        ("priority_early", "Priority / Early Options", date_options("priority_early_deadline")),
+        ("regular_decision", "Regular Decision Options", date_options("regular_decision_deadline")),
+        ("other_prescreen", "Other / Prescreen / Portfolio Options", date_options("other_prescreen_portfolio_deadline")),
+    ]
+
+    refs: dict[str, str] = {}
+    for col_idx, (key, header, opts) in enumerate(lists, start=1):
+        col_letter = get_column_letter(col_idx)
+        ws.cell(1, col_idx, header).font = FONT_BOLD
+        for row_idx, val in enumerate(opts, start=2):
+            c = ws.cell(row_idx, col_idx, val)
+            c.number_format = "@"  # force plain text so YYYY-MM-DD stays consistent
+        refs[key] = f"='_DropdownLists'!${col_letter}$2:${col_letter}${1 + len(opts)}"
+        ws.column_dimensions[col_letter].width = 24
+
+    return refs
+
+
+def build_school_overview_sheet(
+    wb: openpyxl.Workbook,
+    ranked: list[dict[str, Any]],
+    dv_refs: dict[str, str],
+) -> None:
     ws = wb.active
     ws.title = "School Overview"
     ws.views.sheetView[0].showGridLines = True
@@ -258,7 +319,11 @@ def build_school_overview_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, An
         "Recommended Degree(s)",
         "Science Minor?",
         "EA / ED",
-        "Main Deadline (Fall 2027)",
+        "EA / ED Notes",
+        "Priority / Early Deadline",
+        "Regular Decision Deadline",
+        "Other / Prescreen / Portfolio Deadline",
+        "Deadline Notes",
         "Prescreening",
         "Audition Window",
         "Financial Aid & CA Highlights",
@@ -272,21 +337,45 @@ def build_school_overview_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, An
         ws,
         len(headers),
         "Jazz Trumpet & Music Composition Application Tracker — Class of 2028 (30 Schools)",
-        "Upgraded from original tracker (Fall 2028 entry). Rank & Score cells link live to the Weighted Rankings tab. Click any School name to open its official music site.",
+        "Rank & Score link live to Weighted Rankings. Standardized YYYY-MM-DD dropdowns in Cols I & K–M sort chronologically in Excel and import as Google Sheets Dropdown chips.",
     )
     style_header_row(ws, 3, headers)
     ws.freeze_panes = "D4"
-    ws.auto_filter.ref = f"A3:{get_column_letter(len(headers))}{3 + len(ranked)}"
 
+    last_row = 3 + len(ranked)
+    ws.auto_filter.ref = f"A3:{get_column_letter(len(headers))}{last_row}"
+
+    # Attach range-backed list dropdowns (convert to native Google Sheets Dropdown chips on import)
+    dropdown_specs = [
+        ("I", dv_refs["ea_ed"], "EA / ED", "Select 'No' or 'Yes — YYYY-MM-DD'"),
+        ("K", dv_refs["priority_early"], "Priority / Early Deadline", "Select 'None' or 'YYYY-MM-DD'"),
+        ("L", dv_refs["regular_decision"], "Regular Decision Deadline", "Select 'None' or 'YYYY-MM-DD'"),
+        ("M", dv_refs["other_prescreen"], "Other / Prescreen / Portfolio", "Select 'None' or 'YYYY-MM-DD'"),
+    ]
+    for col_letter, formula_ref, prompt_title, prompt_msg in dropdown_specs:
+        dv = DataValidation(type="list", formula1=formula_ref, allow_blank=False)
+        dv.promptTitle = prompt_title
+        dv.prompt = prompt_msg
+        dv.errorTitle = "Invalid Deadline Option"
+        dv.error = f"Please select a standardized option from the dropdown ({prompt_msg})."
+        ws.add_data_validation(dv)
+        dv.add(f"{col_letter}4:{col_letter}{last_row}")
+
+    center_cols = {1, 2, 4, 6, 8, 9, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22}
     for idx, s in enumerate(ranked):
         r = 4 + idx
         wr_row = 7 + idx  # matching row in Weighted Rankings
         row_fill = FILL_ZEBRA if idx % 2 == 1 else FILL_WHITE
-        ws.row_dimensions[r].height = 46
+        ws.row_dimensions[r].height = 50
 
         prog = s["programs"]
         adm = s["admissions_2028"]
         fin = s["financials"]
+
+        ea_val = adm["ea_ed_dropdown"]
+        prio_val = adm["priority_early_deadline"]
+        rd_val = adm["regular_decision_deadline"]
+        other_val = adm["other_prescreen_portfolio_deadline"]
 
         vals = [
             f"='Weighted Rankings'!A{wr_row}",
@@ -297,8 +386,12 @@ def build_school_overview_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, An
             s["admissions_tier"],
             f"Jazz: {prog['primary_jazz_degree']}\nComp: {prog['primary_comp_degree']}",
             prog["science_minor_feasibility"],
-            adm["ea_ed_deadline"],
-            adm["main_deadline"],
+            ea_val,
+            adm["ea_ed_notes"],
+            prio_val,
+            rd_val,
+            other_val,
+            adm["deadline_notes"],
             adm["prescreening_required"],
             adm["audition_window"],
             f"{fin['tuition_type']} — {fin['aid_model']}\n{fin['ca_value_notes']}",
@@ -314,7 +407,7 @@ def build_school_overview_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, An
             c.fill = row_fill
             c.font = FONT_BODY
             c.alignment = Alignment(
-                horizontal="center" if col_idx in (1, 2, 4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18) else "left",
+                horizontal="center" if col_idx in center_cols else "left",
                 vertical="center",
                 wrap_text=True,
             )
@@ -331,20 +424,54 @@ def build_school_overview_sheet(wb: openpyxl.Workbook, ranked: list[dict[str, An
         ws.cell(r, 6).fill = tier_fill(s["admissions_tier"])
         ws.cell(r, 8).fill = science_fill(prog["science_minor_feasibility"])
 
+        # Text format + subtle visual distinction on standardized dropdown cells
+        for col_idx, dval in ((9, ea_val), (11, prio_val), (12, rd_val), (13, other_val)):
+            dc = ws.cell(r, col_idx)
+            dc.number_format = "@"
+            if dval not in ("No", "None"):
+                dc.fill = FILL_BLUE if col_idx in (9, 11) else FILL_AMBER if col_idx == 13 else FILL_GREEN
+                dc.font = FONT_BOLD
+
     # Footer note
     note_row = 4 + len(ranked) + 1
     ws.merge_cells(start_row=note_row, start_column=1, end_row=note_row, end_column=len(headers))
     nc = ws.cell(
         note_row,
         1,
-        "NOTE: Fall 2028 application and prescreening dates reflect recurring institutional patterns and should be re-confirmed on each school's Acceptd/admissions portal in Aug–Sep 2027.",
+        "NOTE: Fall 2028 application and prescreening dates reflect recurring institutional patterns and should be re-confirmed on each school's Acceptd/admissions portal in Aug–Sep 2027. Dropdown options are stored on the hidden '_DropdownLists' sheet.",
     )
     nc.font = FONT_NOTE
     nc.fill = FILL_AMBER
     nc.alignment = Alignment(horizontal="left", vertical="center", indent=1)
     ws.row_dimensions[note_row].height = 24
 
-    set_col_widths(ws, [7, 8, 28, 16, 20, 16, 36, 15, 16, 18, 18, 16, 40, 9, 11, 10, 9, 13])
+    set_col_widths(
+        ws,
+        [
+            7,   # A: Rank
+            8,   # B: Score
+            28,  # C: School
+            16,  # D: Location
+            20,  # E: Track
+            16,  # F: Tier
+            36,  # G: Recommended Degree(s)
+            15,  # H: Science Minor?
+            18,  # I: EA / ED
+            28,  # J: EA / ED Notes
+            18,  # K: Priority / Early Deadline
+            18,  # L: Regular Decision Deadline
+            19,  # M: Other / Prescreen / Portfolio Deadline
+            34,  # N: Deadline Notes
+            18,  # O: Prescreening
+            18,  # P: Audition Window
+            40,  # Q: Financial Aid & CA Highlights
+            9,   # R: Applied
+            11,  # S: Portfolio / Prescreen
+            10,  # T: Audition Done
+            9,   # U: Aid Filed
+            13,  # V: Status
+        ],
+    )
 
 
 def build_checklist_sheet(wb: openpyxl.Workbook, timeline_cfg: dict[str, Any]) -> None:
@@ -640,12 +767,15 @@ def build_workbook() -> Path:
     ranked = rank_schools(schools, default_weights)
 
     wb = openpyxl.Workbook()
-    build_school_overview_sheet(wb, ranked)
+    dv_refs = build_dropdown_lists_sheet(wb, ranked)
+    build_school_overview_sheet(wb, ranked, dv_refs)
     build_weighted_rankings_sheet(wb, ranked, weights_cfg)
     build_checklist_sheet(wb, timeline_cfg)
     build_financial_aid_sheet(wb, ranked)
     build_faculty_sheet(wb, ranked)
     build_audition_matrix_sheet(wb, ranked)
+    # Keep hidden _DropdownLists at the very end so the 6 main tabs stay in exact order
+    wb._sheets.append(wb._sheets.pop(wb._sheets.index(wb["_DropdownLists"])))
 
     OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
     out_path = OUTPUTS_DIR / "Music_College_Application_Tracker_2028.xlsx"
